@@ -1,0 +1,941 @@
+{
+  "extName": {
+    "message": "Riptide for Autodesk Flow Production Tracking",
+    "description": "Extension name: the product name \"Riptide\" and the Autodesk product it works with. Keep it exactly as written, in English, in every language. At most 45 characters."
+  },
+  "extShortName": {
+    "message": "Riptide",
+    "description": "Short extension name, at most 12 characters. Keep it as \"Riptide\"."
+  },
+  "extDescription": {
+    "message": "Inoffizielle Add-ons für Autodesk Flow Production Tracking: Auto-Aktualisierung, Änderungsmarkierung, Befehlspalette und mehr.",
+    "description": "Extension description in the browser and the Chrome Web Store. At most 132 characters. \"Autodesk Flow Production Tracking\" is a product name: keep it in English."
+  },
+  "freeExtensionBy": {
+    "message": "Kostenlose Erweiterung von $COMPANY$",
+    "description": "Credit under the extension name. COMPANY is the company name \"Makai Systems\" shown as a link with its logo; keep it untranslated.",
+    "placeholders": {
+      "company": {
+        "content": "$1"
+      }
+    }
+  },
+  "saved": {
+    "message": "Gespeichert",
+    "description": "Brief confirmation shown after a setting is saved."
+  },
+  "saveFailed": {
+    "message": "Speichern fehlgeschlagen: $ERROR$",
+    "description": "Shown when saving settings fails. ERROR is the browser error message.",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "seconds": {
+    "message": "Sekunden",
+    "description": "Time unit, in a dropdown and after a number field."
+  },
+  "minutes": {
+    "message": "Minuten",
+    "description": "Time unit, in a dropdown."
+  },
+  "examples": {
+    "message": "Beispiele:",
+    "description": "Label before a list of example rule buttons."
+  },
+  "language": {
+    "message": "Sprache",
+    "description": "Label for the language picker on the settings page."
+  },
+  "languageAuto": {
+    "message": "Automatisch (Browsersprache)",
+    "description": "First option in the language picker: use the browser's language. The other options are each language's own name."
+  },
+  "featureAutoRefresh": {
+    "message": "Auto-Aktualisierung bei Inaktivität",
+    "description": "Feature name: automatically refreshes the page data once the user stops interacting."
+  },
+  "featureChanges": {
+    "message": "Änderungen hervorheben",
+    "description": "Feature name: highlights grid cells that changed after a refresh."
+  },
+  "featureChangesDesc": {
+    "message": "Nach dem Aktualisieren geänderte Zellen einfärben",
+    "description": "One-line feature description in the popup."
+  },
+  "featureNotify": {
+    "message": "Desktop-Benachrichtigungen",
+    "description": "Feature name."
+  },
+  "featureNotifyDesc": {
+    "message": "Benachrichtigen, wenn beim Aktualisieren Änderungen gefunden werden",
+    "description": "One-line feature description in the popup."
+  },
+  "featurePalette": {
+    "message": "Befehlspalette",
+    "description": "Feature name: a search box opened with a keyboard shortcut, like in code editors."
+  },
+  "featurePaletteDesc": {
+    "message": "Per Tastenkürzel überallhin springen",
+    "description": "One-line feature description in the popup."
+  },
+  "featureCopy": {
+    "message": "Kopierhilfen",
+    "description": "Feature name: tools for copying grid rows to the clipboard."
+  },
+  "featureCopyDesc": {
+    "message": "Zeilen für Tabellenkalkulationen, als CSV oder Markdown kopieren",
+    "description": "One-line feature description in the popup."
+  },
+  "featureShortcuts": {
+    "message": "Tastenkürzel",
+    "description": "Feature name."
+  },
+  "featureShortcutsDesc": {
+    "message": "J/K, X, O, R, / und ? auf Tabellenseiten",
+    "description": "One-line feature description in the popup. Keep the key letters as they are."
+  },
+  "featureRowRules": {
+    "message": "Regeln für Zeilenhervorhebung",
+    "description": "Feature name: colour grid rows that match user-defined rules."
+  },
+  "featureRowRulesDesc": {
+    "message": "Zeilen nach eigenen Regeln einfärben",
+    "description": "One-line feature description in the popup."
+  },
+  "featureThumbZoom": {
+    "message": "Miniaturvorschau",
+    "description": "Feature name: shows a larger image when hovering a thumbnail."
+  },
+  "featureThumbZoomDesc": {
+    "message": "Miniaturansicht beim Daraufzeigen vergrößern",
+    "description": "One-line feature description in the popup."
+  },
+  "featureSnippets": {
+    "message": "Textbausteine für Notizen",
+    "description": "Feature name: short codes that expand into saved text."
+  },
+  "featureSnippetsDesc": {
+    "message": "Kürzel zu Text erweitern",
+    "description": "One-line feature description in the popup."
+  },
+  "autoRefreshToggleTitle": {
+    "message": "Auto-Aktualisierung in allen Flow-Tabs ein- oder ausschalten",
+    "description": "Tooltip on the auto-refresh on/off switch. \"Flow\" is a product name."
+  },
+  "refreshEvery": {
+    "message": "Aktualisieren alle",
+    "description": "Label before a number and a time unit, e.g. \"Refresh every [2] [minutes]\"."
+  },
+  "intervalUnit": {
+    "message": "Intervalleinheit",
+    "description": "Accessible label for the seconds/minutes dropdown."
+  },
+  "idleFor": {
+    "message": "Nach einer Inaktivität von",
+    "description": "Label before a number of seconds, e.g. \"Once I've been idle for [20] seconds\"."
+  },
+  "refreshHidden": {
+    "message": "Auch Tabs im Hintergrund aktualisieren",
+    "description": "Checkbox label."
+  },
+  "features": {
+    "message": "Funktionen",
+    "description": "Heading above the list of feature switches."
+  },
+  "allSettings": {
+    "message": "Alle Einstellungen",
+    "description": "Button that opens the full settings page."
+  },
+  "paletteHint": {
+    "message": "In Flow $KEY$ drücken",
+    "description": "Hint in the popup footer. KEY is a keyboard shortcut such as ⌘K. \"Flow\" is a product name.",
+    "placeholders": {
+      "key": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsTitle": {
+    "message": "Einstellungen für Riptide",
+    "description": "Title of the settings page (browser tab)."
+  },
+  "autoRefreshDesc": {
+    "message": "Klickt auf die Flow-eigene Schaltfläche zum Aktualisieren (die Seite wird nicht neu geladen), sobald das Intervall abgelaufen ist und keine Aktivität mehr erkannt wird. Gewartet wird, solange die Maus bewegt, gescrollt oder getippt wird, ein Feld den Fokus hat, Text markiert ist oder ein Menü geöffnet ist.",
+    "description": "Description of the auto-refresh feature on the settings page."
+  },
+  "refreshHiddenNotify": {
+    "message": "Auch Tabs im Hintergrund aktualisieren (immer an, solange Desktop-Benachrichtigungen aktiviert sind)",
+    "description": "Checkbox label on the settings page. Background tabs always refresh while desktop notifications are on."
+  },
+  "showPill": {
+    "message": "Countdown neben der Aktualisieren-Schaltfläche von Flow anzeigen",
+    "description": "Checkbox label."
+  },
+  "changesDesc": {
+    "message": "Nach jeder Aktualisierung werden geänderte Zellen eingefärbt (beim Daraufzeigen erscheint der alte Wert) und neue Zeilen erhalten einen grünen Rand.",
+    "description": "Feature description on the settings page."
+  },
+  "titleBadge": {
+    "message": "Anzahl ungesehener Änderungen im Tab-Titel anzeigen, z. B. „(3) Versionen“",
+    "description": "Checkbox label. \"Versions\" is the name of a Flow page; translate it as a page title would be."
+  },
+  "clearOnHover": {
+    "message": "Beim Daraufzeigen wird eine hervorgehobene Zeile als gesehen markiert",
+    "description": "Checkbox label."
+  },
+  "notifyDesc": {
+    "message": "Systembenachrichtigung erhalten, wenn beim Aktualisieren Änderungen gefunden werden. Ein Klick darauf wechselt zum Tab. Solange Benachrichtigungen aktiviert sind, werden auch Tabs im Hintergrund weiter aktualisiert.",
+    "description": "Feature description on the settings page."
+  },
+  "onStatus": {
+    "message": "Wenn sich ein Status ändert",
+    "description": "Checkbox label: notify when a status field changes."
+  },
+  "onNewRows": {
+    "message": "Wenn neue Zeilen erscheinen",
+    "description": "Checkbox label."
+  },
+  "onAnyChange": {
+    "message": "Wenn sich ein anderes Feld ändert",
+    "description": "Checkbox label."
+  },
+  "onlyWhenAway": {
+    "message": "Nur wenn ich den Tab gerade nicht ansehe",
+    "description": "Checkbox label."
+  },
+  "testNotify": {
+    "message": "Testbenachrichtigung senden",
+    "description": "Button on the settings page and command palette entry: shows a sample desktop notification."
+  },
+  "testNotifyTitle": {
+    "message": "Riptide-Benachrichtigungen funktionieren",
+    "description": "Title of the sample desktop notification. \"Riptide\" is the product name."
+  },
+  "testNotifyBody": {
+    "message": "Solche Benachrichtigungen erscheinen, wenn beim Aktualisieren Änderungen gefunden werden.",
+    "description": "Text of the sample desktop notification."
+  },
+  "testNotifySent": {
+    "message": "Gesendet. Falls keine Benachrichtigung erschienen ist, Benachrichtigungen für den Browser in den Systemeinstellungen erlauben.",
+    "description": "Shown after sending the sample notification, in case the operating system blocks it."
+  },
+  "paletteDesc": {
+    "message": "Überallhin springen: „shot 1240“ oder „v 7290“ eingeben, den Namen einer Zeile auf der Seite, eine zuletzt besuchte Seite, ein Projekt oder einen Befehl. Die letzte Option durchsucht die gesamte Website.",
+    "description": "Feature description. Keep “shot 1240” and “v 7290” exactly as written: they are what the user types."
+  },
+  "shortcut": {
+    "message": "Tastenkürzel",
+    "description": "Label for the keyboard shortcut dropdown."
+  },
+  "copyDescHtml": {
+    "message": "Über die Palette ausgewählte Zeilen (oder alle Zeilen) für Tabellenkalkulationen, als CSV, als Markdown-Tabelle oder als IDs bzw. Links kopieren. Tastenkürzel: <kbd>⇧</kbd><kbd>C</kbd> kopiert für Tabellenkalkulationen.",
+    "description": "Feature description. Contains HTML: keep the <kbd> tags and their contents unchanged."
+  },
+  "altClickCell": {
+    "message": "$KEY$-Klick auf eine Zelle kopiert ihren Wert",
+    "description": "Checkbox label. KEY is \"Option\" on Mac or \"Alt\" elsewhere.",
+    "placeholders": {
+      "key": {
+        "content": "$1"
+      }
+    }
+  },
+  "includeHeader": {
+    "message": "Beim Kopieren von Zeilen Spaltennamen einschließen",
+    "description": "Checkbox label."
+  },
+  "shortcutsDesc": {
+    "message": "Einzeltasten-Kürzel auf Tabellenseiten. Bei der Eingabe in ein Feld sind sie deaktiviert.",
+    "description": "Feature description."
+  },
+  "rowRulesDesc": {
+    "message": "Zeilen (oder einzelne Zellen) einfärben, die einer Regel entsprechen. Die Spalte ist der Name im Tabellenkopf, z. B. „Status“ oder „Artist“. Statuswerte werden über Name oder Code erkannt („Pending Review“ oder „rev“). Die erste passende Regel gilt. Diese Farben sind nur im eigenen Browser sichtbar.",
+    "description": "Feature description. Keep “Status”, “Artist”, “Pending Review” and “rev” in English: they are Flow column names and values."
+  },
+  "addRule": {
+    "message": "Regel hinzufügen",
+    "description": "Button."
+  },
+  "presetMine": {
+    "message": "Mir zugewiesen",
+    "description": "Example rule button."
+  },
+  "presetReview": {
+    "message": "Review ausstehend",
+    "description": "Example rule button."
+  },
+  "presetNoDesc": {
+    "message": "Beschreibung fehlt",
+    "description": "Example rule button."
+  },
+  "myNameLabel": {
+    "message": "Mein Name in Flow (für „bin ich“)",
+    "description": "Label for a text field. The quoted text must match the translation of \"ruleOp_is_me\"."
+  },
+  "myNamePlaceholder": {
+    "message": "Automatisch erkannt",
+    "description": "Placeholder in the name field."
+  },
+  "myNameDetected": {
+    "message": "Erkannt: $NAME$",
+    "description": "Placeholder in the name field. NAME is a person's name.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "noRules": {
+    "message": "Noch keine Regeln.",
+    "description": "Shown when the user has no highlighting rules."
+  },
+  "ruleToggle": {
+    "message": "Regel ein/aus",
+    "description": "Tooltip on the checkbox that enables a rule."
+  },
+  "ruleColumnPlaceholder": {
+    "message": "Spalte, z. B. Status",
+    "description": "Placeholder. Keep \"Status\" in English: it is a Flow column name."
+  },
+  "ruleValuePlaceholder": {
+    "message": "Wert",
+    "description": "Placeholder."
+  },
+  "ruleColour": {
+    "message": "Farbe",
+    "description": "Tooltip on the colour picker."
+  },
+  "scopeRow": {
+    "message": "ganze Zeile",
+    "description": "Dropdown option: the rule colours the whole row. Lowercase, continues the rule sentence."
+  },
+  "scopeCell": {
+    "message": "nur diese Zelle",
+    "description": "Dropdown option: the rule colours only the matching cell. Lowercase, continues the rule sentence."
+  },
+  "moveUp": {
+    "message": "Nach oben",
+    "description": "Tooltip."
+  },
+  "moveDown": {
+    "message": "Nach unten",
+    "description": "Tooltip."
+  },
+  "deleteRule": {
+    "message": "Regel löschen",
+    "description": "Tooltip."
+  },
+  "ruleOp_is": {
+    "message": "ist",
+    "description": "Rule comparison, e.g. Status [is] rev. Lowercase."
+  },
+  "ruleOp_is_not": {
+    "message": "ist nicht",
+    "description": "Rule comparison. Lowercase."
+  },
+  "ruleOp_contains": {
+    "message": "enthält",
+    "description": "Rule comparison. Lowercase."
+  },
+  "ruleOp_not_contains": {
+    "message": "enthält nicht",
+    "description": "Rule comparison. Lowercase."
+  },
+  "ruleOp_empty": {
+    "message": "ist leer",
+    "description": "Rule comparison. Lowercase."
+  },
+  "ruleOp_not_empty": {
+    "message": "ist nicht leer",
+    "description": "Rule comparison. Lowercase."
+  },
+  "ruleOp_is_me": {
+    "message": "bin ich",
+    "description": "Rule comparison: the cell names the current user, e.g. Artist [is me]. Lowercase."
+  },
+  "thumbZoomTitle": {
+    "message": "Miniaturvorschau beim Daraufzeigen",
+    "description": "Section heading on the settings page."
+  },
+  "thumbZoomDesc": {
+    "message": "Beim Daraufzeigen wird eine Miniatur vergrößert angezeigt. Wenn Flow ein Bild in voller Auflösung hat, wird dieses verwendet.",
+    "description": "Feature description."
+  },
+  "previewWidth": {
+    "message": "Vorschaubreite",
+    "description": "Label for a number in pixels."
+  },
+  "hoverDelay": {
+    "message": "Verzögerung beim Daraufzeigen",
+    "description": "Label for a number in milliseconds."
+  },
+  "snippetsDescHtml": {
+    "message": "Den Auslöser und ein Kürzel in ein beliebiges Flow-Textfeld eingeben, z. B. <code id=\"triggerExample\">;;ok</code>, und es wird durch den Textbaustein ersetzt. Textbausteine lassen sich auch über die Befehlspalette einfügen. Platzhalter: <code>{date}</code>, <code>{time}</code>, <code>{me}</code>.",
+    "description": "Feature description. Contains HTML: keep every tag, the id attribute, and the text inside <code> unchanged."
+  },
+  "trigger": {
+    "message": "Auslöser",
+    "description": "Label for the characters that start a snippet, such as \";;\"."
+  },
+  "snippetKeyPlaceholder": {
+    "message": "kürzel",
+    "description": "Placeholder for a snippet's short code. Lowercase, one word."
+  },
+  "snippetTextPlaceholder": {
+    "message": "Text des Bausteins",
+    "description": "Placeholder."
+  },
+  "deleteSnippet": {
+    "message": "Textbaustein löschen",
+    "description": "Tooltip."
+  },
+  "addSnippet": {
+    "message": "Textbaustein hinzufügen",
+    "description": "Button."
+  },
+  "snippetDefaultOk": {
+    "message": "Freigegeben, danke!",
+    "description": "Default text for the \";;ok\" snippet, used in review notes."
+  },
+  "snippetDefaultNotes": {
+    "message": "Sieht insgesamt gut aus. Ein paar Anmerkungen:\n- \n- ",
+    "description": "Default text for the \";;notes\" snippet. Keep the line breaks and the \"- \" bullets."
+  },
+  "snippetDefaultWip": {
+    "message": "WIP-Feedback ({date}):\n- ",
+    "description": "Default text for the \";;wip\" snippet. WIP means work in progress. Keep {date} exactly as written, and the line break and \"- \" bullet."
+  },
+  "helpMoveCursor": {
+    "message": "Zeilencursor nach unten / oben bewegen",
+    "description": "Shortcut description for J / K."
+  },
+  "helpSelect": {
+    "message": "Cursorzeile auswählen oder Auswahl aufheben",
+    "description": "Shortcut description for X."
+  },
+  "helpOpen": {
+    "message": "Cursorzeile öffnen (⇧ öffnet sie in einem neuen Tab)",
+    "description": "Shortcut description for O or Enter. ⇧ is the Shift key symbol: keep it."
+  },
+  "helpCopyLink": {
+    "message": "Link der Cursorzeile kopieren",
+    "description": "Shortcut description for Y."
+  },
+  "helpCopyRows": {
+    "message": "Ausgewählte Zeilen für Tabellenkalkulationen kopieren",
+    "description": "Shortcut description for Shift+C."
+  },
+  "helpRefresh": {
+    "message": "Seitendaten aktualisieren",
+    "description": "Shortcut description for R, and a command palette entry."
+  },
+  "helpSearch": {
+    "message": "Suchfeld der Seite fokussieren",
+    "description": "Shortcut description for /."
+  },
+  "helpShowAll": {
+    "message": "Alle Tastenkürzel anzeigen",
+    "description": "Shortcut description for ? on the settings page."
+  },
+  "helpShowList": {
+    "message": "Diese Liste anzeigen",
+    "description": "Shortcut description for ?, shown inside the shortcut list itself."
+  },
+  "helpClearCursor": {
+    "message": "Zeilencursor entfernen",
+    "description": "Shortcut description for Esc."
+  },
+  "helpCopyCell": {
+    "message": "Einzelne Zelle kopieren",
+    "description": "Shortcut description for Alt-click."
+  },
+  "keyClick": {
+    "message": "$KEY$-Klick",
+    "description": "A key held while clicking, e.g. \"⌥ click\" or \"Alt click\".",
+    "placeholders": {
+      "key": {
+        "content": "$1"
+      }
+    }
+  },
+  "helpTitle": {
+    "message": "Tastenkürzel von Riptide",
+    "description": "Heading of the keyboard shortcut overlay."
+  },
+  "helpFooter": {
+    "message": "Während der Eingabe in ein Feld sind die Tastenkürzel deaktiviert. Zum Schließen eine beliebige Taste drücken.",
+    "description": "Footer of the keyboard shortcut overlay."
+  },
+  "pillPaused": {
+    "message": "↻ pausiert",
+    "description": "Very short status label. Keep the ↻ symbol."
+  },
+  "pillRefreshed": {
+    "message": "↻ aktualisiert",
+    "description": "Very short status label. Keep the ↻ symbol."
+  },
+  "pillWaiting": {
+    "message": "↻ wartet · $REASON$",
+    "description": "Very short status label. REASON is one of the short block reasons. Keep the ↻ symbol.",
+    "placeholders": {
+      "reason": {
+        "content": "$1"
+      }
+    }
+  },
+  "pillTitlePause": {
+    "message": "Riptide-Auto-Aktualisierung: $STATE$\nKlicken, um sie für diesen Tab zu pausieren.",
+    "description": "Tooltip. STATE is a sentence about the current state. Keep the line break.",
+    "placeholders": {
+      "state": {
+        "content": "$1"
+      }
+    }
+  },
+  "pillTitleResume": {
+    "message": "Riptide-Auto-Aktualisierung: $STATE$\nKlicken, um sie für diesen Tab fortzusetzen.",
+    "description": "Tooltip. STATE is a sentence about the current state. Keep the line break.",
+    "placeholders": {
+      "state": {
+        "content": "$1"
+      }
+    }
+  },
+  "statePaused": {
+    "message": "Für diesen Tab pausiert",
+    "description": "Auto-refresh state."
+  },
+  "stateJustRefreshed": {
+    "message": "Gerade aktualisiert",
+    "description": "Auto-refresh state."
+  },
+  "stateNext": {
+    "message": "Nächste Aktualisierung in $TIME$ (bei Inaktivität)",
+    "description": "Auto-refresh state. TIME is like \"1:30\" or \"45s\".",
+    "placeholders": {
+      "time": {
+        "content": "$1"
+      }
+    }
+  },
+  "stateDue": {
+    "message": "Aktualisierung fällig. Wartet: $REASON$",
+    "description": "Auto-refresh state. REASON is one of the long block reasons.",
+    "placeholders": {
+      "reason": {
+        "content": "$1"
+      }
+    }
+  },
+  "blockNoButtonShort": {
+    "message": "keine Schaltfläche",
+    "description": "Very short reason (1–2 words) auto-refresh is waiting."
+  },
+  "blockNoButton": {
+    "message": "Die Aktualisieren-Schaltfläche von Flow ist auf dieser Seite nicht vorhanden",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "blockBusyShort": {
+    "message": "beschäftigt",
+    "description": "Very short reason (1–2 words)."
+  },
+  "blockBusy": {
+    "message": "Flow ist beschäftigt (Aktualisieren-Schaltfläche deaktiviert)",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "blockHiddenShort": {
+    "message": "Tab verborgen",
+    "description": "Very short reason (1–2 words)."
+  },
+  "blockHidden": {
+    "message": "Der Tab ist im Hintergrund",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "blockActiveShort": {
+    "message": "aktiv",
+    "description": "Very short reason (1–2 words): the user is active."
+  },
+  "blockActive": {
+    "message": "Aktivität erkannt. Aktualisierung nach $SECONDS$ s ohne Aktivität",
+    "description": "Reason auto-refresh is waiting. SECONDS is a number; \"s\" is the abbreviation for seconds.",
+    "placeholders": {
+      "seconds": {
+        "content": "$1"
+      }
+    }
+  },
+  "blockDraggingShort": {
+    "message": "Ziehen",
+    "description": "Very short reason (1–2 words)."
+  },
+  "blockDragging": {
+    "message": "Eine Maustaste ist gedrückt",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "blockEditingShort": {
+    "message": "Bearbeitung",
+    "description": "Very short reason (1–2 words)."
+  },
+  "blockEditing": {
+    "message": "Ein Textfeld hat den Fokus. Zum Aktualisieren woanders klicken",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "blockSelectionShort": {
+    "message": "Auswahl",
+    "description": "Very short reason (1–2 words): text is selected."
+  },
+  "blockSelection": {
+    "message": "Text ist markiert",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "blockMenuShort": {
+    "message": "Menü offen",
+    "description": "Very short reason (1–2 words)."
+  },
+  "blockMenu": {
+    "message": "Ein Menü oder Dialogfeld ist geöffnet",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "noRefreshButton": {
+    "message": "Auf dieser Seite gibt es keine Aktualisieren-Schaltfläche von Flow",
+    "description": "Message."
+  },
+  "cmdPauseTab": {
+    "message": "Auto-Aktualisierung in diesem Tab pausieren",
+    "description": "Command palette entry."
+  },
+  "cmdResumeTab": {
+    "message": "Auto-Aktualisierung in diesem Tab fortsetzen",
+    "description": "Command palette entry."
+  },
+  "toastPaused": {
+    "message": "Auto-Aktualisierung für diesen Tab pausiert",
+    "description": "Message."
+  },
+  "toastResumed": {
+    "message": "Auto-Aktualisierung fortgesetzt",
+    "description": "Message."
+  },
+  "rowsChanged_one": {
+    "message": "$COUNT$ Zeile geändert",
+    "description": "Message after a refresh. Plural form \"one\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "rowsChanged_other": {
+    "message": "$COUNT$ Zeilen geändert",
+    "description": "Message after a refresh. Plural form \"other\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "was": {
+    "message": "Vorher:",
+    "description": "Tooltip label before a cell's previous value."
+  },
+  "empty": {
+    "message": "(leer)",
+    "description": "Shown in place of an empty previous value."
+  },
+  "notifyNew": {
+    "message": "Neu: $NAMES$",
+    "description": "Notification line. NAMES is a comma-separated list of new rows.",
+    "placeholders": {
+      "names": {
+        "content": "$1"
+      }
+    }
+  },
+  "notifyMore_one": {
+    "message": "+$COUNT$ weitere",
+    "description": "Appended after a list of names. Plural form \"one\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "notifyMore_other": {
+    "message": "+$COUNT$ weitere",
+    "description": "Appended after a list of names. Plural form \"other\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "notifyTitle_one": {
+    "message": "$COUNT$ Änderung in $PAGE$",
+    "description": "Notification title. PAGE is a Flow page name such as \"Versions\". Plural form \"one\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "page": {
+        "content": "$2"
+      }
+    }
+  },
+  "notifyTitle_other": {
+    "message": "$COUNT$ Änderungen in $PAGE$",
+    "description": "Notification title. Plural form \"other\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "page": {
+        "content": "$2"
+      }
+    }
+  },
+  "notifyDefaultTitle": {
+    "message": "Flow aktualisiert",
+    "description": "Fallback notification title. \"Flow\" is a product name."
+  },
+  "cmdClearChanges": {
+    "message": "Änderungsmarkierungen entfernen",
+    "description": "Command palette entry."
+  },
+  "paletteLabel": {
+    "message": "Befehlspalette von Riptide",
+    "description": "Accessible name of the palette dialog."
+  },
+  "palettePlaceholder": {
+    "message": "Springen zu… (z. B. „shot 1240“, ein Name oder ein Befehl)",
+    "description": "Placeholder in the palette search box. Keep “shot 1240” exactly as written: it is what the user types."
+  },
+  "groupGoTo": {
+    "message": "Gehe zu",
+    "description": "Result group heading."
+  },
+  "groupCommands": {
+    "message": "Befehle",
+    "description": "Result group heading."
+  },
+  "groupOnPage": {
+    "message": "Auf dieser Seite",
+    "description": "Result group heading."
+  },
+  "groupRecent": {
+    "message": "Zuletzt besucht",
+    "description": "Result group heading."
+  },
+  "groupProjects": {
+    "message": "Projekte",
+    "description": "Result group heading."
+  },
+  "groupSearch": {
+    "message": "Suche",
+    "description": "Result group heading."
+  },
+  "openDetailPage": {
+    "message": "Detailseite öffnen",
+    "description": "Subtitle on a result that opens a record's page."
+  },
+  "pageNumber": {
+    "message": "Seite $ID$",
+    "description": "A Flow page by number, e.g. \"Page 4521\".",
+    "placeholders": {
+      "id": {
+        "content": "$1"
+      }
+    }
+  },
+  "projectNumber": {
+    "message": "Projekt $ID$",
+    "description": "A Flow project by number, e.g. \"Project 122\".",
+    "placeholders": {
+      "id": {
+        "content": "$1"
+      }
+    }
+  },
+  "searchFlowFor": {
+    "message": "In Flow nach „$QUERY$“ suchen",
+    "description": "Last palette result: searches the whole Flow site. \"Flow\" is a product name.",
+    "placeholders": {
+      "query": {
+        "content": "$1"
+      }
+    }
+  },
+  "noSearchBox": {
+    "message": "Das Suchfeld von Flow wurde nicht gefunden",
+    "description": "Message."
+  },
+  "footMove": {
+    "message": "bewegen",
+    "description": "Palette footer hint after ↑ ↓ keys. Lowercase, one word."
+  },
+  "footOpen": {
+    "message": "öffnen",
+    "description": "Palette footer hint after the Enter key. Lowercase, one word."
+  },
+  "footNewTab": {
+    "message": "neuer Tab",
+    "description": "Palette footer hint after ⌘ Enter. Lowercase."
+  },
+  "footClose": {
+    "message": "schließen",
+    "description": "Palette footer hint after the Esc key. Lowercase, one word."
+  },
+  "noMatches": {
+    "message": "Keine Treffer",
+    "description": "Shown when the palette has no results."
+  },
+  "cmdOpenSettings": {
+    "message": "Einstellungen von Riptide öffnen",
+    "description": "Command palette entry."
+  },
+  "cmdClearRecent": {
+    "message": "Liste der zuletzt besuchten Seiten löschen",
+    "description": "Command palette entry."
+  },
+  "toastRecentCleared": {
+    "message": "Liste der zuletzt besuchten Seiten gelöscht",
+    "description": "Message."
+  },
+  "cmdShowShortcuts": {
+    "message": "Tastenkürzel anzeigen",
+    "description": "Command palette entry."
+  },
+  "formatTsv": {
+    "message": "für Tabellenkalkulationen",
+    "description": "Copy format, shown in parentheses after \"Copy 3 rows\". Tab-separated text that pastes into Excel or Google Sheets."
+  },
+  "formatCsv": {
+    "message": "CSV",
+    "description": "Copy format, shown in parentheses."
+  },
+  "formatMarkdown": {
+    "message": "Markdown-Tabelle",
+    "description": "Copy format, shown in parentheses."
+  },
+  "formatIds": {
+    "message": "IDs",
+    "description": "Copy format, shown in parentheses: record ID numbers."
+  },
+  "formatLinks": {
+    "message": "Links",
+    "description": "Copy format, shown in parentheses: page URLs."
+  },
+  "formatNamedLinks": {
+    "message": "Namen mit Links, Markdown",
+    "description": "Copy format, shown in parentheses."
+  },
+  "cmdCopySelected_one": {
+    "message": "$COUNT$ ausgewählte Zeile kopieren ($FORMAT$)",
+    "description": "Command palette entry. FORMAT is one of the copy formats. Plural form \"one\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "format": {
+        "content": "$2"
+      }
+    }
+  },
+  "cmdCopySelected_other": {
+    "message": "$COUNT$ ausgewählte Zeilen kopieren ($FORMAT$)",
+    "description": "Command palette entry. Plural form \"other\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "format": {
+        "content": "$2"
+      }
+    }
+  },
+  "cmdCopyAll": {
+    "message": "Alle Zeilen kopieren ($FORMAT$)",
+    "description": "Command palette entry. FORMAT is one of the copy formats.",
+    "placeholders": {
+      "format": {
+        "content": "$1"
+      }
+    }
+  },
+  "copiedRows_one": {
+    "message": "$COUNT$ Zeile kopiert ($FORMAT$)",
+    "description": "Message. Plural form \"one\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "format": {
+        "content": "$2"
+      }
+    }
+  },
+  "copiedRows_other": {
+    "message": "$COUNT$ Zeilen kopiert ($FORMAT$)",
+    "description": "Message. Plural form \"other\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "format": {
+        "content": "$2"
+      }
+    }
+  },
+  "copiedAllNote": {
+    "message": "Es war nichts ausgewählt, daher wurden alle Zeilen kopiert.",
+    "description": "Second line of the copy message."
+  },
+  "noRowsToCopy": {
+    "message": "Auf dieser Seite gibt es keine Zeilen zum Kopieren",
+    "description": "Message."
+  },
+  "copyFailed": {
+    "message": "Kopieren in die Zwischenablage fehlgeschlagen",
+    "description": "Message."
+  },
+  "cellEmpty": {
+    "message": "Diese Zelle ist leer",
+    "description": "Message."
+  },
+  "copiedValue": {
+    "message": "„$VALUE$“ kopiert",
+    "description": "Message. VALUE is the copied text.",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "copiedLink": {
+    "message": "Link zu $NAME$ kopiert",
+    "description": "Message. NAME is a record name such as a shot or version.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "snippetCopiedInstead": {
+    "message": "Kein Textfeld aktiv, daher wurde der Textbaustein stattdessen kopiert",
+    "description": "Message."
+  },
+  "cmdInsertSnippet": {
+    "message": "Textbaustein einfügen: $SNIPPET$ ($PREVIEW$)",
+    "description": "Command palette entry. SNIPPET is a short code like \";;ok\"; PREVIEW is the start of its text.",
+    "placeholders": {
+      "snippet": {
+        "content": "$1"
+      },
+      "preview": {
+        "content": "$2"
+      }
+    }
+  }
+}

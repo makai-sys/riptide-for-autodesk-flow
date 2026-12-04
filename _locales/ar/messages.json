@@ -1,0 +1,1157 @@
+{
+  "extName": {
+    "message": "Riptide for Autodesk Flow Production Tracking",
+    "description": "Extension name: the product name \"Riptide\" and the Autodesk product it works with. Keep it exactly as written, in English, in every language. At most 45 characters."
+  },
+  "extShortName": {
+    "message": "Riptide",
+    "description": "Short extension name, at most 12 characters. Keep it as \"Riptide\"."
+  },
+  "extDescription": {
+    "message": "إضافات غير رسمية لـ Autodesk Flow Production Tracking: تحديث تلقائي عند الخمول، وإبراز التغييرات، ولوحة أوامر، والمزيد.",
+    "description": "Extension description in the browser and the Chrome Web Store. At most 132 characters. \"Autodesk Flow Production Tracking\" is a product name: keep it in English."
+  },
+  "freeExtensionBy": {
+    "message": "إضافة مجانية من $COMPANY$",
+    "description": "Credit under the extension name. COMPANY is the company name \"Makai Systems\" shown as a link with its logo; keep it untranslated.",
+    "placeholders": {
+      "company": {
+        "content": "$1"
+      }
+    }
+  },
+  "saved": {
+    "message": "تم الحفظ",
+    "description": "Brief confirmation shown after a setting is saved."
+  },
+  "saveFailed": {
+    "message": "تعذّر الحفظ: $ERROR$",
+    "description": "Shown when saving settings fails. ERROR is the browser error message.",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "seconds": {
+    "message": "ثانية",
+    "description": "Time unit, in a dropdown and after a number field."
+  },
+  "minutes": {
+    "message": "دقيقة",
+    "description": "Time unit, in a dropdown."
+  },
+  "examples": {
+    "message": "أمثلة:",
+    "description": "Label before a list of example rule buttons."
+  },
+  "language": {
+    "message": "اللغة",
+    "description": "Label for the language picker on the settings page."
+  },
+  "languageAuto": {
+    "message": "تلقائي (لغة المتصفح)",
+    "description": "First option in the language picker: use the browser's language. The other options are each language's own name."
+  },
+  "featureAutoRefresh": {
+    "message": "التحديث التلقائي عند الخمول",
+    "description": "Feature name: automatically refreshes the page data once the user stops interacting."
+  },
+  "featureChanges": {
+    "message": "إبراز التغييرات",
+    "description": "Feature name: highlights grid cells that changed after a refresh."
+  },
+  "featureChangesDesc": {
+    "message": "تلوين الخلايا التي تغيّرت بعد التحديث",
+    "description": "One-line feature description in the popup."
+  },
+  "featureNotify": {
+    "message": "إشعارات سطح المكتب",
+    "description": "Feature name."
+  },
+  "featureNotifyDesc": {
+    "message": "إشعارك عندما يعثر التحديث على تغييرات",
+    "description": "One-line feature description in the popup."
+  },
+  "featurePalette": {
+    "message": "لوحة الأوامر",
+    "description": "Feature name: a search box opened with a keyboard shortcut, like in code editors."
+  },
+  "featurePaletteDesc": {
+    "message": "الانتقال إلى أي شيء باختصار",
+    "description": "One-line feature description in the popup."
+  },
+  "featureCopy": {
+    "message": "أدوات النسخ",
+    "description": "Feature name: tools for copying grid rows to the clipboard."
+  },
+  "featureCopyDesc": {
+    "message": "نسخ الصفوف لجداول البيانات أو بتنسيق CSV أو Markdown",
+    "description": "One-line feature description in the popup."
+  },
+  "featureShortcuts": {
+    "message": "اختصارات لوحة المفاتيح",
+    "description": "Feature name."
+  },
+  "featureShortcutsDesc": {
+    "message": "J/K، X، O، R، /، ? في صفحات الجداول",
+    "description": "One-line feature description in the popup. Keep the key letters as they are."
+  },
+  "featureRowRules": {
+    "message": "قواعد إبراز الصفوف",
+    "description": "Feature name: colour grid rows that match user-defined rules."
+  },
+  "featureRowRulesDesc": {
+    "message": "تلوين الصفوف التي تطابق قواعدك",
+    "description": "One-line feature description in the popup."
+  },
+  "featureThumbZoom": {
+    "message": "معاينة الصور المصغّرة",
+    "description": "Feature name: shows a larger image when hovering a thumbnail."
+  },
+  "featureThumbZoomDesc": {
+    "message": "مرِّر المؤشر فوق صورة مصغّرة لتكبيرها",
+    "description": "One-line feature description in the popup."
+  },
+  "featureSnippets": {
+    "message": "مقتطفات الملاحظات",
+    "description": "Feature name: short codes that expand into saved text."
+  },
+  "featureSnippetsDesc": {
+    "message": "توسيع الرموز القصيرة إلى نص",
+    "description": "One-line feature description in the popup."
+  },
+  "autoRefreshToggleTitle": {
+    "message": "تشغيل التحديث التلقائي أو إيقافه في كل علامات تبويب Flow",
+    "description": "Tooltip on the auto-refresh on/off switch. \"Flow\" is a product name."
+  },
+  "refreshEvery": {
+    "message": "التحديث كل",
+    "description": "Label before a number and a time unit, e.g. \"Refresh every [2] [minutes]\"."
+  },
+  "intervalUnit": {
+    "message": "وحدة الفاصل الزمني",
+    "description": "Accessible label for the seconds/minutes dropdown."
+  },
+  "idleFor": {
+    "message": "بعد خمولي لمدة",
+    "description": "Label before a number of seconds, e.g. \"Once I've been idle for [20] seconds\"."
+  },
+  "refreshHidden": {
+    "message": "تحديث علامات التبويب في الخلفية أيضًا",
+    "description": "Checkbox label."
+  },
+  "features": {
+    "message": "الميزات",
+    "description": "Heading above the list of feature switches."
+  },
+  "allSettings": {
+    "message": "كل الإعدادات",
+    "description": "Button that opens the full settings page."
+  },
+  "paletteHint": {
+    "message": "اضغط على $KEY$ في Flow",
+    "description": "Hint in the popup footer. KEY is a keyboard shortcut such as ⌘K. \"Flow\" is a product name.",
+    "placeholders": {
+      "key": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsTitle": {
+    "message": "إعدادات Riptide",
+    "description": "Title of the settings page (browser tab)."
+  },
+  "autoRefreshDesc": {
+    "message": "ينقر على زر التحديث الخاص بـ Flow (دون إعادة تحميل الصفحة) بعد انقضاء الفاصل الزمني وعندما تكون خاملاً. وينتظر أثناء تحريك الماوس أو التمرير أو الكتابة، أو عند التركيز على حقل، أو تحديد نص، أو فتح قائمة.",
+    "description": "Description of the auto-refresh feature on the settings page."
+  },
+  "refreshHiddenNotify": {
+    "message": "تحديث علامات التبويب في الخلفية أيضًا (مفعَّل دائمًا أثناء تشغيل إشعارات سطح المكتب)",
+    "description": "Checkbox label on the settings page. Background tabs always refresh while desktop notifications are on."
+  },
+  "showPill": {
+    "message": "عرض العدّ التنازلي بجانب زر التحديث في Flow",
+    "description": "Checkbox label."
+  },
+  "changesDesc": {
+    "message": "بعد كل تحديث، تُلوَّن الخلايا التي تغيّرت (مرِّر المؤشر فوق إحداها لرؤية قيمتها السابقة)، وتظهر حافة خضراء على الصفوف الجديدة.",
+    "description": "Feature description on the settings page."
+  },
+  "titleBadge": {
+    "message": "عرض عدد التغييرات التي لم تطّلع عليها في عنوان علامة التبويب، مثل “(3) الإصدارات”",
+    "description": "Checkbox label. \"Versions\" is the name of a Flow page; translate it as a page title would be."
+  },
+  "clearOnHover": {
+    "message": "تمرير المؤشر فوق صف مُبرَز يجعله مُطّلَعًا عليه",
+    "description": "Checkbox label."
+  },
+  "notifyDesc": {
+    "message": "تلقَّ إشعارًا من النظام عندما يعثر التحديث على تغييرات، وانقر عليه للانتقال إلى علامة التبويب. طالما الإشعارات مفعَّلة، تستمر علامات التبويب في الخلفية في التحديث أيضًا.",
+    "description": "Feature description on the settings page."
+  },
+  "onStatus": {
+    "message": "عند تغيُّر حالة",
+    "description": "Checkbox label: notify when a status field changes."
+  },
+  "onNewRows": {
+    "message": "عند ظهور صفوف جديدة",
+    "description": "Checkbox label."
+  },
+  "onAnyChange": {
+    "message": "عند تغيُّر أي حقل آخر",
+    "description": "Checkbox label."
+  },
+  "onlyWhenAway": {
+    "message": "فقط عندما لا أنظر إلى علامة التبويب",
+    "description": "Checkbox label."
+  },
+  "testNotify": {
+    "message": "إرسال إشعار تجريبي",
+    "description": "Button on the settings page and command palette entry: shows a sample desktop notification."
+  },
+  "testNotifyTitle": {
+    "message": "إشعارات Riptide تعمل",
+    "description": "Title of the sample desktop notification. \"Riptide\" is the product name."
+  },
+  "testNotifyBody": {
+    "message": "ستصلك إشعارات مثل هذا عندما يعثر التحديث على تغييرات.",
+    "description": "Text of the sample desktop notification."
+  },
+  "testNotifySent": {
+    "message": "تم الإرسال. إذا لم يظهر أي إشعار، فاسمح بإشعارات المتصفح من إعدادات النظام.",
+    "description": "Shown after sending the sample notification, in case the operating system blocks it."
+  },
+  "paletteDesc": {
+    "message": "انتقل إلى أي شيء: اكتب “shot 1240” أو “v 7290”، أو اسم صف في الصفحة، أو صفحة حديثة، أو مشروعًا، أو أمرًا. ويبحث الخيار الأخير في الموقع بأكمله.",
+    "description": "Feature description. Keep “shot 1240” and “v 7290” exactly as written: they are what the user types."
+  },
+  "shortcut": {
+    "message": "الاختصار",
+    "description": "Label for the keyboard shortcut dropdown."
+  },
+  "copyDescHtml": {
+    "message": "من لوحة الأوامر، انسخ الصفوف المحدّدة (أو كل الصفوف) لجداول البيانات، أو بتنسيق CSV، أو كجدول Markdown، أو كمعرّفات أو روابط. الاختصار: <kbd>⇧</kbd><kbd>C</kbd> ينسخ لجداول البيانات.",
+    "description": "Feature description. Contains HTML: keep the <kbd> tags and their contents unchanged."
+  },
+  "altClickCell": {
+    "message": "انقر على خلية مع الضغط على $KEY$ لنسخ قيمتها",
+    "description": "Checkbox label. KEY is \"Option\" on Mac or \"Alt\" elsewhere.",
+    "placeholders": {
+      "key": {
+        "content": "$1"
+      }
+    }
+  },
+  "includeHeader": {
+    "message": "تضمين أسماء الأعمدة عند نسخ الصفوف",
+    "description": "Checkbox label."
+  },
+  "shortcutsDesc": {
+    "message": "اختصارات بمفتاح واحد في صفحات الجداول. وتتوقف أثناء الكتابة في حقل.",
+    "description": "Feature description."
+  },
+  "rowRulesDesc": {
+    "message": "لوِّن الصفوف (أو خلايا منفردة) التي تطابق قاعدة. العمود هو الاسم الظاهر في رأس الجدول، مثل “Status” أو “Artist”. وتُطابَق قيم Status بالاسم أو الرمز (“Pending Review” أو “rev”). وتُطبَّق أول قاعدة مطابقة. لا تظهر هذه الألوان إلا في متصفحك.",
+    "description": "Feature description. Keep “Status”, “Artist”, “Pending Review” and “rev” in English: they are Flow column names and values."
+  },
+  "addRule": {
+    "message": "إضافة قاعدة",
+    "description": "Button."
+  },
+  "presetMine": {
+    "message": "مُسنَد إليّ",
+    "description": "Example rule button."
+  },
+  "presetReview": {
+    "message": "بانتظار المراجعة",
+    "description": "Example rule button."
+  },
+  "presetNoDesc": {
+    "message": "بلا وصف",
+    "description": "Example rule button."
+  },
+  "myNameLabel": {
+    "message": "اسمي في Flow (لقاعدة “هو أنا”)",
+    "description": "Label for a text field. The quoted text must match the translation of \"ruleOp_is_me\"."
+  },
+  "myNamePlaceholder": {
+    "message": "يُكتشَف تلقائيًا",
+    "description": "Placeholder in the name field."
+  },
+  "myNameDetected": {
+    "message": "الاسم المكتشَف: $NAME$",
+    "description": "Placeholder in the name field. NAME is a person's name.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "noRules": {
+    "message": "لا توجد قواعد بعد.",
+    "description": "Shown when the user has no highlighting rules."
+  },
+  "ruleToggle": {
+    "message": "تشغيل القاعدة أو إيقافها",
+    "description": "Tooltip on the checkbox that enables a rule."
+  },
+  "ruleColumnPlaceholder": {
+    "message": "العمود، مثل Status",
+    "description": "Placeholder. Keep \"Status\" in English: it is a Flow column name."
+  },
+  "ruleValuePlaceholder": {
+    "message": "القيمة",
+    "description": "Placeholder."
+  },
+  "ruleColour": {
+    "message": "اللون",
+    "description": "Tooltip on the colour picker."
+  },
+  "scopeRow": {
+    "message": "الصف بأكمله",
+    "description": "Dropdown option: the rule colours the whole row. Lowercase, continues the rule sentence."
+  },
+  "scopeCell": {
+    "message": "تلك الخلية فقط",
+    "description": "Dropdown option: the rule colours only the matching cell. Lowercase, continues the rule sentence."
+  },
+  "moveUp": {
+    "message": "نقل لأعلى",
+    "description": "Tooltip."
+  },
+  "moveDown": {
+    "message": "نقل لأسفل",
+    "description": "Tooltip."
+  },
+  "deleteRule": {
+    "message": "حذف القاعدة",
+    "description": "Tooltip."
+  },
+  "ruleOp_is": {
+    "message": "يساوي",
+    "description": "Rule comparison, e.g. Status [is] rev. Lowercase."
+  },
+  "ruleOp_is_not": {
+    "message": "لا يساوي",
+    "description": "Rule comparison. Lowercase."
+  },
+  "ruleOp_contains": {
+    "message": "يحتوي على",
+    "description": "Rule comparison. Lowercase."
+  },
+  "ruleOp_not_contains": {
+    "message": "لا يحتوي على",
+    "description": "Rule comparison. Lowercase."
+  },
+  "ruleOp_empty": {
+    "message": "فارغ",
+    "description": "Rule comparison. Lowercase."
+  },
+  "ruleOp_not_empty": {
+    "message": "غير فارغ",
+    "description": "Rule comparison. Lowercase."
+  },
+  "ruleOp_is_me": {
+    "message": "هو أنا",
+    "description": "Rule comparison: the cell names the current user, e.g. Artist [is me]. Lowercase."
+  },
+  "thumbZoomTitle": {
+    "message": "معاينة الصورة المصغّرة عند تمرير المؤشر",
+    "description": "Section heading on the settings page."
+  },
+  "thumbZoomDesc": {
+    "message": "مرِّر المؤشر فوق صورة مصغّرة لرؤيتها بحجم أكبر. وتُعرض الصورة بالدقة الكاملة عند توفّرها في Flow.",
+    "description": "Feature description."
+  },
+  "previewWidth": {
+    "message": "عرض المعاينة",
+    "description": "Label for a number in pixels."
+  },
+  "hoverDelay": {
+    "message": "مهلة التمرير",
+    "description": "Label for a number in milliseconds."
+  },
+  "snippetsDescHtml": {
+    "message": "اكتب البادئة والرمز في أي حقل نصي في Flow، مثل <code id=\"triggerExample\">;;ok</code>، وسيتحوّل إلى نص المقتطف. ويمكنك أيضًا إدراج مقتطف من لوحة الأوامر. العناصر النائبة: <code>{date}</code>، و<code>{time}</code>، و<code>{me}</code>.",
+    "description": "Feature description. Contains HTML: keep every tag, the id attribute, and the text inside <code> unchanged."
+  },
+  "trigger": {
+    "message": "البادئة",
+    "description": "Label for the characters that start a snippet, such as \";;\"."
+  },
+  "snippetKeyPlaceholder": {
+    "message": "الرمز",
+    "description": "Placeholder for a snippet's short code. Lowercase, one word."
+  },
+  "snippetTextPlaceholder": {
+    "message": "نص المقتطف",
+    "description": "Placeholder."
+  },
+  "deleteSnippet": {
+    "message": "حذف المقتطف",
+    "description": "Tooltip."
+  },
+  "addSnippet": {
+    "message": "إضافة مقتطف",
+    "description": "Button."
+  },
+  "snippetDefaultOk": {
+    "message": "تمت الموافقة، شكرًا!",
+    "description": "Default text for the \";;ok\" snippet, used in review notes."
+  },
+  "snippetDefaultNotes": {
+    "message": "يبدو جيدًا بشكل عام. بعض الملاحظات:\n- \n- ",
+    "description": "Default text for the \";;notes\" snippet. Keep the line breaks and the \"- \" bullets."
+  },
+  "snippetDefaultWip": {
+    "message": "ملاحظات على العمل الجاري ({date}):\n- ",
+    "description": "Default text for the \";;wip\" snippet. WIP means work in progress. Keep {date} exactly as written, and the line break and \"- \" bullet."
+  },
+  "helpMoveCursor": {
+    "message": "نقل مؤشر الصف لأسفل / لأعلى",
+    "description": "Shortcut description for J / K."
+  },
+  "helpSelect": {
+    "message": "تحديد صف المؤشر أو إلغاء تحديده",
+    "description": "Shortcut description for X."
+  },
+  "helpOpen": {
+    "message": "فتح صف المؤشر (مع ⇧ يُفتح في علامة تبويب جديدة)",
+    "description": "Shortcut description for O or Enter. ⇧ is the Shift key symbol: keep it."
+  },
+  "helpCopyLink": {
+    "message": "نسخ رابط صف المؤشر",
+    "description": "Shortcut description for Y."
+  },
+  "helpCopyRows": {
+    "message": "نسخ الصفوف المحدّدة لجداول البيانات",
+    "description": "Shortcut description for Shift+C."
+  },
+  "helpRefresh": {
+    "message": "تحديث بيانات الصفحة",
+    "description": "Shortcut description for R, and a command palette entry."
+  },
+  "helpSearch": {
+    "message": "الانتقال إلى مربع البحث في الصفحة",
+    "description": "Shortcut description for /."
+  },
+  "helpShowAll": {
+    "message": "عرض كل الاختصارات",
+    "description": "Shortcut description for ? on the settings page."
+  },
+  "helpShowList": {
+    "message": "عرض هذه القائمة",
+    "description": "Shortcut description for ?, shown inside the shortcut list itself."
+  },
+  "helpClearCursor": {
+    "message": "إزالة مؤشر الصف",
+    "description": "Shortcut description for Esc."
+  },
+  "helpCopyCell": {
+    "message": "نسخ خلية واحدة",
+    "description": "Shortcut description for Alt-click."
+  },
+  "keyClick": {
+    "message": "$KEY$ + نقرة",
+    "description": "A key held while clicking, e.g. \"⌥ click\" or \"Alt click\".",
+    "placeholders": {
+      "key": {
+        "content": "$1"
+      }
+    }
+  },
+  "helpTitle": {
+    "message": "اختصارات Riptide",
+    "description": "Heading of the keyboard shortcut overlay."
+  },
+  "helpFooter": {
+    "message": "تتوقف الاختصارات أثناء الكتابة في حقل. اضغط على أي مفتاح للإغلاق.",
+    "description": "Footer of the keyboard shortcut overlay."
+  },
+  "pillPaused": {
+    "message": "↻ متوقف مؤقتًا",
+    "description": "Very short status label. Keep the ↻ symbol."
+  },
+  "pillRefreshed": {
+    "message": "↻ تم التحديث",
+    "description": "Very short status label. Keep the ↻ symbol."
+  },
+  "pillWaiting": {
+    "message": "↻ في الانتظار · $REASON$",
+    "description": "Very short status label. REASON is one of the short block reasons. Keep the ↻ symbol.",
+    "placeholders": {
+      "reason": {
+        "content": "$1"
+      }
+    }
+  },
+  "pillTitlePause": {
+    "message": "التحديث التلقائي في Riptide: $STATE$\nانقر لإيقافه مؤقتًا في علامة التبويب هذه.",
+    "description": "Tooltip. STATE is a sentence about the current state. Keep the line break.",
+    "placeholders": {
+      "state": {
+        "content": "$1"
+      }
+    }
+  },
+  "pillTitleResume": {
+    "message": "التحديث التلقائي في Riptide: $STATE$\nانقر لاستئنافه في علامة التبويب هذه.",
+    "description": "Tooltip. STATE is a sentence about the current state. Keep the line break.",
+    "placeholders": {
+      "state": {
+        "content": "$1"
+      }
+    }
+  },
+  "statePaused": {
+    "message": "متوقف مؤقتًا في علامة التبويب هذه",
+    "description": "Auto-refresh state."
+  },
+  "stateJustRefreshed": {
+    "message": "تم التحديث للتو",
+    "description": "Auto-refresh state."
+  },
+  "stateNext": {
+    "message": "التحديث التالي بعد $TIME$ (عندما تكون خاملاً)",
+    "description": "Auto-refresh state. TIME is like \"1:30\" or \"45s\".",
+    "placeholders": {
+      "time": {
+        "content": "$1"
+      }
+    }
+  },
+  "stateDue": {
+    "message": "حان موعد التحديث. في الانتظار: $REASON$",
+    "description": "Auto-refresh state. REASON is one of the long block reasons.",
+    "placeholders": {
+      "reason": {
+        "content": "$1"
+      }
+    }
+  },
+  "blockNoButtonShort": {
+    "message": "لا يوجد زر",
+    "description": "Very short reason (1–2 words) auto-refresh is waiting."
+  },
+  "blockNoButton": {
+    "message": "زر التحديث في Flow غير موجود في هذه الصفحة",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "blockBusyShort": {
+    "message": "مشغول",
+    "description": "Very short reason (1–2 words)."
+  },
+  "blockBusy": {
+    "message": "Flow مشغول (زر التحديث معطّل)",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "blockHiddenShort": {
+    "message": "تبويب مخفي",
+    "description": "Very short reason (1–2 words)."
+  },
+  "blockHidden": {
+    "message": "علامة التبويب في الخلفية",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "blockActiveShort": {
+    "message": "نشاط",
+    "description": "Very short reason (1–2 words): the user is active."
+  },
+  "blockActive": {
+    "message": "أنت نشِط. سيتم التحديث بعد $SECONDS$ ثانية بلا نشاط",
+    "description": "Reason auto-refresh is waiting. SECONDS is a number; \"s\" is the abbreviation for seconds.",
+    "placeholders": {
+      "seconds": {
+        "content": "$1"
+      }
+    }
+  },
+  "blockDraggingShort": {
+    "message": "سحب",
+    "description": "Very short reason (1–2 words)."
+  },
+  "blockDragging": {
+    "message": "أحد أزرار الماوس مضغوط",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "blockEditingShort": {
+    "message": "تحرير",
+    "description": "Very short reason (1–2 words)."
+  },
+  "blockEditing": {
+    "message": "التركيز على حقل نصي. انقر في مكان آخر للسماح بالتحديث",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "blockSelectionShort": {
+    "message": "تحديد",
+    "description": "Very short reason (1–2 words): text is selected."
+  },
+  "blockSelection": {
+    "message": "هناك نص محدّد",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "blockMenuShort": {
+    "message": "قائمة مفتوحة",
+    "description": "Very short reason (1–2 words)."
+  },
+  "blockMenu": {
+    "message": "هناك قائمة أو مربع حوار مفتوح",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "noRefreshButton": {
+    "message": "لا يوجد زر تحديث Flow في هذه الصفحة",
+    "description": "Message."
+  },
+  "cmdPauseTab": {
+    "message": "إيقاف التحديث التلقائي مؤقتًا في علامة التبويب هذه",
+    "description": "Command palette entry."
+  },
+  "cmdResumeTab": {
+    "message": "استئناف التحديث التلقائي في علامة التبويب هذه",
+    "description": "Command palette entry."
+  },
+  "toastPaused": {
+    "message": "تم إيقاف التحديث التلقائي مؤقتًا في علامة التبويب هذه",
+    "description": "Message."
+  },
+  "toastResumed": {
+    "message": "تم استئناف التحديث التلقائي",
+    "description": "Message."
+  },
+  "rowsChanged_one": {
+    "message": "تغيّر صف واحد",
+    "description": "Message after a refresh. Plural form \"one\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "rowsChanged_other": {
+    "message": "تغيّر $COUNT$ صف",
+    "description": "Message after a refresh. Plural form \"other\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "rowsChanged_zero": {
+    "message": "لم يتغيّر أي صف",
+    "description": "Message after a refresh. Plural form \"zero\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "rowsChanged_two": {
+    "message": "تغيّر صفّان",
+    "description": "Message after a refresh. Plural form \"two\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "rowsChanged_few": {
+    "message": "تغيّرت $COUNT$ صفوف",
+    "description": "Message after a refresh. Plural form \"few\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "rowsChanged_many": {
+    "message": "تغيّر $COUNT$ صفًا",
+    "description": "Message after a refresh. Plural form \"many\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "was": {
+    "message": "القيمة السابقة:",
+    "description": "Tooltip label before a cell's previous value."
+  },
+  "empty": {
+    "message": "(فارغ)",
+    "description": "Shown in place of an empty previous value."
+  },
+  "notifyNew": {
+    "message": "جديد: $NAMES$",
+    "description": "Notification line. NAMES is a comma-separated list of new rows.",
+    "placeholders": {
+      "names": {
+        "content": "$1"
+      }
+    }
+  },
+  "notifyMore_one": {
+    "message": "+$COUNT$ آخر",
+    "description": "Appended after a list of names. Plural form \"one\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "notifyMore_other": {
+    "message": "+$COUNT$ أخرى",
+    "description": "Appended after a list of names. Plural form \"other\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "notifyMore_zero": {
+    "message": "+$COUNT$ أخرى",
+    "description": "Appended after a list of names. Plural form \"zero\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "notifyMore_two": {
+    "message": "+$COUNT$ أخرى",
+    "description": "Appended after a list of names. Plural form \"two\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "notifyMore_few": {
+    "message": "+$COUNT$ أخرى",
+    "description": "Appended after a list of names. Plural form \"few\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "notifyMore_many": {
+    "message": "+$COUNT$ أخرى",
+    "description": "Appended after a list of names. Plural form \"many\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "notifyTitle_one": {
+    "message": "تحديث واحد في $PAGE$",
+    "description": "Notification title. PAGE is a Flow page name such as \"Versions\". Plural form \"one\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "page": {
+        "content": "$2"
+      }
+    }
+  },
+  "notifyTitle_other": {
+    "message": "$COUNT$ تحديث في $PAGE$",
+    "description": "Notification title. Plural form \"other\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "page": {
+        "content": "$2"
+      }
+    }
+  },
+  "notifyTitle_zero": {
+    "message": "لا توجد تحديثات في $PAGE$",
+    "description": "Notification title. Plural form \"zero\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "page": {
+        "content": "$2"
+      }
+    }
+  },
+  "notifyTitle_two": {
+    "message": "تحديثان في $PAGE$",
+    "description": "Notification title. Plural form \"two\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "page": {
+        "content": "$2"
+      }
+    }
+  },
+  "notifyTitle_few": {
+    "message": "$COUNT$ تحديثات في $PAGE$",
+    "description": "Notification title. Plural form \"few\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "page": {
+        "content": "$2"
+      }
+    }
+  },
+  "notifyTitle_many": {
+    "message": "$COUNT$ تحديثًا في $PAGE$",
+    "description": "Notification title. Plural form \"many\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "page": {
+        "content": "$2"
+      }
+    }
+  },
+  "notifyDefaultTitle": {
+    "message": "تم تحديث Flow",
+    "description": "Fallback notification title. \"Flow\" is a product name."
+  },
+  "cmdClearChanges": {
+    "message": "محو إبراز التغييرات",
+    "description": "Command palette entry."
+  },
+  "paletteLabel": {
+    "message": "لوحة أوامر Riptide",
+    "description": "Accessible name of the palette dialog."
+  },
+  "palettePlaceholder": {
+    "message": "انتقال إلى… (مثل “shot 1240”، أو اسم، أو أمر)",
+    "description": "Placeholder in the palette search box. Keep “shot 1240” exactly as written: it is what the user types."
+  },
+  "groupGoTo": {
+    "message": "انتقال إلى",
+    "description": "Result group heading."
+  },
+  "groupCommands": {
+    "message": "الأوامر",
+    "description": "Result group heading."
+  },
+  "groupOnPage": {
+    "message": "في هذه الصفحة",
+    "description": "Result group heading."
+  },
+  "groupRecent": {
+    "message": "الحديثة",
+    "description": "Result group heading."
+  },
+  "groupProjects": {
+    "message": "المشاريع",
+    "description": "Result group heading."
+  },
+  "groupSearch": {
+    "message": "البحث",
+    "description": "Result group heading."
+  },
+  "openDetailPage": {
+    "message": "فتح صفحة التفاصيل",
+    "description": "Subtitle on a result that opens a record's page."
+  },
+  "pageNumber": {
+    "message": "الصفحة $ID$",
+    "description": "A Flow page by number, e.g. \"Page 4521\".",
+    "placeholders": {
+      "id": {
+        "content": "$1"
+      }
+    }
+  },
+  "projectNumber": {
+    "message": "المشروع $ID$",
+    "description": "A Flow project by number, e.g. \"Project 122\".",
+    "placeholders": {
+      "id": {
+        "content": "$1"
+      }
+    }
+  },
+  "searchFlowFor": {
+    "message": "البحث في Flow عن “$QUERY$”",
+    "description": "Last palette result: searches the whole Flow site. \"Flow\" is a product name.",
+    "placeholders": {
+      "query": {
+        "content": "$1"
+      }
+    }
+  },
+  "noSearchBox": {
+    "message": "تعذّر العثور على مربع البحث في موقع Flow",
+    "description": "Message."
+  },
+  "footMove": {
+    "message": "تنقّل",
+    "description": "Palette footer hint after ↑ ↓ keys. Lowercase, one word."
+  },
+  "footOpen": {
+    "message": "فتح",
+    "description": "Palette footer hint after the Enter key. Lowercase, one word."
+  },
+  "footNewTab": {
+    "message": "علامة تبويب جديدة",
+    "description": "Palette footer hint after ⌘ Enter. Lowercase."
+  },
+  "footClose": {
+    "message": "إغلاق",
+    "description": "Palette footer hint after the Esc key. Lowercase, one word."
+  },
+  "noMatches": {
+    "message": "لا توجد نتائج مطابقة",
+    "description": "Shown when the palette has no results."
+  },
+  "cmdOpenSettings": {
+    "message": "فتح إعدادات Riptide",
+    "description": "Command palette entry."
+  },
+  "cmdClearRecent": {
+    "message": "محو قائمة الصفحات الحديثة",
+    "description": "Command palette entry."
+  },
+  "toastRecentCleared": {
+    "message": "تم محو الصفحات الحديثة",
+    "description": "Message."
+  },
+  "cmdShowShortcuts": {
+    "message": "عرض اختصارات لوحة المفاتيح",
+    "description": "Command palette entry."
+  },
+  "formatTsv": {
+    "message": "لجداول البيانات",
+    "description": "Copy format, shown in parentheses after \"Copy 3 rows\". Tab-separated text that pastes into Excel or Google Sheets."
+  },
+  "formatCsv": {
+    "message": "CSV",
+    "description": "Copy format, shown in parentheses."
+  },
+  "formatMarkdown": {
+    "message": "جدول Markdown",
+    "description": "Copy format, shown in parentheses."
+  },
+  "formatIds": {
+    "message": "المعرّفات",
+    "description": "Copy format, shown in parentheses: record ID numbers."
+  },
+  "formatLinks": {
+    "message": "الروابط",
+    "description": "Copy format, shown in parentheses: page URLs."
+  },
+  "formatNamedLinks": {
+    "message": "الأسماء مع الروابط، Markdown",
+    "description": "Copy format, shown in parentheses."
+  },
+  "cmdCopySelected_one": {
+    "message": "نسخ الصف المحدّد ($FORMAT$)",
+    "description": "Command palette entry. FORMAT is one of the copy formats. Plural form \"one\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "format": {
+        "content": "$2"
+      }
+    }
+  },
+  "cmdCopySelected_other": {
+    "message": "نسخ $COUNT$ صف محدّد ($FORMAT$)",
+    "description": "Command palette entry. Plural form \"other\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "format": {
+        "content": "$2"
+      }
+    }
+  },
+  "cmdCopySelected_zero": {
+    "message": "نسخ $COUNT$ صف محدّد ($FORMAT$)",
+    "description": "Command palette entry. Plural form \"zero\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "format": {
+        "content": "$2"
+      }
+    }
+  },
+  "cmdCopySelected_two": {
+    "message": "نسخ الصفّين المحدّدين ($FORMAT$)",
+    "description": "Command palette entry. Plural form \"two\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "format": {
+        "content": "$2"
+      }
+    }
+  },
+  "cmdCopySelected_few": {
+    "message": "نسخ $COUNT$ صفوف محدّدة ($FORMAT$)",
+    "description": "Command palette entry. Plural form \"few\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "format": {
+        "content": "$2"
+      }
+    }
+  },
+  "cmdCopySelected_many": {
+    "message": "نسخ $COUNT$ صفًا محدّدًا ($FORMAT$)",
+    "description": "Command palette entry. Plural form \"many\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "format": {
+        "content": "$2"
+      }
+    }
+  },
+  "cmdCopyAll": {
+    "message": "نسخ كل الصفوف ($FORMAT$)",
+    "description": "Command palette entry. FORMAT is one of the copy formats.",
+    "placeholders": {
+      "format": {
+        "content": "$1"
+      }
+    }
+  },
+  "copiedRows_one": {
+    "message": "تم نسخ صف واحد ($FORMAT$)",
+    "description": "Message. Plural form \"one\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "format": {
+        "content": "$2"
+      }
+    }
+  },
+  "copiedRows_other": {
+    "message": "تم نسخ $COUNT$ صف ($FORMAT$)",
+    "description": "Message. Plural form \"other\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "format": {
+        "content": "$2"
+      }
+    }
+  },
+  "copiedRows_zero": {
+    "message": "لم يُنسخ أي صف ($FORMAT$)",
+    "description": "Message. Plural form \"zero\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "format": {
+        "content": "$2"
+      }
+    }
+  },
+  "copiedRows_two": {
+    "message": "تم نسخ صفّين ($FORMAT$)",
+    "description": "Message. Plural form \"two\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "format": {
+        "content": "$2"
+      }
+    }
+  },
+  "copiedRows_few": {
+    "message": "تم نسخ $COUNT$ صفوف ($FORMAT$)",
+    "description": "Message. Plural form \"few\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "format": {
+        "content": "$2"
+      }
+    }
+  },
+  "copiedRows_many": {
+    "message": "تم نسخ $COUNT$ صفًا ($FORMAT$)",
+    "description": "Message. Plural form \"many\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "format": {
+        "content": "$2"
+      }
+    }
+  },
+  "copiedAllNote": {
+    "message": "لم يتم تحديد أي شيء، لذا تم نسخ كل الصفوف.",
+    "description": "Second line of the copy message."
+  },
+  "noRowsToCopy": {
+    "message": "لا توجد صفوف لنسخها في هذه الصفحة",
+    "description": "Message."
+  },
+  "copyFailed": {
+    "message": "تعذّر النسخ إلى الحافظة",
+    "description": "Message."
+  },
+  "cellEmpty": {
+    "message": "هذه الخلية فارغة",
+    "description": "Message."
+  },
+  "copiedValue": {
+    "message": "تم نسخ “$VALUE$”",
+    "description": "Message. VALUE is the copied text.",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "copiedLink": {
+    "message": "تم نسخ رابط $NAME$",
+    "description": "Message. NAME is a record name such as a shot or version.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "snippetCopiedInstead": {
+    "message": "لم يكن هناك حقل نصي نشِط، لذا تم نسخ المقتطف بدلاً من ذلك",
+    "description": "Message."
+  },
+  "cmdInsertSnippet": {
+    "message": "إدراج مقتطف: $SNIPPET$ ($PREVIEW$)",
+    "description": "Command palette entry. SNIPPET is a short code like \";;ok\"; PREVIEW is the start of its text.",
+    "placeholders": {
+      "snippet": {
+        "content": "$1"
+      },
+      "preview": {
+        "content": "$2"
+      }
+    }
+  }
+}

@@ -1,0 +1,74 @@
+<!doctype html>
+<!--
+  Riptide
+  Copyright 2026 Makai Systems LLC (https://makaisystems.com)
+  Authored by Michael Oliver
+  Licensed under the Apache License 2.0 with the Commons Clause. See LICENSE.
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Riptide</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <img src="../../icons/icon48.png" alt="" width="30" height="30">
+    <div class="title">
+      <h1>Riptide</h1>
+      <span class="brand" data-brand></span>
+    </div>
+    <span class="saved" id="saved" aria-live="polite"></span>
+  </header>
+
+  <section>
+    <div class="row head">
+      <h2 data-i18n="featureAutoRefresh">Auto-refresh when idle</h2>
+      <label class="switch" title="Turn auto-refresh on or off in every Flow tab" data-i18n-title="autoRefreshToggleTitle">
+        <input type="checkbox" id="enabled">
+        <span class="track"></span>
+      </label>
+    </div>
+
+    <fieldset id="options">
+      <div class="row">
+        <label for="interval" data-i18n="refreshEvery">Refresh every</label>
+        <span class="pair">
+          <input type="number" id="interval" min="1" step="1">
+          <select id="intervalUnit" aria-label="Interval unit" data-i18n-aria-label="intervalUnit">
+            <option value="1" data-i18n="seconds">seconds</option>
+            <option value="60" data-i18n="minutes">minutes</option>
+          </select>
+        </span>
+      </div>
+      <div class="row">
+        <label for="idle" data-i18n="idleFor">Once I've been idle for</label>
+        <span class="pair">
+          <input type="number" id="idle" min="3" step="1">
+          <span class="unit" data-i18n="seconds">seconds</span>
+        </span>
+      </div>
+      <label class="check">
+        <input type="checkbox" id="refreshHidden">
+        <span data-i18n="refreshHidden">Also refresh tabs in the background</span>
+      </label>
+    </fieldset>
+  </section>
+
+  <section>
+    <h2 data-i18n="features">Features</h2>
+    <div id="features" class="features"></div>
+  </section>
+
+  <footer>
+    <span class="hint" id="paletteHint"></span>
+    <button type="button" id="openOptions" data-i18n="allSettings">All settings</button>
+  </footer>
+  <p class="copyright">© 2026 Makai Systems LLC · <a data-brand-href>makaisystems.com</a></p>
+
+  <script src="../shared/i18n.js"></script>
+  <script src="../shared/brand.js"></script>
+  <script src="../shared/defaults.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

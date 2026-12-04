@@ -1,0 +1,114 @@
+name: Build and Release
+
+# Builds the extension and attaches the packages to a GitHub release.
+# It does not publish to any extension store.
+on:
+  # Releases are manual so main can move without cutting a release
+  workflow_dispatch:
+    inputs:
+      version:
+        description: 'Version (leave empty for 1.<run number>)'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    env:
+      # Optional secrets. Without them the release still builds; see README "Releasing".
+      CRX_PRIVATE_KEY: ${{ secrets.CRX_PRIVATE_KEY }}
+      FIREFOX_API_KEY: ${{ secrets.FIREFOX_API_KEY }}
+      FIREFOX_API_SECRET: ${{ secrets.FIREFOX_API_SECRET }}
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v6.0.3
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v6.4.0
+        with:
+          node-version: '24'
+
+      - name: Install Tools
+        run: npm install -g uglify-js web-ext
+
+      - name: Set Version
+        env:
+          INPUT_VERSION: ${{ inputs.version }}
+        run: |
+          VERSION="${INPUT_VERSION:-1.${{ github.run_number }}}"
+          if ! [[ "$VERSION" =~ ^[0-9]+(\.[0-9]+){0,3}$ ]]; then
+            echo "::error::Version must be 1-4 dot-separated numbers, got '$VERSION'"
+            exit 1
+          fi
+          echo "NEW_VERSION=$VERSION" >> "$GITHUB_ENV"
+
+      # Copies, minifies, writes the per-browser manifests, and zips into dist/
+      - name: Build Extensions
+        run: scripts/build.sh "$NEW_VERSION"
+
+      - name: Lint Firefox Build
+        run: web-ext lint --source-dir dist/firefox
+
+      - name: Prepare Release Files
+        run: |
+          mkdir -p release
+          cp "dist/extension-chrome-$NEW_VERSION.zip" "release/riptide-chrome-$NEW_VERSION.zip"
+          cp "dist/extension-edge-$NEW_VERSION.zip" "release/riptide-edge-$NEW_VERSION.zip"
+
+      # Signed .crx. The key fixes the extension ID, so it must be the same key every release.
+      - name: Package Chrome .crx
+        if: env.CRX_PRIVATE_KEY != ''
+        run: |
+          KEY="$RUNNER_TEMP/crx-key.pem"
+          printf '%s\n' "$CRX_PRIVATE_KEY" > "$KEY"
+          node scripts/pack-crx.mjs "dist/extension-chrome-$NEW_VERSION.zip" "$KEY" "release/riptide-chrome-$NEW_VERSION.crx"
+          rm -f "$KEY"
+
+      - name: Note Missing Chrome Key
+        if: env.CRX_PRIVATE_KEY == ''
+        run: echo "::warning::CRX_PRIVATE_KEY is not set, so no .crx was built. The Chrome .zip is still attached."
+
+      # Firefox only installs signed add-ons. With AMO API keys, Mozilla signs the build
+      # for self-distribution ("unlisted"): nothing appears on addons.mozilla.org.
+      - name: Sign Firefox Add-on (unlisted)
+        if: env.FIREFOX_API_KEY != '' && env.FIREFOX_API_SECRET != ''
+        run: |
+          web-ext sign --source-dir dist/firefox --channel unlisted \
+            --api-key "$FIREFOX_API_KEY" --api-secret "$FIREFOX_API_SECRET" \
+            --artifacts-dir web-ext-artifacts --timeout 900000
+          cp web-ext-artifacts/*.xpi "release/riptide-firefox-$NEW_VERSION.xpi"
+
+      - name: Package Unsigned Firefox Add-on
+        if: env.FIREFOX_API_KEY == '' || env.FIREFOX_API_SECRET == ''
+        run: |
+          cp "dist/extension-firefox-$NEW_VERSION.zip" "release/riptide-firefox-$NEW_VERSION-unsigned.xpi"
+          echo "::warning::Firefox API keys are not set, so the .xpi is unsigned. Release Firefox won't install it permanently."
+
+      - name: Write Release Notes
+        run: |
+          cat > release-notes.md <<EOF
+          ## Install
+
+          **Chrome, Edge, Brave, Arc:** download \`riptide-chrome-$NEW_VERSION.zip\`, unzip it, open \`chrome://extensions\`, turn on **Developer mode**, click **Load unpacked**, and choose the unzipped folder.
+          The \`.crx\` is for organizations that install extensions through browser policy. Chrome won't install a \`.crx\` from outside the Web Store by drag and drop.
+
+          **Firefox:** open the \`.xpi\` file in Firefox.
+
+          Then reload any open Flow tabs.
+          EOF
+
+      - name: Create GitHub Release
+        uses: softprops/action-gh-release@v3.0.0
+        with:
+          tag_name: v${{ env.NEW_VERSION }}
+          name: Riptide v${{ env.NEW_VERSION }}
+          body_path: release-notes.md
+          generate_release_notes: true
+          files: release/*
+          draft: false
+          prerelease: false
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

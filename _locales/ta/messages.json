@@ -1,0 +1,941 @@
+{
+  "extName": {
+    "message": "Riptide for Autodesk Flow Production Tracking",
+    "description": "Extension name: the product name \"Riptide\" and the Autodesk product it works with. Keep it exactly as written, in English, in every language. At most 45 characters."
+  },
+  "extShortName": {
+    "message": "Riptide",
+    "description": "Short extension name, at most 12 characters. Keep it as \"Riptide\"."
+  },
+  "extDescription": {
+    "message": "Autodesk Flow Production Tracking-க்கான அதிகாரப்பூர்வமற்ற ஆட்-ஆன்கள்: ஆட்டோ-ரிஃப்ரெஷ், மாற்ற ஹைலைட், கமாண்ட் பேலட் மற்றும் பல.",
+    "description": "Extension description in the browser and the Chrome Web Store. At most 132 characters. \"Autodesk Flow Production Tracking\" is a product name: keep it in English."
+  },
+  "freeExtensionBy": {
+    "message": "$COMPANY$ வழங்கும் இலவச நீட்டிப்பு",
+    "description": "Credit under the extension name. COMPANY is the company name \"Makai Systems\" shown as a link with its logo; keep it untranslated.",
+    "placeholders": {
+      "company": {
+        "content": "$1"
+      }
+    }
+  },
+  "saved": {
+    "message": "சேமிக்கப்பட்டது",
+    "description": "Brief confirmation shown after a setting is saved."
+  },
+  "saveFailed": {
+    "message": "சேமிக்க முடியவில்லை: $ERROR$",
+    "description": "Shown when saving settings fails. ERROR is the browser error message.",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "seconds": {
+    "message": "வினாடிகள்",
+    "description": "Time unit, in a dropdown and after a number field."
+  },
+  "minutes": {
+    "message": "நிமிடங்கள்",
+    "description": "Time unit, in a dropdown."
+  },
+  "examples": {
+    "message": "எடுத்துக்காட்டுகள்:",
+    "description": "Label before a list of example rule buttons."
+  },
+  "language": {
+    "message": "மொழி",
+    "description": "Label for the language picker on the settings page."
+  },
+  "languageAuto": {
+    "message": "தானியங்கு (உலாவியின் மொழி)",
+    "description": "First option in the language picker: use the browser's language. The other options are each language's own name."
+  },
+  "featureAutoRefresh": {
+    "message": "செயலற்ற நிலையில் ஆட்டோ-ரிஃப்ரெஷ்",
+    "description": "Feature name: automatically refreshes the page data once the user stops interacting."
+  },
+  "featureChanges": {
+    "message": "மாற்ற ஹைலைட்கள்",
+    "description": "Feature name: highlights grid cells that changed after a refresh."
+  },
+  "featureChangesDesc": {
+    "message": "ரிஃப்ரெஷுக்குப் பிறகு மாறிய செல்களுக்கு வண்ணமிடும்",
+    "description": "One-line feature description in the popup."
+  },
+  "featureNotify": {
+    "message": "டெஸ்க்டாப் அறிவிப்புகள்",
+    "description": "Feature name."
+  },
+  "featureNotifyDesc": {
+    "message": "ரிஃப்ரெஷில் மாற்றங்கள் இருந்தால் அறிவிக்கும்",
+    "description": "One-line feature description in the popup."
+  },
+  "featurePalette": {
+    "message": "கமாண்ட் பேலட்",
+    "description": "Feature name: a search box opened with a keyboard shortcut, like in code editors."
+  },
+  "featurePaletteDesc": {
+    "message": "ஷார்ட்கட் மூலம் எதற்கும் உடனே செல்லலாம்",
+    "description": "One-line feature description in the popup."
+  },
+  "featureCopy": {
+    "message": "நகலெடுக்கும் கருவிகள்",
+    "description": "Feature name: tools for copying grid rows to the clipboard."
+  },
+  "featureCopyDesc": {
+    "message": "ஸ்ப்ரெட்ஷீட், CSV, Markdown-க்கு வரிசைகளை நகலெடுக்கலாம்",
+    "description": "One-line feature description in the popup."
+  },
+  "featureShortcuts": {
+    "message": "கீபோர்டு ஷார்ட்கட்கள்",
+    "description": "Feature name."
+  },
+  "featureShortcutsDesc": {
+    "message": "கிரிட் பக்கங்களில் J/K, X, O, R, / மற்றும் ?",
+    "description": "One-line feature description in the popup. Keep the key letters as they are."
+  },
+  "featureRowRules": {
+    "message": "வரிசை ஹைலைட் விதிகள்",
+    "description": "Feature name: colour grid rows that match user-defined rules."
+  },
+  "featureRowRulesDesc": {
+    "message": "உங்கள் விதிகளுக்குப் பொருந்தும் வரிசைகளுக்கு வண்ணமிடும்",
+    "description": "One-line feature description in the popup."
+  },
+  "featureThumbZoom": {
+    "message": "தம்ப்நெயில் முன்னோட்டம்",
+    "description": "Feature name: shows a larger image when hovering a thumbnail."
+  },
+  "featureThumbZoomDesc": {
+    "message": "தம்ப்நெயில் மேல் கர்சரை வைத்தால் பெரிதாகப் பார்க்கலாம்",
+    "description": "One-line feature description in the popup."
+  },
+  "featureSnippets": {
+    "message": "நோட் ஸ்னிப்பெட்கள்",
+    "description": "Feature name: short codes that expand into saved text."
+  },
+  "featureSnippetsDesc": {
+    "message": "சிறு குறியீடுகளை முழு உரையாக மாற்றும்",
+    "description": "One-line feature description in the popup."
+  },
+  "autoRefreshToggleTitle": {
+    "message": "எல்லா Flow தாவல்களிலும் ஆட்டோ-ரிஃப்ரெஷை இயக்கு அல்லது முடக்கு",
+    "description": "Tooltip on the auto-refresh on/off switch. \"Flow\" is a product name."
+  },
+  "refreshEvery": {
+    "message": "ரிஃப்ரெஷ் இடைவெளி",
+    "description": "Label before a number and a time unit, e.g. \"Refresh every [2] [minutes]\"."
+  },
+  "intervalUnit": {
+    "message": "இடைவெளி அலகு",
+    "description": "Accessible label for the seconds/minutes dropdown."
+  },
+  "idleFor": {
+    "message": "நான் செயலற்று இருக்க வேண்டிய நேரம்",
+    "description": "Label before a number of seconds, e.g. \"Once I've been idle for [20] seconds\"."
+  },
+  "refreshHidden": {
+    "message": "பின்னணித் தாவல்களையும் ரிஃப்ரெஷ் செய்",
+    "description": "Checkbox label."
+  },
+  "features": {
+    "message": "அம்சங்கள்",
+    "description": "Heading above the list of feature switches."
+  },
+  "allSettings": {
+    "message": "எல்லா அமைப்புகளும்",
+    "description": "Button that opens the full settings page."
+  },
+  "paletteHint": {
+    "message": "Flow-இல் $KEY$ அழுத்தவும்",
+    "description": "Hint in the popup footer. KEY is a keyboard shortcut such as ⌘K. \"Flow\" is a product name.",
+    "placeholders": {
+      "key": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsTitle": {
+    "message": "Riptide அமைப்புகள்",
+    "description": "Title of the settings page (browser tab)."
+  },
+  "autoRefreshDesc": {
+    "message": "இடைவெளி முடிந்து நீங்கள் செயலற்று இருக்கும்போது, Flow-இன் சொந்த ரிஃப்ரெஷ் பட்டனைக் கிளிக் செய்யும் (பக்கம் மீண்டும் ஏற்றப்படாது). நீங்கள் மவுஸை நகர்த்தும்போதும், ஸ்க்ரோல் அல்லது டைப் செய்யும்போதும், ஒரு புலம் ஃபோகஸில் இருக்கும்போதும், உரை தேர்ந்தெடுக்கப்பட்டிருக்கும்போதும், மெனு திறந்திருக்கும்போதும் இது காத்திருக்கும்.",
+    "description": "Description of the auto-refresh feature on the settings page."
+  },
+  "refreshHiddenNotify": {
+    "message": "பின்னணித் தாவல்களையும் ரிஃப்ரெஷ் செய் (டெஸ்க்டாப் அறிவிப்புகள் இயக்கத்தில் இருக்கும்போது எப்போதும் இயங்கும்)",
+    "description": "Checkbox label on the settings page. Background tabs always refresh while desktop notifications are on."
+  },
+  "showPill": {
+    "message": "Flow-இன் ரிஃப்ரெஷ் பட்டன் அருகே கவுண்ட்டவுனைக் காட்டு",
+    "description": "Checkbox label."
+  },
+  "changesDesc": {
+    "message": "ஒவ்வொரு ரிஃப்ரெஷுக்குப் பிறகும் மாறிய செல்களுக்கு வண்ணமிடப்படும் (பழைய மதிப்பைப் பார்க்க செல் மேல் கர்சரை வைக்கவும்), புதிய வரிசைகளுக்குப் பச்சை ஓரம் சேர்க்கப்படும்.",
+    "description": "Feature description on the settings page."
+  },
+  "titleBadge": {
+    "message": "பார்க்காத மாற்றங்களின் எண்ணிக்கையைத் தாவல் தலைப்பில் காட்டு, எ.கா. “(3) வெர்ஷன்கள்”",
+    "description": "Checkbox label. \"Versions\" is the name of a Flow page; translate it as a page title would be."
+  },
+  "clearOnHover": {
+    "message": "ஹைலைட் செய்யப்பட்ட வரிசை மேல் கர்சரை வைத்தால் அது பார்த்ததாகக் குறிக்கப்படும்",
+    "description": "Checkbox label."
+  },
+  "notifyDesc": {
+    "message": "ரிஃப்ரெஷில் மாற்றங்கள் இருந்தால் சிஸ்டம் அறிவிப்பைப் பெறுங்கள். தாவலுக்குச் செல்ல அதைக் கிளிக் செய்யவும். அறிவிப்புகள் இயக்கத்தில் இருக்கும்போது, பின்னணித் தாவல்களும் தொடர்ந்து ரிஃப்ரெஷ் ஆகும்.",
+    "description": "Feature description on the settings page."
+  },
+  "onStatus": {
+    "message": "ஒரு ஸ்டேட்டஸ் மாறும்போது",
+    "description": "Checkbox label: notify when a status field changes."
+  },
+  "onNewRows": {
+    "message": "புதிய வரிசைகள் தோன்றும்போது",
+    "description": "Checkbox label."
+  },
+  "onAnyChange": {
+    "message": "வேறு ஏதேனும் புலம் மாறும்போது",
+    "description": "Checkbox label."
+  },
+  "onlyWhenAway": {
+    "message": "நான் தாவலைப் பார்க்காதபோது மட்டும்",
+    "description": "Checkbox label."
+  },
+  "testNotify": {
+    "message": "சோதனை அறிவிப்பை அனுப்பு",
+    "description": "Button on the settings page and command palette entry: shows a sample desktop notification."
+  },
+  "testNotifyTitle": {
+    "message": "Riptide அறிவிப்புகள் வேலை செய்கின்றன",
+    "description": "Title of the sample desktop notification. \"Riptide\" is the product name."
+  },
+  "testNotifyBody": {
+    "message": "ரிஃப்ரெஷில் மாற்றங்கள் இருக்கும்போது இது போன்ற அறிவிப்புகள் வரும்.",
+    "description": "Text of the sample desktop notification."
+  },
+  "testNotifySent": {
+    "message": "அனுப்பப்பட்டது. அறிவிப்பு எதுவும் தோன்றவில்லை என்றால், சிஸ்டம் அமைப்புகளில் உங்கள் உலாவிக்கு அறிவிப்புகளை அனுமதிக்கவும்.",
+    "description": "Shown after sending the sample notification, in case the operating system blocks it."
+  },
+  "paletteDesc": {
+    "message": "எதற்கும் உடனே செல்லலாம்: “shot 1240” அல்லது “v 7290”, பக்கத்தில் உள்ள ஒரு வரிசையின் பெயர், சமீபத்திய பக்கம், ப்ராஜெக்ட் அல்லது கமாண்டை டைப் செய்யவும். கடைசி விருப்பம் முழுத் தளத்திலும் தேடும்.",
+    "description": "Feature description. Keep “shot 1240” and “v 7290” exactly as written: they are what the user types."
+  },
+  "shortcut": {
+    "message": "ஷார்ட்கட்",
+    "description": "Label for the keyboard shortcut dropdown."
+  },
+  "copyDescHtml": {
+    "message": "பேலட்டிலிருந்து, தேர்ந்தெடுத்த வரிசைகளை (அல்லது எல்லா வரிசைகளையும்) ஸ்ப்ரெட்ஷீட்டுக்காக, CSV-ஆக, Markdown அட்டவணையாக, அல்லது ID-களாக அல்லது இணைப்புகளாக நகலெடுக்கலாம். ஷார்ட்கட்: <kbd>⇧</kbd><kbd>C</kbd> ஸ்ப்ரெட்ஷீட்டுக்காக நகலெடுக்கும்.",
+    "description": "Feature description. Contains HTML: keep the <kbd> tags and their contents unchanged."
+  },
+  "altClickCell": {
+    "message": "ஒரு செல்லின் மதிப்பை நகலெடுக்க அதை $KEY$-கிளிக் செய்",
+    "description": "Checkbox label. KEY is \"Option\" on Mac or \"Alt\" elsewhere.",
+    "placeholders": {
+      "key": {
+        "content": "$1"
+      }
+    }
+  },
+  "includeHeader": {
+    "message": "வரிசைகளை நகலெடுக்கும்போது நெடுவரிசைப் பெயர்களையும் சேர்",
+    "description": "Checkbox label."
+  },
+  "shortcutsDesc": {
+    "message": "கிரிட் பக்கங்களில் ஒற்றை-கீ ஷார்ட்கட்கள். ஒரு புலத்தில் டைப் செய்யும்போது இவை செயல்படாது.",
+    "description": "Feature description."
+  },
+  "rowRulesDesc": {
+    "message": "ஒரு விதிக்குப் பொருந்தும் வரிசைகளுக்கு (அல்லது தனிச் செல்களுக்கு) வண்ணமிடும். நெடுவரிசை என்பது கிரிட் தலைப்பில் காட்டப்படும் பெயர், எ.கா. “Status” அல்லது “Artist”. Status மதிப்புகள் பெயர் அல்லது குறியீட்டால் பொருந்தும் (“Pending Review” அல்லது “rev”). முதலில் பொருந்தும் விதியே செயல்படும். இந்த வண்ணங்கள் உங்கள் உலாவியில் மட்டுமே தெரியும்.",
+    "description": "Feature description. Keep “Status”, “Artist”, “Pending Review” and “rev” in English: they are Flow column names and values."
+  },
+  "addRule": {
+    "message": "விதியைச் சேர்",
+    "description": "Button."
+  },
+  "presetMine": {
+    "message": "எனக்கு ஒதுக்கப்பட்டவை",
+    "description": "Example rule button."
+  },
+  "presetReview": {
+    "message": "ரிவ்யூ நிலுவையில்",
+    "description": "Example rule button."
+  },
+  "presetNoDesc": {
+    "message": "விளக்கம் இல்லை",
+    "description": "Example rule button."
+  },
+  "myNameLabel": {
+    "message": "Flow-இல் என் பெயர் (“நான்தான்” என்பதற்காக)",
+    "description": "Label for a text field. The quoted text must match the translation of \"ruleOp_is_me\"."
+  },
+  "myNamePlaceholder": {
+    "message": "தானாகக் கண்டறியப்படும்",
+    "description": "Placeholder in the name field."
+  },
+  "myNameDetected": {
+    "message": "கண்டறியப்பட்டது: $NAME$",
+    "description": "Placeholder in the name field. NAME is a person's name.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "noRules": {
+    "message": "இன்னும் விதிகள் இல்லை.",
+    "description": "Shown when the user has no highlighting rules."
+  },
+  "ruleToggle": {
+    "message": "விதியை இயக்கு/முடக்கு",
+    "description": "Tooltip on the checkbox that enables a rule."
+  },
+  "ruleColumnPlaceholder": {
+    "message": "நெடுவரிசை, எ.கா. Status",
+    "description": "Placeholder. Keep \"Status\" in English: it is a Flow column name."
+  },
+  "ruleValuePlaceholder": {
+    "message": "மதிப்பு",
+    "description": "Placeholder."
+  },
+  "ruleColour": {
+    "message": "வண்ணம்",
+    "description": "Tooltip on the colour picker."
+  },
+  "scopeRow": {
+    "message": "முழு வரிசை",
+    "description": "Dropdown option: the rule colours the whole row. Lowercase, continues the rule sentence."
+  },
+  "scopeCell": {
+    "message": "அந்தச் செல் மட்டும்",
+    "description": "Dropdown option: the rule colours only the matching cell. Lowercase, continues the rule sentence."
+  },
+  "moveUp": {
+    "message": "மேலே நகர்த்து",
+    "description": "Tooltip."
+  },
+  "moveDown": {
+    "message": "கீழே நகர்த்து",
+    "description": "Tooltip."
+  },
+  "deleteRule": {
+    "message": "விதியை நீக்கு",
+    "description": "Tooltip."
+  },
+  "ruleOp_is": {
+    "message": "சமம்",
+    "description": "Rule comparison, e.g. Status [is] rev. Lowercase."
+  },
+  "ruleOp_is_not": {
+    "message": "சமம் இல்லை",
+    "description": "Rule comparison. Lowercase."
+  },
+  "ruleOp_contains": {
+    "message": "உள்ளடக்கியது",
+    "description": "Rule comparison. Lowercase."
+  },
+  "ruleOp_not_contains": {
+    "message": "உள்ளடக்கவில்லை",
+    "description": "Rule comparison. Lowercase."
+  },
+  "ruleOp_empty": {
+    "message": "காலியாக உள்ளது",
+    "description": "Rule comparison. Lowercase."
+  },
+  "ruleOp_not_empty": {
+    "message": "காலியாக இல்லை",
+    "description": "Rule comparison. Lowercase."
+  },
+  "ruleOp_is_me": {
+    "message": "நான்தான்",
+    "description": "Rule comparison: the cell names the current user, e.g. Artist [is me]. Lowercase."
+  },
+  "thumbZoomTitle": {
+    "message": "கர்சரை வைக்கும்போது தம்ப்நெயில் முன்னோட்டம்",
+    "description": "Section heading on the settings page."
+  },
+  "thumbZoomDesc": {
+    "message": "தம்ப்நெயில் மேல் கர்சரை வைத்தால் அதைப் பெரிதாகப் பார்க்கலாம். Flow-இல் முழு ரெசல்யூஷன் படம் இருந்தால் அதைக் காட்டும்.",
+    "description": "Feature description."
+  },
+  "previewWidth": {
+    "message": "முன்னோட்ட அகலம்",
+    "description": "Label for a number in pixels."
+  },
+  "hoverDelay": {
+    "message": "ஹோவர் தாமதம்",
+    "description": "Label for a number in milliseconds."
+  },
+  "snippetsDescHtml": {
+    "message": "எந்த Flow உரைப் புலத்திலும் ட்ரிகரையும் குறியீட்டையும் டைப் செய்யுங்கள், எ.கா. <code id=\"triggerExample\">;;ok</code>, அது ஸ்னிப்பெட்டாக விரியும். கமாண்ட் பேலட்டிலிருந்தும் ஸ்னிப்பெட்டைச் செருகலாம். பிளேஸ்ஹோல்டர்கள்: <code>{date}</code>, <code>{time}</code>, <code>{me}</code>.",
+    "description": "Feature description. Contains HTML: keep every tag, the id attribute, and the text inside <code> unchanged."
+  },
+  "trigger": {
+    "message": "ட்ரிகர்",
+    "description": "Label for the characters that start a snippet, such as \";;\"."
+  },
+  "snippetKeyPlaceholder": {
+    "message": "குறியீடு",
+    "description": "Placeholder for a snippet's short code. Lowercase, one word."
+  },
+  "snippetTextPlaceholder": {
+    "message": "ஸ்னிப்பெட் உரை",
+    "description": "Placeholder."
+  },
+  "deleteSnippet": {
+    "message": "ஸ்னிப்பெட்டை நீக்கு",
+    "description": "Tooltip."
+  },
+  "addSnippet": {
+    "message": "ஸ்னிப்பெட்டைச் சேர்",
+    "description": "Button."
+  },
+  "snippetDefaultOk": {
+    "message": "அப்ரூவ் செய்யப்பட்டது, நன்றி!",
+    "description": "Default text for the \";;ok\" snippet, used in review notes."
+  },
+  "snippetDefaultNotes": {
+    "message": "மொத்தத்தில் நன்றாக இருக்கிறது. சில நோட்ஸ்:\n- \n- ",
+    "description": "Default text for the \";;notes\" snippet. Keep the line breaks and the \"- \" bullets."
+  },
+  "snippetDefaultWip": {
+    "message": "WIP ஃபீட்பேக் ({date}):\n- ",
+    "description": "Default text for the \";;wip\" snippet. WIP means work in progress. Keep {date} exactly as written, and the line break and \"- \" bullet."
+  },
+  "helpMoveCursor": {
+    "message": "வரிசை கர்சரைக் கீழே / மேலே நகர்த்து",
+    "description": "Shortcut description for J / K."
+  },
+  "helpSelect": {
+    "message": "கர்சர் உள்ள வரிசையைத் தேர்ந்தெடு அல்லது தேர்வை நீக்கு",
+    "description": "Shortcut description for X."
+  },
+  "helpOpen": {
+    "message": "கர்சர் உள்ள வரிசையைத் திற (⇧ உடன் புதிய தாவலில் திறக்கும்)",
+    "description": "Shortcut description for O or Enter. ⇧ is the Shift key symbol: keep it."
+  },
+  "helpCopyLink": {
+    "message": "கர்சர் உள்ள வரிசையின் இணைப்பை நகலெடு",
+    "description": "Shortcut description for Y."
+  },
+  "helpCopyRows": {
+    "message": "தேர்ந்தெடுத்த வரிசைகளை ஸ்ப்ரெட்ஷீட்டுக்காக நகலெடு",
+    "description": "Shortcut description for Shift+C."
+  },
+  "helpRefresh": {
+    "message": "பக்கத் தரவை ரிஃப்ரெஷ் செய்",
+    "description": "Shortcut description for R, and a command palette entry."
+  },
+  "helpSearch": {
+    "message": "பக்கத்தின் தேடல் பெட்டிக்குச் செல்",
+    "description": "Shortcut description for /."
+  },
+  "helpShowAll": {
+    "message": "எல்லா ஷார்ட்கட்களையும் காட்டு",
+    "description": "Shortcut description for ? on the settings page."
+  },
+  "helpShowList": {
+    "message": "இந்தப் பட்டியலைக் காட்டு",
+    "description": "Shortcut description for ?, shown inside the shortcut list itself."
+  },
+  "helpClearCursor": {
+    "message": "வரிசை கர்சரை அகற்று",
+    "description": "Shortcut description for Esc."
+  },
+  "helpCopyCell": {
+    "message": "ஒரு செல்லை மட்டும் நகலெடு",
+    "description": "Shortcut description for Alt-click."
+  },
+  "keyClick": {
+    "message": "$KEY$ கிளிக்",
+    "description": "A key held while clicking, e.g. \"⌥ click\" or \"Alt click\".",
+    "placeholders": {
+      "key": {
+        "content": "$1"
+      }
+    }
+  },
+  "helpTitle": {
+    "message": "Riptide ஷார்ட்கட்கள்",
+    "description": "Heading of the keyboard shortcut overlay."
+  },
+  "helpFooter": {
+    "message": "ஒரு புலத்தில் டைப் செய்யும்போது ஷார்ட்கட்கள் செயல்படாது. மூட ஏதேனும் கீயை அழுத்தவும்.",
+    "description": "Footer of the keyboard shortcut overlay."
+  },
+  "pillPaused": {
+    "message": "↻ இடைநிறுத்தம்",
+    "description": "Very short status label. Keep the ↻ symbol."
+  },
+  "pillRefreshed": {
+    "message": "↻ ரிஃப்ரெஷ் ஆனது",
+    "description": "Very short status label. Keep the ↻ symbol."
+  },
+  "pillWaiting": {
+    "message": "↻ காத்திருப்பு · $REASON$",
+    "description": "Very short status label. REASON is one of the short block reasons. Keep the ↻ symbol.",
+    "placeholders": {
+      "reason": {
+        "content": "$1"
+      }
+    }
+  },
+  "pillTitlePause": {
+    "message": "Riptide ஆட்டோ-ரிஃப்ரெஷ்: $STATE$\nஇந்தத் தாவலில் இடைநிறுத்த கிளிக் செய்யவும்.",
+    "description": "Tooltip. STATE is a sentence about the current state. Keep the line break.",
+    "placeholders": {
+      "state": {
+        "content": "$1"
+      }
+    }
+  },
+  "pillTitleResume": {
+    "message": "Riptide ஆட்டோ-ரிஃப்ரெஷ்: $STATE$\nஇந்தத் தாவலில் மீண்டும் தொடங்க கிளிக் செய்யவும்.",
+    "description": "Tooltip. STATE is a sentence about the current state. Keep the line break.",
+    "placeholders": {
+      "state": {
+        "content": "$1"
+      }
+    }
+  },
+  "statePaused": {
+    "message": "இந்தத் தாவலில் இடைநிறுத்தப்பட்டது",
+    "description": "Auto-refresh state."
+  },
+  "stateJustRefreshed": {
+    "message": "இப்போதுதான் ரிஃப்ரெஷ் ஆனது",
+    "description": "Auto-refresh state."
+  },
+  "stateNext": {
+    "message": "அடுத்த ரிஃப்ரெஷ் இன்னும் $TIME$ நேரத்தில் (நீங்கள் செயலற்று இருக்கும்போது)",
+    "description": "Auto-refresh state. TIME is like \"1:30\" or \"45s\".",
+    "placeholders": {
+      "time": {
+        "content": "$1"
+      }
+    }
+  },
+  "stateDue": {
+    "message": "ரிஃப்ரெஷ் செய்யும் நேரம் வந்துவிட்டது. காத்திருப்பதற்கான காரணம்: $REASON$",
+    "description": "Auto-refresh state. REASON is one of the long block reasons.",
+    "placeholders": {
+      "reason": {
+        "content": "$1"
+      }
+    }
+  },
+  "blockNoButtonShort": {
+    "message": "பட்டன் இல்லை",
+    "description": "Very short reason (1–2 words) auto-refresh is waiting."
+  },
+  "blockNoButton": {
+    "message": "Flow-இன் ரிஃப்ரெஷ் பட்டன் இந்தப் பக்கத்தில் இல்லை",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "blockBusyShort": {
+    "message": "பிஸி",
+    "description": "Very short reason (1–2 words)."
+  },
+  "blockBusy": {
+    "message": "Flow பிஸியாக உள்ளது (ரிஃப்ரெஷ் பட்டன் முடக்கப்பட்டுள்ளது)",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "blockHiddenShort": {
+    "message": "தாவல் மறைவில்",
+    "description": "Very short reason (1–2 words)."
+  },
+  "blockHidden": {
+    "message": "தாவல் பின்னணியில் உள்ளது",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "blockActiveShort": {
+    "message": "செயலில்",
+    "description": "Very short reason (1–2 words): the user is active."
+  },
+  "blockActive": {
+    "message": "நீங்கள் செயலில் உள்ளீர்கள். $SECONDS$ வினாடிகள் எந்தச் செயல்பாடும் இல்லாவிட்டால் ரிஃப்ரெஷ் ஆகும்",
+    "description": "Reason auto-refresh is waiting. SECONDS is a number; \"s\" is the abbreviation for seconds.",
+    "placeholders": {
+      "seconds": {
+        "content": "$1"
+      }
+    }
+  },
+  "blockDraggingShort": {
+    "message": "இழுத்தல்",
+    "description": "Very short reason (1–2 words)."
+  },
+  "blockDragging": {
+    "message": "மவுஸ் பட்டன் அழுத்தப்பட்டுள்ளது",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "blockEditingShort": {
+    "message": "எடிட்டிங்",
+    "description": "Very short reason (1–2 words)."
+  },
+  "blockEditing": {
+    "message": "ஒரு உரைப் புலம் ஃபோகஸில் உள்ளது. ரிஃப்ரெஷ் செய்ய வேறு எங்காவது கிளிக் செய்யவும்",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "blockSelectionShort": {
+    "message": "தேர்வு",
+    "description": "Very short reason (1–2 words): text is selected."
+  },
+  "blockSelection": {
+    "message": "உரை தேர்ந்தெடுக்கப்பட்டுள்ளது",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "blockMenuShort": {
+    "message": "மெனு திறப்பில்",
+    "description": "Very short reason (1–2 words)."
+  },
+  "blockMenu": {
+    "message": "ஒரு மெனு அல்லது டயலாக் திறந்துள்ளது",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "noRefreshButton": {
+    "message": "இந்தப் பக்கத்தில் Flow ரிஃப்ரெஷ் பட்டன் இல்லை",
+    "description": "Message."
+  },
+  "cmdPauseTab": {
+    "message": "இந்தத் தாவலில் ஆட்டோ-ரிஃப்ரெஷை இடைநிறுத்து",
+    "description": "Command palette entry."
+  },
+  "cmdResumeTab": {
+    "message": "இந்தத் தாவலில் ஆட்டோ-ரிஃப்ரெஷை மீண்டும் தொடங்கு",
+    "description": "Command palette entry."
+  },
+  "toastPaused": {
+    "message": "இந்தத் தாவலில் ஆட்டோ-ரிஃப்ரெஷ் இடைநிறுத்தப்பட்டது",
+    "description": "Message."
+  },
+  "toastResumed": {
+    "message": "ஆட்டோ-ரிஃப்ரெஷ் மீண்டும் தொடங்கியது",
+    "description": "Message."
+  },
+  "rowsChanged_one": {
+    "message": "$COUNT$ வரிசை மாறியது",
+    "description": "Message after a refresh. Plural form \"one\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "rowsChanged_other": {
+    "message": "$COUNT$ வரிசைகள் மாறின",
+    "description": "Message after a refresh. Plural form \"other\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "was": {
+    "message": "முன்பு:",
+    "description": "Tooltip label before a cell's previous value."
+  },
+  "empty": {
+    "message": "(காலி)",
+    "description": "Shown in place of an empty previous value."
+  },
+  "notifyNew": {
+    "message": "புதியவை: $NAMES$",
+    "description": "Notification line. NAMES is a comma-separated list of new rows.",
+    "placeholders": {
+      "names": {
+        "content": "$1"
+      }
+    }
+  },
+  "notifyMore_one": {
+    "message": "+ மேலும் $COUNT$",
+    "description": "Appended after a list of names. Plural form \"one\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "notifyMore_other": {
+    "message": "+ மேலும் $COUNT$",
+    "description": "Appended after a list of names. Plural form \"other\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "notifyTitle_one": {
+    "message": "$PAGE$ பக்கத்தில் $COUNT$ அப்டேட்",
+    "description": "Notification title. PAGE is a Flow page name such as \"Versions\". Plural form \"one\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "page": {
+        "content": "$2"
+      }
+    }
+  },
+  "notifyTitle_other": {
+    "message": "$PAGE$ பக்கத்தில் $COUNT$ அப்டேட்கள்",
+    "description": "Notification title. Plural form \"other\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "page": {
+        "content": "$2"
+      }
+    }
+  },
+  "notifyDefaultTitle": {
+    "message": "Flow அப்டேட் ஆனது",
+    "description": "Fallback notification title. \"Flow\" is a product name."
+  },
+  "cmdClearChanges": {
+    "message": "மாற்ற ஹைலைட்களை அழி",
+    "description": "Command palette entry."
+  },
+  "paletteLabel": {
+    "message": "Riptide கமாண்ட் பேலட்",
+    "description": "Accessible name of the palette dialog."
+  },
+  "palettePlaceholder": {
+    "message": "இங்கு செல்… (எ.கா. “shot 1240”, ஒரு பெயர் அல்லது கமாண்ட்)",
+    "description": "Placeholder in the palette search box. Keep “shot 1240” exactly as written: it is what the user types."
+  },
+  "groupGoTo": {
+    "message": "இங்கு செல்",
+    "description": "Result group heading."
+  },
+  "groupCommands": {
+    "message": "கமாண்ட்கள்",
+    "description": "Result group heading."
+  },
+  "groupOnPage": {
+    "message": "இந்தப் பக்கத்தில்",
+    "description": "Result group heading."
+  },
+  "groupRecent": {
+    "message": "சமீபத்தியவை",
+    "description": "Result group heading."
+  },
+  "groupProjects": {
+    "message": "ப்ராஜெக்ட்கள்",
+    "description": "Result group heading."
+  },
+  "groupSearch": {
+    "message": "தேடல்",
+    "description": "Result group heading."
+  },
+  "openDetailPage": {
+    "message": "விவரப் பக்கத்தைத் திற",
+    "description": "Subtitle on a result that opens a record's page."
+  },
+  "pageNumber": {
+    "message": "பக்கம் $ID$",
+    "description": "A Flow page by number, e.g. \"Page 4521\".",
+    "placeholders": {
+      "id": {
+        "content": "$1"
+      }
+    }
+  },
+  "projectNumber": {
+    "message": "ப்ராஜெக்ட் $ID$",
+    "description": "A Flow project by number, e.g. \"Project 122\".",
+    "placeholders": {
+      "id": {
+        "content": "$1"
+      }
+    }
+  },
+  "searchFlowFor": {
+    "message": "Flow-இல் “$QUERY$” எனத் தேடு",
+    "description": "Last palette result: searches the whole Flow site. \"Flow\" is a product name.",
+    "placeholders": {
+      "query": {
+        "content": "$1"
+      }
+    }
+  },
+  "noSearchBox": {
+    "message": "Flow-இன் தளத் தேடல் பெட்டியைக் கண்டறிய முடியவில்லை",
+    "description": "Message."
+  },
+  "footMove": {
+    "message": "நகர்த்து",
+    "description": "Palette footer hint after ↑ ↓ keys. Lowercase, one word."
+  },
+  "footOpen": {
+    "message": "திற",
+    "description": "Palette footer hint after the Enter key. Lowercase, one word."
+  },
+  "footNewTab": {
+    "message": "புதிய தாவல்",
+    "description": "Palette footer hint after ⌘ Enter. Lowercase."
+  },
+  "footClose": {
+    "message": "மூடு",
+    "description": "Palette footer hint after the Esc key. Lowercase, one word."
+  },
+  "noMatches": {
+    "message": "பொருத்தங்கள் இல்லை",
+    "description": "Shown when the palette has no results."
+  },
+  "cmdOpenSettings": {
+    "message": "Riptide அமைப்புகளைத் திற",
+    "description": "Command palette entry."
+  },
+  "cmdClearRecent": {
+    "message": "சமீபத்திய பக்கங்களின் பட்டியலை அழி",
+    "description": "Command palette entry."
+  },
+  "toastRecentCleared": {
+    "message": "சமீபத்திய பக்கங்கள் அழிக்கப்பட்டன",
+    "description": "Message."
+  },
+  "cmdShowShortcuts": {
+    "message": "கீபோர்டு ஷார்ட்கட்களைக் காட்டு",
+    "description": "Command palette entry."
+  },
+  "formatTsv": {
+    "message": "ஸ்ப்ரெட்ஷீட்டுக்கு",
+    "description": "Copy format, shown in parentheses after \"Copy 3 rows\". Tab-separated text that pastes into Excel or Google Sheets."
+  },
+  "formatCsv": {
+    "message": "CSV",
+    "description": "Copy format, shown in parentheses."
+  },
+  "formatMarkdown": {
+    "message": "Markdown அட்டவணை",
+    "description": "Copy format, shown in parentheses."
+  },
+  "formatIds": {
+    "message": "ID-கள்",
+    "description": "Copy format, shown in parentheses: record ID numbers."
+  },
+  "formatLinks": {
+    "message": "இணைப்புகள்",
+    "description": "Copy format, shown in parentheses: page URLs."
+  },
+  "formatNamedLinks": {
+    "message": "இணைப்புகளுடன் பெயர்கள், Markdown",
+    "description": "Copy format, shown in parentheses."
+  },
+  "cmdCopySelected_one": {
+    "message": "தேர்ந்தெடுத்த $COUNT$ வரிசையை நகலெடு ($FORMAT$)",
+    "description": "Command palette entry. FORMAT is one of the copy formats. Plural form \"one\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "format": {
+        "content": "$2"
+      }
+    }
+  },
+  "cmdCopySelected_other": {
+    "message": "தேர்ந்தெடுத்த $COUNT$ வரிசைகளை நகலெடு ($FORMAT$)",
+    "description": "Command palette entry. Plural form \"other\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "format": {
+        "content": "$2"
+      }
+    }
+  },
+  "cmdCopyAll": {
+    "message": "எல்லா வரிசைகளையும் நகலெடு ($FORMAT$)",
+    "description": "Command palette entry. FORMAT is one of the copy formats.",
+    "placeholders": {
+      "format": {
+        "content": "$1"
+      }
+    }
+  },
+  "copiedRows_one": {
+    "message": "$COUNT$ வரிசை நகலெடுக்கப்பட்டது ($FORMAT$)",
+    "description": "Message. Plural form \"one\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "format": {
+        "content": "$2"
+      }
+    }
+  },
+  "copiedRows_other": {
+    "message": "$COUNT$ வரிசைகள் நகலெடுக்கப்பட்டன ($FORMAT$)",
+    "description": "Message. Plural form \"other\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "format": {
+        "content": "$2"
+      }
+    }
+  },
+  "copiedAllNote": {
+    "message": "எதுவும் தேர்ந்தெடுக்கப்படாததால், எல்லா வரிசைகளும் நகலெடுக்கப்பட்டன.",
+    "description": "Second line of the copy message."
+  },
+  "noRowsToCopy": {
+    "message": "இந்தப் பக்கத்தில் நகலெடுக்க வரிசைகள் இல்லை",
+    "description": "Message."
+  },
+  "copyFailed": {
+    "message": "கிளிப்போர்டுக்கு நகலெடுக்க முடியவில்லை",
+    "description": "Message."
+  },
+  "cellEmpty": {
+    "message": "அந்தச் செல் காலியாக உள்ளது",
+    "description": "Message."
+  },
+  "copiedValue": {
+    "message": "“$VALUE$” நகலெடுக்கப்பட்டது",
+    "description": "Message. VALUE is the copied text.",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "copiedLink": {
+    "message": "$NAME$ என்பதற்கான இணைப்பு நகலெடுக்கப்பட்டது",
+    "description": "Message. NAME is a record name such as a shot or version.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "snippetCopiedInstead": {
+    "message": "எந்த உரைப் புலமும் செயலில் இல்லாததால், ஸ்னிப்பெட் நகலெடுக்கப்பட்டது",
+    "description": "Message."
+  },
+  "cmdInsertSnippet": {
+    "message": "ஸ்னிப்பெட்டைச் செருகு: $SNIPPET$ ($PREVIEW$)",
+    "description": "Command palette entry. SNIPPET is a short code like \";;ok\"; PREVIEW is the start of its text.",
+    "placeholders": {
+      "snippet": {
+        "content": "$1"
+      },
+      "preview": {
+        "content": "$2"
+      }
+    }
+  }
+}

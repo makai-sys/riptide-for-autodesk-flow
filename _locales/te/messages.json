@@ -1,0 +1,941 @@
+{
+  "extName": {
+    "message": "Riptide for Autodesk Flow Production Tracking",
+    "description": "Extension name: the product name \"Riptide\" and the Autodesk product it works with. Keep it exactly as written, in English, in every language. At most 45 characters."
+  },
+  "extShortName": {
+    "message": "Riptide",
+    "description": "Short extension name, at most 12 characters. Keep it as \"Riptide\"."
+  },
+  "extDescription": {
+    "message": "Autodesk Flow Production Tracking కోసం అనధికారిక యాడ్-ఆన్‌లు: నిష్క్రియ ఆటో-రిఫ్రెష్, మార్పుల హైలైట్‌లు, కమాండ్ పాలెట్ ఇంకా మరెన్నో.",
+    "description": "Extension description in the browser and the Chrome Web Store. At most 132 characters. \"Autodesk Flow Production Tracking\" is a product name: keep it in English."
+  },
+  "freeExtensionBy": {
+    "message": "$COMPANY$ అందిస్తున్న ఉచిత ఎక్స్‌టెన్షన్",
+    "description": "Credit under the extension name. COMPANY is the company name \"Makai Systems\" shown as a link with its logo; keep it untranslated.",
+    "placeholders": {
+      "company": {
+        "content": "$1"
+      }
+    }
+  },
+  "saved": {
+    "message": "సేవ్ చేయబడింది",
+    "description": "Brief confirmation shown after a setting is saved."
+  },
+  "saveFailed": {
+    "message": "సేవ్ చేయడం సాధ్యపడలేదు: $ERROR$",
+    "description": "Shown when saving settings fails. ERROR is the browser error message.",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "seconds": {
+    "message": "సెకన్లు",
+    "description": "Time unit, in a dropdown and after a number field."
+  },
+  "minutes": {
+    "message": "నిమిషాలు",
+    "description": "Time unit, in a dropdown."
+  },
+  "examples": {
+    "message": "ఉదాహరణలు:",
+    "description": "Label before a list of example rule buttons."
+  },
+  "language": {
+    "message": "భాష",
+    "description": "Label for the language picker on the settings page."
+  },
+  "languageAuto": {
+    "message": "ఆటోమేటిక్ (బ్రౌజర్ భాష)",
+    "description": "First option in the language picker: use the browser's language. The other options are each language's own name."
+  },
+  "featureAutoRefresh": {
+    "message": "నిష్క్రియంగా ఉన్నప్పుడు ఆటో-రిఫ్రెష్",
+    "description": "Feature name: automatically refreshes the page data once the user stops interacting."
+  },
+  "featureChanges": {
+    "message": "మార్పుల హైలైట్‌లు",
+    "description": "Feature name: highlights grid cells that changed after a refresh."
+  },
+  "featureChangesDesc": {
+    "message": "రిఫ్రెష్ తర్వాత మారిన సెల్‌లకు రంగు వేయండి",
+    "description": "One-line feature description in the popup."
+  },
+  "featureNotify": {
+    "message": "డెస్క్‌టాప్ నోటిఫికేషన్‌లు",
+    "description": "Feature name."
+  },
+  "featureNotifyDesc": {
+    "message": "రిఫ్రెష్‌లో మార్పులు కనిపిస్తే తెలియజేయండి",
+    "description": "One-line feature description in the popup."
+  },
+  "featurePalette": {
+    "message": "కమాండ్ పాలెట్",
+    "description": "Feature name: a search box opened with a keyboard shortcut, like in code editors."
+  },
+  "featurePaletteDesc": {
+    "message": "షార్ట్‌కట్‌తో దేనికైనా వెంటనే వెళ్లండి",
+    "description": "One-line feature description in the popup."
+  },
+  "featureCopy": {
+    "message": "కాపీ సాధనాలు",
+    "description": "Feature name: tools for copying grid rows to the clipboard."
+  },
+  "featureCopyDesc": {
+    "message": "స్ప్రెడ్‌షీట్‌లు, CSV, Markdown కోసం వరుసలను కాపీ చేయండి",
+    "description": "One-line feature description in the popup."
+  },
+  "featureShortcuts": {
+    "message": "కీబోర్డ్ షార్ట్‌కట్‌లు",
+    "description": "Feature name."
+  },
+  "featureShortcutsDesc": {
+    "message": "గ్రిడ్ పేజీలలో J/K, X, O, R, / మరియు ?",
+    "description": "One-line feature description in the popup. Keep the key letters as they are."
+  },
+  "featureRowRules": {
+    "message": "వరుసల హైలైటింగ్ నియమాలు",
+    "description": "Feature name: colour grid rows that match user-defined rules."
+  },
+  "featureRowRulesDesc": {
+    "message": "మీ నియమాలకు సరిపోలే వరుసలకు రంగు వేయండి",
+    "description": "One-line feature description in the popup."
+  },
+  "featureThumbZoom": {
+    "message": "థంబ్‌నెయిల్ ప్రివ్యూ",
+    "description": "Feature name: shows a larger image when hovering a thumbnail."
+  },
+  "featureThumbZoomDesc": {
+    "message": "థంబ్‌నెయిల్‌పై కర్సర్ ఉంచి దాన్ని పెద్దగా చూడండి",
+    "description": "One-line feature description in the popup."
+  },
+  "featureSnippets": {
+    "message": "నోట్ స్నిప్పెట్‌లు",
+    "description": "Feature name: short codes that expand into saved text."
+  },
+  "featureSnippetsDesc": {
+    "message": "చిన్న కోడ్‌లను పూర్తి టెక్స్ట్‌గా మార్చండి",
+    "description": "One-line feature description in the popup."
+  },
+  "autoRefreshToggleTitle": {
+    "message": "ప్రతి Flow ట్యాబ్‌లో ఆటో-రిఫ్రెష్‌ను ఆన్ లేదా ఆఫ్ చేయండి",
+    "description": "Tooltip on the auto-refresh on/off switch. \"Flow\" is a product name."
+  },
+  "refreshEvery": {
+    "message": "రిఫ్రెష్ వ్యవధి",
+    "description": "Label before a number and a time unit, e.g. \"Refresh every [2] [minutes]\"."
+  },
+  "intervalUnit": {
+    "message": "వ్యవధి యూనిట్",
+    "description": "Accessible label for the seconds/minutes dropdown."
+  },
+  "idleFor": {
+    "message": "నేను కనీసం ఇంతసేపు నిష్క్రియంగా ఉన్నాక",
+    "description": "Label before a number of seconds, e.g. \"Once I've been idle for [20] seconds\"."
+  },
+  "refreshHidden": {
+    "message": "బ్యాక్‌గ్రౌండ్‌లోని ట్యాబ్‌లను కూడా రిఫ్రెష్ చేయండి",
+    "description": "Checkbox label."
+  },
+  "features": {
+    "message": "ఫీచర్‌లు",
+    "description": "Heading above the list of feature switches."
+  },
+  "allSettings": {
+    "message": "అన్ని సెట్టింగ్‌లు",
+    "description": "Button that opens the full settings page."
+  },
+  "paletteHint": {
+    "message": "Flowలో $KEY$ నొక్కండి",
+    "description": "Hint in the popup footer. KEY is a keyboard shortcut such as ⌘K. \"Flow\" is a product name.",
+    "placeholders": {
+      "key": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsTitle": {
+    "message": "Riptide సెట్టింగ్‌లు",
+    "description": "Title of the settings page (browser tab)."
+  },
+  "autoRefreshDesc": {
+    "message": "వ్యవధి ముగిసి, మీరు నిష్క్రియంగా ఉన్నప్పుడు Flow స్వంత రిఫ్రెష్ బటన్‌ను క్లిక్ చేస్తుంది (పేజీ రీలోడ్ కాదు). మీరు మౌస్ కదుపుతున్నప్పుడు, స్క్రోల్ లేదా టైప్ చేస్తున్నప్పుడు, ఏదైనా ఫీల్డ్ ఫోకస్‌లో ఉన్నప్పుడు, టెక్స్ట్ ఎంచుకుని ఉన్నప్పుడు లేదా మెనూ తెరిచి ఉన్నప్పుడు ఇది వేచి ఉంటుంది.",
+    "description": "Description of the auto-refresh feature on the settings page."
+  },
+  "refreshHiddenNotify": {
+    "message": "బ్యాక్‌గ్రౌండ్‌లోని ట్యాబ్‌లను కూడా రిఫ్రెష్ చేయండి (డెస్క్‌టాప్ నోటిఫికేషన్‌లు ఆన్‌లో ఉన్నప్పుడు ఎల్లప్పుడూ ఆన్)",
+    "description": "Checkbox label on the settings page. Background tabs always refresh while desktop notifications are on."
+  },
+  "showPill": {
+    "message": "Flow రిఫ్రెష్ బటన్ పక్కన కౌంట్‌డౌన్‌ను చూపండి",
+    "description": "Checkbox label."
+  },
+  "changesDesc": {
+    "message": "ప్రతి రిఫ్రెష్ తర్వాత మారిన సెల్‌లకు రంగు వస్తుంది (పాత విలువను చూడటానికి సెల్‌పై కర్సర్ ఉంచండి), కొత్త వరుసలకు ఆకుపచ్చ అంచు వస్తుంది.",
+    "description": "Feature description on the settings page."
+  },
+  "titleBadge": {
+    "message": "ఇంకా చూడని మార్పుల సంఖ్యను ట్యాబ్ శీర్షికలో చూపండి, ఉదా. “(3) వెర్షన్‌లు”",
+    "description": "Checkbox label. \"Versions\" is the name of a Flow page; translate it as a page title would be."
+  },
+  "clearOnHover": {
+    "message": "హైలైట్ అయిన వరుసపై కర్సర్ ఉంచితే అది చూసినట్లుగా గుర్తించబడుతుంది",
+    "description": "Checkbox label."
+  },
+  "notifyDesc": {
+    "message": "రిఫ్రెష్‌లో మార్పులు కనిపిస్తే సిస్టమ్ నోటిఫికేషన్ పొందండి. ట్యాబ్‌కు వెళ్లడానికి దానిపై క్లిక్ చేయండి. నోటిఫికేషన్‌లు ఆన్‌లో ఉన్నంత వరకు, బ్యాక్‌గ్రౌండ్‌లోని ట్యాబ్‌లు కూడా రిఫ్రెష్ అవుతూనే ఉంటాయి.",
+    "description": "Feature description on the settings page."
+  },
+  "onStatus": {
+    "message": "స్టేటస్ మారినప్పుడు",
+    "description": "Checkbox label: notify when a status field changes."
+  },
+  "onNewRows": {
+    "message": "కొత్త వరుసలు కనిపించినప్పుడు",
+    "description": "Checkbox label."
+  },
+  "onAnyChange": {
+    "message": "వేరే ఏదైనా ఫీల్డ్ మారినప్పుడు",
+    "description": "Checkbox label."
+  },
+  "onlyWhenAway": {
+    "message": "నేను ట్యాబ్‌ను చూడనప్పుడు మాత్రమే",
+    "description": "Checkbox label."
+  },
+  "testNotify": {
+    "message": "టెస్ట్ నోటిఫికేషన్ పంపండి",
+    "description": "Button on the settings page and command palette entry: shows a sample desktop notification."
+  },
+  "testNotifyTitle": {
+    "message": "Riptide నోటిఫికేషన్‌లు పని చేస్తున్నాయి",
+    "description": "Title of the sample desktop notification. \"Riptide\" is the product name."
+  },
+  "testNotifyBody": {
+    "message": "రిఫ్రెష్‌లో మార్పులు కనిపించినప్పుడు మీకు ఇలాంటి నోటిఫికేషన్‌లు వస్తాయి.",
+    "description": "Text of the sample desktop notification."
+  },
+  "testNotifySent": {
+    "message": "పంపబడింది. నోటిఫికేషన్ కనిపించకపోతే, సిస్టమ్ సెట్టింగ్‌లలో మీ బ్రౌజర్‌కు నోటిఫికేషన్‌లను అనుమతించండి.",
+    "description": "Shown after sending the sample notification, in case the operating system blocks it."
+  },
+  "paletteDesc": {
+    "message": "దేనికైనా వెంటనే వెళ్లండి: “shot 1240” లేదా “v 7290”, పేజీలోని ఏదైనా వరుస పేరు, ఇటీవలి పేజీ, ప్రాజెక్ట్ లేదా కమాండ్‌ను టైప్ చేయండి. చివరి ఆప్షన్ మొత్తం సైట్‌లో వెతుకుతుంది.",
+    "description": "Feature description. Keep “shot 1240” and “v 7290” exactly as written: they are what the user types."
+  },
+  "shortcut": {
+    "message": "షార్ట్‌కట్",
+    "description": "Label for the keyboard shortcut dropdown."
+  },
+  "copyDescHtml": {
+    "message": "పాలెట్ నుండి ఎంచుకున్న వరుసలను (లేదా అన్ని వరుసలను) స్ప్రెడ్‌షీట్‌ల కోసం, CSVగా, Markdown టేబుల్‌గా, లేదా IDలు లేదా లింక్‌లుగా కాపీ చేయండి. షార్ట్‌కట్: <kbd>⇧</kbd><kbd>C</kbd> స్ప్రెడ్‌షీట్‌ల కోసం కాపీ చేస్తుంది.",
+    "description": "Feature description. Contains HTML: keep the <kbd> tags and their contents unchanged."
+  },
+  "altClickCell": {
+    "message": "సెల్ విలువను కాపీ చేయడానికి దానిపై $KEY$-క్లిక్ చేయండి",
+    "description": "Checkbox label. KEY is \"Option\" on Mac or \"Alt\" elsewhere.",
+    "placeholders": {
+      "key": {
+        "content": "$1"
+      }
+    }
+  },
+  "includeHeader": {
+    "message": "వరుసలను కాపీ చేసేటప్పుడు కాలమ్ పేర్లను కూడా చేర్చండి",
+    "description": "Checkbox label."
+  },
+  "shortcutsDesc": {
+    "message": "గ్రిడ్ పేజీలలో ఒకే కీతో పనిచేసే షార్ట్‌కట్‌లు. మీరు ఏదైనా ఫీల్డ్‌లో టైప్ చేస్తున్నప్పుడు ఇవి పనిచేయవు.",
+    "description": "Feature description."
+  },
+  "rowRulesDesc": {
+    "message": "ఏదైనా నియమానికి సరిపోలే వరుసలకు (లేదా ఒక్కో సెల్‌కు) రంగు వేయండి. కాలమ్ అంటే గ్రిడ్ హెడర్‌లో కనిపించే పేరు, ఉదా. “Status” లేదా “Artist”. Status విలువలు పేరుతో లేదా కోడ్‌తో సరిపోలుతాయి (“Pending Review” లేదా “rev”). సరిపోలిన మొదటి నియమమే వర్తిస్తుంది. ఈ రంగులు మీ బ్రౌజర్‌లో మాత్రమే కనిపిస్తాయి.",
+    "description": "Feature description. Keep “Status”, “Artist”, “Pending Review” and “rev” in English: they are Flow column names and values."
+  },
+  "addRule": {
+    "message": "నియమాన్ని జోడించండి",
+    "description": "Button."
+  },
+  "presetMine": {
+    "message": "నాకు కేటాయించినవి",
+    "description": "Example rule button."
+  },
+  "presetReview": {
+    "message": "రివ్యూ పెండింగ్",
+    "description": "Example rule button."
+  },
+  "presetNoDesc": {
+    "message": "వివరణ లేనివి",
+    "description": "Example rule button."
+  },
+  "myNameLabel": {
+    "message": "Flowలో నా పేరు (“నేనే” కోసం)",
+    "description": "Label for a text field. The quoted text must match the translation of \"ruleOp_is_me\"."
+  },
+  "myNamePlaceholder": {
+    "message": "ఆటోమేటిక్‌గా గుర్తించబడుతుంది",
+    "description": "Placeholder in the name field."
+  },
+  "myNameDetected": {
+    "message": "గుర్తించిన పేరు: $NAME$",
+    "description": "Placeholder in the name field. NAME is a person's name.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "noRules": {
+    "message": "ఇంకా నియమాలు ఏవీ లేవు.",
+    "description": "Shown when the user has no highlighting rules."
+  },
+  "ruleToggle": {
+    "message": "నియమం ఆన్/ఆఫ్",
+    "description": "Tooltip on the checkbox that enables a rule."
+  },
+  "ruleColumnPlaceholder": {
+    "message": "కాలమ్, ఉదా. Status",
+    "description": "Placeholder. Keep \"Status\" in English: it is a Flow column name."
+  },
+  "ruleValuePlaceholder": {
+    "message": "విలువ",
+    "description": "Placeholder."
+  },
+  "ruleColour": {
+    "message": "రంగు",
+    "description": "Tooltip on the colour picker."
+  },
+  "scopeRow": {
+    "message": "మొత్తం వరుస",
+    "description": "Dropdown option: the rule colours the whole row. Lowercase, continues the rule sentence."
+  },
+  "scopeCell": {
+    "message": "ఆ సెల్ మాత్రమే",
+    "description": "Dropdown option: the rule colours only the matching cell. Lowercase, continues the rule sentence."
+  },
+  "moveUp": {
+    "message": "పైకి జరపండి",
+    "description": "Tooltip."
+  },
+  "moveDown": {
+    "message": "కిందికి జరపండి",
+    "description": "Tooltip."
+  },
+  "deleteRule": {
+    "message": "నియమాన్ని తొలగించండి",
+    "description": "Tooltip."
+  },
+  "ruleOp_is": {
+    "message": "సమానం",
+    "description": "Rule comparison, e.g. Status [is] rev. Lowercase."
+  },
+  "ruleOp_is_not": {
+    "message": "సమానం కాదు",
+    "description": "Rule comparison. Lowercase."
+  },
+  "ruleOp_contains": {
+    "message": "కలిగి ఉంది",
+    "description": "Rule comparison. Lowercase."
+  },
+  "ruleOp_not_contains": {
+    "message": "కలిగి లేదు",
+    "description": "Rule comparison. Lowercase."
+  },
+  "ruleOp_empty": {
+    "message": "ఖాళీగా ఉంది",
+    "description": "Rule comparison. Lowercase."
+  },
+  "ruleOp_not_empty": {
+    "message": "ఖాళీగా లేదు",
+    "description": "Rule comparison. Lowercase."
+  },
+  "ruleOp_is_me": {
+    "message": "నేనే",
+    "description": "Rule comparison: the cell names the current user, e.g. Artist [is me]. Lowercase."
+  },
+  "thumbZoomTitle": {
+    "message": "కర్సర్ ఉంచినప్పుడు థంబ్‌నెయిల్ ప్రివ్యూ",
+    "description": "Section heading on the settings page."
+  },
+  "thumbZoomDesc": {
+    "message": "థంబ్‌నెయిల్‌పై కర్సర్ ఉంచి దాన్ని పెద్దగా చూడండి. Flowలో పూర్తి రిజల్యూషన్ ఇమేజ్ ఉంటే అదే కనిపిస్తుంది.",
+    "description": "Feature description."
+  },
+  "previewWidth": {
+    "message": "ప్రివ్యూ వెడల్పు",
+    "description": "Label for a number in pixels."
+  },
+  "hoverDelay": {
+    "message": "హోవర్ ఆలస్యం",
+    "description": "Label for a number in milliseconds."
+  },
+  "snippetsDescHtml": {
+    "message": "ఏదైనా Flow టెక్స్ట్ ఫీల్డ్‌లో ట్రిగ్గర్, కీ టైప్ చేయండి, ఉదా. <code id=\"triggerExample\">;;ok</code>, అది స్నిప్పెట్‌గా మారుతుంది. కమాండ్ పాలెట్ నుండి కూడా స్నిప్పెట్‌ను చేర్చవచ్చు. ప్లేస్‌హోల్డర్‌లు: <code>{date}</code>, <code>{time}</code>, <code>{me}</code>.",
+    "description": "Feature description. Contains HTML: keep every tag, the id attribute, and the text inside <code> unchanged."
+  },
+  "trigger": {
+    "message": "ట్రిగ్గర్",
+    "description": "Label for the characters that start a snippet, such as \";;\"."
+  },
+  "snippetKeyPlaceholder": {
+    "message": "కీ",
+    "description": "Placeholder for a snippet's short code. Lowercase, one word."
+  },
+  "snippetTextPlaceholder": {
+    "message": "స్నిప్పెట్ టెక్స్ట్",
+    "description": "Placeholder."
+  },
+  "deleteSnippet": {
+    "message": "స్నిప్పెట్‌ను తొలగించండి",
+    "description": "Tooltip."
+  },
+  "addSnippet": {
+    "message": "స్నిప్పెట్‌ను జోడించండి",
+    "description": "Button."
+  },
+  "snippetDefaultOk": {
+    "message": "అప్రూవ్ చేశాను, థ్యాంక్స్!",
+    "description": "Default text for the \";;ok\" snippet, used in review notes."
+  },
+  "snippetDefaultNotes": {
+    "message": "మొత్తంగా బాగుంది. కొన్ని నోట్స్:\n- \n- ",
+    "description": "Default text for the \";;notes\" snippet. Keep the line breaks and the \"- \" bullets."
+  },
+  "snippetDefaultWip": {
+    "message": "WIP ఫీడ్‌బ్యాక్ ({date}):\n- ",
+    "description": "Default text for the \";;wip\" snippet. WIP means work in progress. Keep {date} exactly as written, and the line break and \"- \" bullet."
+  },
+  "helpMoveCursor": {
+    "message": "వరుస కర్సర్‌ను కిందికి / పైకి జరపండి",
+    "description": "Shortcut description for J / K."
+  },
+  "helpSelect": {
+    "message": "కర్సర్ ఉన్న వరుసను ఎంచుకోండి లేదా ఎంపిక తీసివేయండి",
+    "description": "Shortcut description for X."
+  },
+  "helpOpen": {
+    "message": "కర్సర్ ఉన్న వరుసను తెరవండి (⇧తో కొత్త ట్యాబ్‌లో తెరుచుకుంటుంది)",
+    "description": "Shortcut description for O or Enter. ⇧ is the Shift key symbol: keep it."
+  },
+  "helpCopyLink": {
+    "message": "కర్సర్ ఉన్న వరుస లింక్‌ను కాపీ చేయండి",
+    "description": "Shortcut description for Y."
+  },
+  "helpCopyRows": {
+    "message": "ఎంచుకున్న వరుసలను స్ప్రెడ్‌షీట్‌ల కోసం కాపీ చేయండి",
+    "description": "Shortcut description for Shift+C."
+  },
+  "helpRefresh": {
+    "message": "పేజీ డేటాను రిఫ్రెష్ చేయండి",
+    "description": "Shortcut description for R, and a command palette entry."
+  },
+  "helpSearch": {
+    "message": "పేజీలోని సెర్చ్ బాక్స్‌కు వెళ్లండి",
+    "description": "Shortcut description for /."
+  },
+  "helpShowAll": {
+    "message": "అన్ని షార్ట్‌కట్‌లను చూపండి",
+    "description": "Shortcut description for ? on the settings page."
+  },
+  "helpShowList": {
+    "message": "ఈ జాబితాను చూపండి",
+    "description": "Shortcut description for ?, shown inside the shortcut list itself."
+  },
+  "helpClearCursor": {
+    "message": "వరుస కర్సర్‌ను తీసివేయండి",
+    "description": "Shortcut description for Esc."
+  },
+  "helpCopyCell": {
+    "message": "ఒక్క సెల్‌ను కాపీ చేయండి",
+    "description": "Shortcut description for Alt-click."
+  },
+  "keyClick": {
+    "message": "$KEY$ క్లిక్",
+    "description": "A key held while clicking, e.g. \"⌥ click\" or \"Alt click\".",
+    "placeholders": {
+      "key": {
+        "content": "$1"
+      }
+    }
+  },
+  "helpTitle": {
+    "message": "Riptide షార్ట్‌కట్‌లు",
+    "description": "Heading of the keyboard shortcut overlay."
+  },
+  "helpFooter": {
+    "message": "ఫీల్డ్‌లో టైప్ చేస్తున్నప్పుడు షార్ట్‌కట్‌లు పనిచేయవు. మూసివేయడానికి ఏదైనా కీని నొక్కండి.",
+    "description": "Footer of the keyboard shortcut overlay."
+  },
+  "pillPaused": {
+    "message": "↻ పాజ్ అయింది",
+    "description": "Very short status label. Keep the ↻ symbol."
+  },
+  "pillRefreshed": {
+    "message": "↻ రిఫ్రెష్ అయింది",
+    "description": "Very short status label. Keep the ↻ symbol."
+  },
+  "pillWaiting": {
+    "message": "↻ వేచి ఉంది · $REASON$",
+    "description": "Very short status label. REASON is one of the short block reasons. Keep the ↻ symbol.",
+    "placeholders": {
+      "reason": {
+        "content": "$1"
+      }
+    }
+  },
+  "pillTitlePause": {
+    "message": "Riptide ఆటో-రిఫ్రెష్: $STATE$\nఈ ట్యాబ్‌లో పాజ్ చేయడానికి క్లిక్ చేయండి.",
+    "description": "Tooltip. STATE is a sentence about the current state. Keep the line break.",
+    "placeholders": {
+      "state": {
+        "content": "$1"
+      }
+    }
+  },
+  "pillTitleResume": {
+    "message": "Riptide ఆటో-రిఫ్రెష్: $STATE$\nఈ ట్యాబ్‌లో కొనసాగించడానికి క్లిక్ చేయండి.",
+    "description": "Tooltip. STATE is a sentence about the current state. Keep the line break.",
+    "placeholders": {
+      "state": {
+        "content": "$1"
+      }
+    }
+  },
+  "statePaused": {
+    "message": "ఈ ట్యాబ్‌లో పాజ్ చేయబడింది",
+    "description": "Auto-refresh state."
+  },
+  "stateJustRefreshed": {
+    "message": "ఇప్పుడే రిఫ్రెష్ అయింది",
+    "description": "Auto-refresh state."
+  },
+  "stateNext": {
+    "message": "తదుపరి రిఫ్రెష్ $TIME$ తర్వాత (మీరు నిష్క్రియంగా ఉన్నప్పుడు)",
+    "description": "Auto-refresh state. TIME is like \"1:30\" or \"45s\".",
+    "placeholders": {
+      "time": {
+        "content": "$1"
+      }
+    }
+  },
+  "stateDue": {
+    "message": "రిఫ్రెష్ సమయం అయింది. వేచి ఉండటానికి కారణం: $REASON$",
+    "description": "Auto-refresh state. REASON is one of the long block reasons.",
+    "placeholders": {
+      "reason": {
+        "content": "$1"
+      }
+    }
+  },
+  "blockNoButtonShort": {
+    "message": "బటన్ లేదు",
+    "description": "Very short reason (1–2 words) auto-refresh is waiting."
+  },
+  "blockNoButton": {
+    "message": "ఈ పేజీలో Flow రిఫ్రెష్ బటన్ లేదు",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "blockBusyShort": {
+    "message": "బిజీ",
+    "description": "Very short reason (1–2 words)."
+  },
+  "blockBusy": {
+    "message": "Flow బిజీగా ఉంది (రిఫ్రెష్ బటన్ నిలిపివేయబడింది)",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "blockHiddenShort": {
+    "message": "ట్యాబ్ దాగి ఉంది",
+    "description": "Very short reason (1–2 words)."
+  },
+  "blockHidden": {
+    "message": "ట్యాబ్ బ్యాక్‌గ్రౌండ్‌లో ఉంది",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "blockActiveShort": {
+    "message": "యాక్టివ్",
+    "description": "Very short reason (1–2 words): the user is active."
+  },
+  "blockActive": {
+    "message": "మీరు యాక్టివ్‌గా ఉన్నారు. $SECONDS$ సెకన్ల పాటు ఏ కదలికా లేకపోతే రిఫ్రెష్ అవుతుంది",
+    "description": "Reason auto-refresh is waiting. SECONDS is a number; \"s\" is the abbreviation for seconds.",
+    "placeholders": {
+      "seconds": {
+        "content": "$1"
+      }
+    }
+  },
+  "blockDraggingShort": {
+    "message": "డ్రాగింగ్",
+    "description": "Very short reason (1–2 words)."
+  },
+  "blockDragging": {
+    "message": "మౌస్ బటన్‌ను నొక్కి పట్టుకున్నారు",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "blockEditingShort": {
+    "message": "ఎడిటింగ్",
+    "description": "Very short reason (1–2 words)."
+  },
+  "blockEditing": {
+    "message": "టెక్స్ట్ ఫీల్డ్ ఫోకస్‌లో ఉంది. రిఫ్రెష్ కావడానికి వేరే చోట క్లిక్ చేయండి",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "blockSelectionShort": {
+    "message": "ఎంపిక",
+    "description": "Very short reason (1–2 words): text is selected."
+  },
+  "blockSelection": {
+    "message": "టెక్స్ట్ ఎంచుకోబడి ఉంది",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "blockMenuShort": {
+    "message": "మెనూ తెరిచి ఉంది",
+    "description": "Very short reason (1–2 words)."
+  },
+  "blockMenu": {
+    "message": "మెనూ లేదా డైలాగ్ తెరిచి ఉంది",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "noRefreshButton": {
+    "message": "ఈ పేజీలో Flow రిఫ్రెష్ బటన్ లేదు",
+    "description": "Message."
+  },
+  "cmdPauseTab": {
+    "message": "ఈ ట్యాబ్‌లో ఆటో-రిఫ్రెష్‌ను పాజ్ చేయండి",
+    "description": "Command palette entry."
+  },
+  "cmdResumeTab": {
+    "message": "ఈ ట్యాబ్‌లో ఆటో-రిఫ్రెష్‌ను కొనసాగించండి",
+    "description": "Command palette entry."
+  },
+  "toastPaused": {
+    "message": "ఈ ట్యాబ్‌లో ఆటో-రిఫ్రెష్ పాజ్ చేయబడింది",
+    "description": "Message."
+  },
+  "toastResumed": {
+    "message": "ఆటో-రిఫ్రెష్ మళ్లీ మొదలైంది",
+    "description": "Message."
+  },
+  "rowsChanged_one": {
+    "message": "$COUNT$ వరుస మారింది",
+    "description": "Message after a refresh. Plural form \"one\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "rowsChanged_other": {
+    "message": "$COUNT$ వరుసలు మారాయి",
+    "description": "Message after a refresh. Plural form \"other\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "was": {
+    "message": "ఇంతకు ముందు:",
+    "description": "Tooltip label before a cell's previous value."
+  },
+  "empty": {
+    "message": "(ఖాళీ)",
+    "description": "Shown in place of an empty previous value."
+  },
+  "notifyNew": {
+    "message": "కొత్తవి: $NAMES$",
+    "description": "Notification line. NAMES is a comma-separated list of new rows.",
+    "placeholders": {
+      "names": {
+        "content": "$1"
+      }
+    }
+  },
+  "notifyMore_one": {
+    "message": "+$COUNT$ మరొకటి",
+    "description": "Appended after a list of names. Plural form \"one\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "notifyMore_other": {
+    "message": "+$COUNT$ మరిన్ని",
+    "description": "Appended after a list of names. Plural form \"other\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "notifyTitle_one": {
+    "message": "$PAGE$లో $COUNT$ అప్‌డేట్",
+    "description": "Notification title. PAGE is a Flow page name such as \"Versions\". Plural form \"one\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "page": {
+        "content": "$2"
+      }
+    }
+  },
+  "notifyTitle_other": {
+    "message": "$PAGE$లో $COUNT$ అప్‌డేట్‌లు",
+    "description": "Notification title. Plural form \"other\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "page": {
+        "content": "$2"
+      }
+    }
+  },
+  "notifyDefaultTitle": {
+    "message": "Flow అప్‌డేట్ అయింది",
+    "description": "Fallback notification title. \"Flow\" is a product name."
+  },
+  "cmdClearChanges": {
+    "message": "మార్పుల హైలైట్‌లను తీసివేయండి",
+    "description": "Command palette entry."
+  },
+  "paletteLabel": {
+    "message": "Riptide కమాండ్ పాలెట్",
+    "description": "Accessible name of the palette dialog."
+  },
+  "palettePlaceholder": {
+    "message": "ఎక్కడికి వెళ్లాలి… (ఉదా. “shot 1240”, ఏదైనా పేరు లేదా కమాండ్)",
+    "description": "Placeholder in the palette search box. Keep “shot 1240” exactly as written: it is what the user types."
+  },
+  "groupGoTo": {
+    "message": "వెళ్లండి",
+    "description": "Result group heading."
+  },
+  "groupCommands": {
+    "message": "కమాండ్‌లు",
+    "description": "Result group heading."
+  },
+  "groupOnPage": {
+    "message": "ఈ పేజీలో",
+    "description": "Result group heading."
+  },
+  "groupRecent": {
+    "message": "ఇటీవలివి",
+    "description": "Result group heading."
+  },
+  "groupProjects": {
+    "message": "ప్రాజెక్ట్‌లు",
+    "description": "Result group heading."
+  },
+  "groupSearch": {
+    "message": "సెర్చ్",
+    "description": "Result group heading."
+  },
+  "openDetailPage": {
+    "message": "వివరాల పేజీని తెరవండి",
+    "description": "Subtitle on a result that opens a record's page."
+  },
+  "pageNumber": {
+    "message": "పేజీ $ID$",
+    "description": "A Flow page by number, e.g. \"Page 4521\".",
+    "placeholders": {
+      "id": {
+        "content": "$1"
+      }
+    }
+  },
+  "projectNumber": {
+    "message": "ప్రాజెక్ట్ $ID$",
+    "description": "A Flow project by number, e.g. \"Project 122\".",
+    "placeholders": {
+      "id": {
+        "content": "$1"
+      }
+    }
+  },
+  "searchFlowFor": {
+    "message": "Flowలో “$QUERY$” కోసం వెతకండి",
+    "description": "Last palette result: searches the whole Flow site. \"Flow\" is a product name.",
+    "placeholders": {
+      "query": {
+        "content": "$1"
+      }
+    }
+  },
+  "noSearchBox": {
+    "message": "Flow సైట్ సెర్చ్ బాక్స్ కనుగొనబడలేదు",
+    "description": "Message."
+  },
+  "footMove": {
+    "message": "కదపండి",
+    "description": "Palette footer hint after ↑ ↓ keys. Lowercase, one word."
+  },
+  "footOpen": {
+    "message": "తెరవండి",
+    "description": "Palette footer hint after the Enter key. Lowercase, one word."
+  },
+  "footNewTab": {
+    "message": "కొత్త ట్యాబ్",
+    "description": "Palette footer hint after ⌘ Enter. Lowercase."
+  },
+  "footClose": {
+    "message": "మూసివేయండి",
+    "description": "Palette footer hint after the Esc key. Lowercase, one word."
+  },
+  "noMatches": {
+    "message": "ఫలితాలు లేవు",
+    "description": "Shown when the palette has no results."
+  },
+  "cmdOpenSettings": {
+    "message": "Riptide సెట్టింగ్‌లను తెరవండి",
+    "description": "Command palette entry."
+  },
+  "cmdClearRecent": {
+    "message": "ఇటీవలి పేజీల జాబితాను క్లియర్ చేయండి",
+    "description": "Command palette entry."
+  },
+  "toastRecentCleared": {
+    "message": "ఇటీవలి పేజీలు క్లియర్ చేయబడ్డాయి",
+    "description": "Message."
+  },
+  "cmdShowShortcuts": {
+    "message": "కీబోర్డ్ షార్ట్‌కట్‌లను చూపండి",
+    "description": "Command palette entry."
+  },
+  "formatTsv": {
+    "message": "స్ప్రెడ్‌షీట్‌ల కోసం",
+    "description": "Copy format, shown in parentheses after \"Copy 3 rows\". Tab-separated text that pastes into Excel or Google Sheets."
+  },
+  "formatCsv": {
+    "message": "CSV",
+    "description": "Copy format, shown in parentheses."
+  },
+  "formatMarkdown": {
+    "message": "Markdown టేబుల్",
+    "description": "Copy format, shown in parentheses."
+  },
+  "formatIds": {
+    "message": "IDలు",
+    "description": "Copy format, shown in parentheses: record ID numbers."
+  },
+  "formatLinks": {
+    "message": "లింక్‌లు",
+    "description": "Copy format, shown in parentheses: page URLs."
+  },
+  "formatNamedLinks": {
+    "message": "లింక్‌లతో పేర్లు, Markdown",
+    "description": "Copy format, shown in parentheses."
+  },
+  "cmdCopySelected_one": {
+    "message": "ఎంచుకున్న $COUNT$ వరుసను కాపీ చేయండి ($FORMAT$)",
+    "description": "Command palette entry. FORMAT is one of the copy formats. Plural form \"one\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "format": {
+        "content": "$2"
+      }
+    }
+  },
+  "cmdCopySelected_other": {
+    "message": "ఎంచుకున్న $COUNT$ వరుసలను కాపీ చేయండి ($FORMAT$)",
+    "description": "Command palette entry. Plural form \"other\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "format": {
+        "content": "$2"
+      }
+    }
+  },
+  "cmdCopyAll": {
+    "message": "అన్ని వరుసలను కాపీ చేయండి ($FORMAT$)",
+    "description": "Command palette entry. FORMAT is one of the copy formats.",
+    "placeholders": {
+      "format": {
+        "content": "$1"
+      }
+    }
+  },
+  "copiedRows_one": {
+    "message": "$COUNT$ వరుస కాపీ చేయబడింది ($FORMAT$)",
+    "description": "Message. Plural form \"one\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "format": {
+        "content": "$2"
+      }
+    }
+  },
+  "copiedRows_other": {
+    "message": "$COUNT$ వరుసలు కాపీ చేయబడ్డాయి ($FORMAT$)",
+    "description": "Message. Plural form \"other\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "format": {
+        "content": "$2"
+      }
+    }
+  },
+  "copiedAllNote": {
+    "message": "ఏదీ ఎంచుకోలేదు, కాబట్టి అన్ని వరుసలు కాపీ చేయబడ్డాయి.",
+    "description": "Second line of the copy message."
+  },
+  "noRowsToCopy": {
+    "message": "ఈ పేజీలో కాపీ చేయడానికి వరుసలు ఏవీ లేవు",
+    "description": "Message."
+  },
+  "copyFailed": {
+    "message": "క్లిప్‌బోర్డ్‌కు కాపీ చేయడం సాధ్యపడలేదు",
+    "description": "Message."
+  },
+  "cellEmpty": {
+    "message": "ఆ సెల్ ఖాళీగా ఉంది",
+    "description": "Message."
+  },
+  "copiedValue": {
+    "message": "“$VALUE$” కాపీ చేయబడింది",
+    "description": "Message. VALUE is the copied text.",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "copiedLink": {
+    "message": "$NAME$ లింక్ కాపీ చేయబడింది",
+    "description": "Message. NAME is a record name such as a shot or version.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "snippetCopiedInstead": {
+    "message": "టెక్స్ట్ ఫీల్డ్ ఏదీ యాక్టివ్‌గా లేదు, కాబట్టి స్నిప్పెట్ కాపీ చేయబడింది",
+    "description": "Message."
+  },
+  "cmdInsertSnippet": {
+    "message": "స్నిప్పెట్‌ను చేర్చండి: $SNIPPET$ ($PREVIEW$)",
+    "description": "Command palette entry. SNIPPET is a short code like \";;ok\"; PREVIEW is the start of its text.",
+    "placeholders": {
+      "snippet": {
+        "content": "$1"
+      },
+      "preview": {
+        "content": "$2"
+      }
+    }
+  }
+}
