@@ -1,0 +1,1033 @@
+{
+  "extName": {
+    "message": "Riptide for Autodesk Flow Production Tracking",
+    "description": "Extension name: the product name \"Riptide\" and the Autodesk product it works with. Keep it exactly as written, in English, in every language. At most 45 characters."
+  },
+  "extShortName": {
+    "message": "Riptide",
+    "description": "Short extension name, at most 12 characters. Keep it as \"Riptide\"."
+  },
+  "extDescription": {
+    "message": "Неофициальные дополнения для Autodesk Flow Production Tracking: автообновление, подсветка изменений, палитра команд и многое другое.",
+    "description": "Extension description in the browser and the Chrome Web Store. At most 132 characters. \"Autodesk Flow Production Tracking\" is a product name: keep it in English."
+  },
+  "freeExtensionBy": {
+    "message": "Бесплатное расширение от $COMPANY$",
+    "description": "Credit under the extension name. COMPANY is the company name \"Makai Systems\" shown as a link with its logo; keep it untranslated.",
+    "placeholders": {
+      "company": {
+        "content": "$1"
+      }
+    }
+  },
+  "saved": {
+    "message": "Сохранено",
+    "description": "Brief confirmation shown after a setting is saved."
+  },
+  "saveFailed": {
+    "message": "Не удалось сохранить: $ERROR$",
+    "description": "Shown when saving settings fails. ERROR is the browser error message.",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "seconds": {
+    "message": "сек.",
+    "description": "Time unit, in a dropdown and after a number field."
+  },
+  "minutes": {
+    "message": "мин.",
+    "description": "Time unit, in a dropdown."
+  },
+  "examples": {
+    "message": "Примеры:",
+    "description": "Label before a list of example rule buttons."
+  },
+  "language": {
+    "message": "Язык",
+    "description": "Label for the language picker on the settings page."
+  },
+  "languageAuto": {
+    "message": "Автоматически (язык браузера)",
+    "description": "First option in the language picker: use the browser's language. The other options are each language's own name."
+  },
+  "featureAutoRefresh": {
+    "message": "Автообновление при бездействии",
+    "description": "Feature name: automatically refreshes the page data once the user stops interacting."
+  },
+  "featureChanges": {
+    "message": "Подсветка изменений",
+    "description": "Feature name: highlights grid cells that changed after a refresh."
+  },
+  "featureChangesDesc": {
+    "message": "Подсвечивать ячейки, изменившиеся после обновления",
+    "description": "One-line feature description in the popup."
+  },
+  "featureNotify": {
+    "message": "Уведомления на рабочем столе",
+    "description": "Feature name."
+  },
+  "featureNotifyDesc": {
+    "message": "Уведомлять, если при обновлении найдены изменения",
+    "description": "One-line feature description in the popup."
+  },
+  "featurePalette": {
+    "message": "Палитра команд",
+    "description": "Feature name: a search box opened with a keyboard shortcut, like in code editors."
+  },
+  "featurePaletteDesc": {
+    "message": "Быстрый переход куда угодно по сочетанию клавиш",
+    "description": "One-line feature description in the popup."
+  },
+  "featureCopy": {
+    "message": "Инструменты копирования",
+    "description": "Feature name: tools for copying grid rows to the clipboard."
+  },
+  "featureCopyDesc": {
+    "message": "Копировать строки для таблиц, в CSV или Markdown",
+    "description": "One-line feature description in the popup."
+  },
+  "featureShortcuts": {
+    "message": "Быстрые клавиши",
+    "description": "Feature name."
+  },
+  "featureShortcutsDesc": {
+    "message": "J/K, X, O, R, / и ? на страницах с таблицами",
+    "description": "One-line feature description in the popup. Keep the key letters as they are."
+  },
+  "featureRowRules": {
+    "message": "Правила подсветки строк",
+    "description": "Feature name: colour grid rows that match user-defined rules."
+  },
+  "featureRowRulesDesc": {
+    "message": "Выделять цветом строки по вашим правилам",
+    "description": "One-line feature description in the popup."
+  },
+  "featureThumbZoom": {
+    "message": "Предпросмотр миниатюр",
+    "description": "Feature name: shows a larger image when hovering a thumbnail."
+  },
+  "featureThumbZoomDesc": {
+    "message": "Увеличивать миниатюру при наведении",
+    "description": "One-line feature description in the popup."
+  },
+  "featureSnippets": {
+    "message": "Шаблоны заметок",
+    "description": "Feature name: short codes that expand into saved text."
+  },
+  "featureSnippetsDesc": {
+    "message": "Разворачивать короткие коды в текст",
+    "description": "One-line feature description in the popup."
+  },
+  "autoRefreshToggleTitle": {
+    "message": "Включить или отключить автообновление во всех вкладках Flow",
+    "description": "Tooltip on the auto-refresh on/off switch. \"Flow\" is a product name."
+  },
+  "refreshEvery": {
+    "message": "Обновлять каждые",
+    "description": "Label before a number and a time unit, e.g. \"Refresh every [2] [minutes]\"."
+  },
+  "intervalUnit": {
+    "message": "Единица интервала",
+    "description": "Accessible label for the seconds/minutes dropdown."
+  },
+  "idleFor": {
+    "message": "После бездействия в течение",
+    "description": "Label before a number of seconds, e.g. \"Once I've been idle for [20] seconds\"."
+  },
+  "refreshHidden": {
+    "message": "Обновлять и фоновые вкладки",
+    "description": "Checkbox label."
+  },
+  "features": {
+    "message": "Функции",
+    "description": "Heading above the list of feature switches."
+  },
+  "allSettings": {
+    "message": "Все настройки",
+    "description": "Button that opens the full settings page."
+  },
+  "paletteHint": {
+    "message": "Нажмите $KEY$ во Flow",
+    "description": "Hint in the popup footer. KEY is a keyboard shortcut such as ⌘K. \"Flow\" is a product name.",
+    "placeholders": {
+      "key": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsTitle": {
+    "message": "Настройки Riptide",
+    "description": "Title of the settings page (browser tab)."
+  },
+  "autoRefreshDesc": {
+    "message": "Нажимает собственную кнопку обновления Flow (страница не перезагружается), когда интервал истёк и вы бездействуете. Ожидает, пока вы двигаете мышь, прокручиваете страницу или печатаете, пока поле в фокусе, выделен текст или открыто меню.",
+    "description": "Description of the auto-refresh feature on the settings page."
+  },
+  "refreshHiddenNotify": {
+    "message": "Обновлять и фоновые вкладки (нужно для уведомлений)",
+    "description": "Checkbox label on the settings page."
+  },
+  "showPill": {
+    "message": "Показывать обратный отсчёт рядом с кнопкой обновления Flow",
+    "description": "Checkbox label."
+  },
+  "changesDesc": {
+    "message": "После каждого обновления изменённые ячейки подсвечиваются (наведите на ячейку, чтобы увидеть прежнее значение), а новые строки отмечаются зелёной полосой по краю.",
+    "description": "Feature description on the settings page."
+  },
+  "titleBadge": {
+    "message": "Показывать число непросмотренных изменений в заголовке вкладки, например «(3) Версии»",
+    "description": "Checkbox label. \"Versions\" is the name of a Flow page; translate it as a page title would be."
+  },
+  "clearOnHover": {
+    "message": "При наведении подсвеченная строка отмечается как просмотренная",
+    "description": "Checkbox label."
+  },
+  "notifyDesc": {
+    "message": "Получать системное уведомление, если при обновлении найдены изменения. Нажмите на него, чтобы перейти на вкладку. Для фоновых вкладок включите выше параметр «Обновлять и фоновые вкладки».",
+    "description": "Feature description. The quoted text must match the translation of \"refreshHidden\"."
+  },
+  "onStatus": {
+    "message": "При изменении статуса",
+    "description": "Checkbox label: notify when a status field changes."
+  },
+  "onNewRows": {
+    "message": "При появлении новых строк",
+    "description": "Checkbox label."
+  },
+  "onAnyChange": {
+    "message": "При изменении любого другого поля",
+    "description": "Checkbox label."
+  },
+  "onlyWhenAway": {
+    "message": "Только когда я не смотрю на вкладку",
+    "description": "Checkbox label."
+  },
+  "paletteDesc": {
+    "message": "Быстрый переход куда угодно: введите «shot 1240» или «v 7290», название строки на странице, недавнюю страницу, проект или команду. Последний вариант ищет по всему сайту.",
+    "description": "Feature description. Keep “shot 1240” and “v 7290” exactly as written: they are what the user types."
+  },
+  "shortcut": {
+    "message": "Сочетание клавиш",
+    "description": "Label for the keyboard shortcut dropdown."
+  },
+  "copyDescHtml": {
+    "message": "Через палитру можно скопировать выбранные строки (или все строки) для электронных таблиц, в формате CSV, как таблицу Markdown, как ID или как ссылки. Сочетание <kbd>⇧</kbd><kbd>C</kbd> копирует для электронных таблиц.",
+    "description": "Feature description. Contains HTML: keep the <kbd> tags and their contents unchanged."
+  },
+  "altClickCell": {
+    "message": "$KEY$ + клик по ячейке копирует её значение",
+    "description": "Checkbox label. KEY is \"Option\" on Mac or \"Alt\" elsewhere.",
+    "placeholders": {
+      "key": {
+        "content": "$1"
+      }
+    }
+  },
+  "includeHeader": {
+    "message": "Включать названия столбцов при копировании строк",
+    "description": "Checkbox label."
+  },
+  "shortcutsDesc": {
+    "message": "Команды одной клавишей на страницах с таблицами. Не работают, пока вы вводите текст в поле.",
+    "description": "Feature description."
+  },
+  "rowRulesDesc": {
+    "message": "Подсвечивать строки (или отдельные ячейки), подходящие под правило. Столбец — это название в заголовке таблицы, например «Status» или «Artist». Значения статуса сравниваются по названию или коду («Pending Review» или «rev»). Срабатывает первое подходящее правило. Эти цвета видны только в вашем браузере.",
+    "description": "Feature description. Keep “Status”, “Artist”, “Pending Review” and “rev” in English: they are Flow column names and values."
+  },
+  "addRule": {
+    "message": "Добавить правило",
+    "description": "Button."
+  },
+  "presetMine": {
+    "message": "Назначено мне",
+    "description": "Example rule button."
+  },
+  "presetReview": {
+    "message": "Ожидает ревью",
+    "description": "Example rule button."
+  },
+  "presetNoDesc": {
+    "message": "Нет описания",
+    "description": "Example rule button."
+  },
+  "myNameLabel": {
+    "message": "Моё имя во Flow (для «это я»)",
+    "description": "Label for a text field. The quoted text must match the translation of \"ruleOp_is_me\"."
+  },
+  "myNamePlaceholder": {
+    "message": "Определяется автоматически",
+    "description": "Placeholder in the name field."
+  },
+  "myNameDetected": {
+    "message": "Определено: $NAME$",
+    "description": "Placeholder in the name field. NAME is a person's name.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "noRules": {
+    "message": "Правил пока нет.",
+    "description": "Shown when the user has no highlighting rules."
+  },
+  "ruleToggle": {
+    "message": "Включить/отключить правило",
+    "description": "Tooltip on the checkbox that enables a rule."
+  },
+  "ruleColumnPlaceholder": {
+    "message": "Столбец, например Status",
+    "description": "Placeholder. Keep \"Status\" in English: it is a Flow column name."
+  },
+  "ruleValuePlaceholder": {
+    "message": "Значение",
+    "description": "Placeholder."
+  },
+  "ruleColour": {
+    "message": "Цвет",
+    "description": "Tooltip on the colour picker."
+  },
+  "scopeRow": {
+    "message": "всю строку",
+    "description": "Dropdown option: the rule colours the whole row. Lowercase, continues the rule sentence."
+  },
+  "scopeCell": {
+    "message": "только ячейку",
+    "description": "Dropdown option: the rule colours only the matching cell. Lowercase, continues the rule sentence."
+  },
+  "moveUp": {
+    "message": "Переместить вверх",
+    "description": "Tooltip."
+  },
+  "moveDown": {
+    "message": "Переместить вниз",
+    "description": "Tooltip."
+  },
+  "deleteRule": {
+    "message": "Удалить правило",
+    "description": "Tooltip."
+  },
+  "ruleOp_is": {
+    "message": "равно",
+    "description": "Rule comparison, e.g. Status [is] rev. Lowercase."
+  },
+  "ruleOp_is_not": {
+    "message": "не равно",
+    "description": "Rule comparison. Lowercase."
+  },
+  "ruleOp_contains": {
+    "message": "содержит",
+    "description": "Rule comparison. Lowercase."
+  },
+  "ruleOp_not_contains": {
+    "message": "не содержит",
+    "description": "Rule comparison. Lowercase."
+  },
+  "ruleOp_empty": {
+    "message": "пусто",
+    "description": "Rule comparison. Lowercase."
+  },
+  "ruleOp_not_empty": {
+    "message": "не пусто",
+    "description": "Rule comparison. Lowercase."
+  },
+  "ruleOp_is_me": {
+    "message": "это я",
+    "description": "Rule comparison: the cell names the current user, e.g. Artist [is me]. Lowercase."
+  },
+  "thumbZoomTitle": {
+    "message": "Предпросмотр миниатюр при наведении",
+    "description": "Section heading on the settings page."
+  },
+  "thumbZoomDesc": {
+    "message": "Наведите указатель на миниатюру, чтобы увеличить её. Если во Flow есть изображение в полном разрешении, показывается оно.",
+    "description": "Feature description."
+  },
+  "previewWidth": {
+    "message": "Ширина предпросмотра",
+    "description": "Label for a number in pixels."
+  },
+  "hoverDelay": {
+    "message": "Задержка при наведении",
+    "description": "Label for a number in milliseconds."
+  },
+  "snippetsDescHtml": {
+    "message": "Введите триггер и ключ в любом текстовом поле Flow, например <code id=\"triggerExample\">;;ok</code>, и он заменится текстом шаблона. Шаблон также можно вставить из палитры команд. Подстановки: <code>{date}</code>, <code>{time}</code>, <code>{me}</code>.",
+    "description": "Feature description. Contains HTML: keep every tag, the id attribute, and the text inside <code> unchanged."
+  },
+  "trigger": {
+    "message": "Триггер",
+    "description": "Label for the characters that start a snippet, such as \";;\"."
+  },
+  "snippetKeyPlaceholder": {
+    "message": "ключ",
+    "description": "Placeholder for a snippet's short code. Lowercase, one word."
+  },
+  "snippetTextPlaceholder": {
+    "message": "Текст шаблона",
+    "description": "Placeholder."
+  },
+  "deleteSnippet": {
+    "message": "Удалить шаблон",
+    "description": "Tooltip."
+  },
+  "addSnippet": {
+    "message": "Добавить шаблон",
+    "description": "Button."
+  },
+  "snippetDefaultOk": {
+    "message": "Утверждено, спасибо!",
+    "description": "Default text for the \";;ok\" snippet, used in review notes."
+  },
+  "snippetDefaultNotes": {
+    "message": "В целом хорошо. Несколько замечаний:\n- \n- ",
+    "description": "Default text for the \";;notes\" snippet. Keep the line breaks and the \"- \" bullets."
+  },
+  "snippetDefaultWip": {
+    "message": "Комментарии по WIP ({date}):\n- ",
+    "description": "Default text for the \";;wip\" snippet. WIP means work in progress. Keep {date} exactly as written, and the line break and \"- \" bullet."
+  },
+  "helpMoveCursor": {
+    "message": "Переместить курсор строки вниз / вверх",
+    "description": "Shortcut description for J / K."
+  },
+  "helpSelect": {
+    "message": "Выбрать строку под курсором или снять выбор",
+    "description": "Shortcut description for X."
+  },
+  "helpOpen": {
+    "message": "Открыть строку под курсором (⇧ — в новой вкладке)",
+    "description": "Shortcut description for O or Enter. ⇧ is the Shift key symbol: keep it."
+  },
+  "helpCopyLink": {
+    "message": "Копировать ссылку на строку под курсором",
+    "description": "Shortcut description for Y."
+  },
+  "helpCopyRows": {
+    "message": "Копировать выбранные строки для электронных таблиц",
+    "description": "Shortcut description for Shift+C."
+  },
+  "helpRefresh": {
+    "message": "Обновить данные страницы",
+    "description": "Shortcut description for R, and a command palette entry."
+  },
+  "helpSearch": {
+    "message": "Перейти к полю поиска на странице",
+    "description": "Shortcut description for /."
+  },
+  "helpShowAll": {
+    "message": "Показать все быстрые клавиши",
+    "description": "Shortcut description for ? on the settings page."
+  },
+  "helpShowList": {
+    "message": "Показать этот список",
+    "description": "Shortcut description for ?, shown inside the shortcut list itself."
+  },
+  "helpClearCursor": {
+    "message": "Убрать курсор строки",
+    "description": "Shortcut description for Esc."
+  },
+  "helpCopyCell": {
+    "message": "Копировать одну ячейку",
+    "description": "Shortcut description for Alt-click."
+  },
+  "keyClick": {
+    "message": "$KEY$ + клик",
+    "description": "A key held while clicking, e.g. \"⌥ click\" or \"Alt click\".",
+    "placeholders": {
+      "key": {
+        "content": "$1"
+      }
+    }
+  },
+  "helpTitle": {
+    "message": "Быстрые клавиши Riptide",
+    "description": "Heading of the keyboard shortcut overlay."
+  },
+  "helpFooter": {
+    "message": "Быстрые клавиши не работают, пока вы вводите текст в поле. Нажмите любую клавишу, чтобы закрыть.",
+    "description": "Footer of the keyboard shortcut overlay."
+  },
+  "pillPaused": {
+    "message": "↻ пауза",
+    "description": "Very short status label. Keep the ↻ symbol."
+  },
+  "pillRefreshed": {
+    "message": "↻ обновлено",
+    "description": "Very short status label. Keep the ↻ symbol."
+  },
+  "pillWaiting": {
+    "message": "↻ ожидание · $REASON$",
+    "description": "Very short status label. REASON is one of the short block reasons. Keep the ↻ symbol.",
+    "placeholders": {
+      "reason": {
+        "content": "$1"
+      }
+    }
+  },
+  "pillTitlePause": {
+    "message": "Автообновление Riptide: $STATE$\nНажмите, чтобы приостановить для этой вкладки.",
+    "description": "Tooltip. STATE is a sentence about the current state. Keep the line break.",
+    "placeholders": {
+      "state": {
+        "content": "$1"
+      }
+    }
+  },
+  "pillTitleResume": {
+    "message": "Автообновление Riptide: $STATE$\nНажмите, чтобы возобновить для этой вкладки.",
+    "description": "Tooltip. STATE is a sentence about the current state. Keep the line break.",
+    "placeholders": {
+      "state": {
+        "content": "$1"
+      }
+    }
+  },
+  "statePaused": {
+    "message": "Приостановлено для этой вкладки",
+    "description": "Auto-refresh state."
+  },
+  "stateJustRefreshed": {
+    "message": "Только что обновлено",
+    "description": "Auto-refresh state."
+  },
+  "stateNext": {
+    "message": "Следующее обновление через $TIME$ (при бездействии)",
+    "description": "Auto-refresh state. TIME is like \"1:30\" or \"45s\".",
+    "placeholders": {
+      "time": {
+        "content": "$1"
+      }
+    }
+  },
+  "stateDue": {
+    "message": "Пора обновить. Ожидание: $REASON$",
+    "description": "Auto-refresh state. REASON is one of the long block reasons.",
+    "placeholders": {
+      "reason": {
+        "content": "$1"
+      }
+    }
+  },
+  "blockNoButtonShort": {
+    "message": "нет кнопки",
+    "description": "Very short reason (1–2 words) auto-refresh is waiting."
+  },
+  "blockNoButton": {
+    "message": "На этой странице нет кнопки обновления Flow",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "blockBusyShort": {
+    "message": "занято",
+    "description": "Very short reason (1–2 words)."
+  },
+  "blockBusy": {
+    "message": "Flow занят (кнопка обновления неактивна)",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "blockHiddenShort": {
+    "message": "вкладка скрыта",
+    "description": "Very short reason (1–2 words)."
+  },
+  "blockHidden": {
+    "message": "Вкладка в фоне",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "blockActiveShort": {
+    "message": "активность",
+    "description": "Very short reason (1–2 words): the user is active."
+  },
+  "blockActive": {
+    "message": "Вы активны. Обновление после $SECONDS$ с бездействия",
+    "description": "Reason auto-refresh is waiting. SECONDS is a number; \"s\" is the abbreviation for seconds.",
+    "placeholders": {
+      "seconds": {
+        "content": "$1"
+      }
+    }
+  },
+  "blockDraggingShort": {
+    "message": "перетаскивание",
+    "description": "Very short reason (1–2 words)."
+  },
+  "blockDragging": {
+    "message": "Зажата кнопка мыши",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "blockEditingShort": {
+    "message": "редактирование",
+    "description": "Very short reason (1–2 words)."
+  },
+  "blockEditing": {
+    "message": "Текстовое поле в фокусе. Нажмите в другом месте, чтобы разрешить обновление",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "blockSelectionShort": {
+    "message": "выделение",
+    "description": "Very short reason (1–2 words): text is selected."
+  },
+  "blockSelection": {
+    "message": "Выделен текст",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "blockMenuShort": {
+    "message": "открыто меню",
+    "description": "Very short reason (1–2 words)."
+  },
+  "blockMenu": {
+    "message": "Открыто меню или диалоговое окно",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "noRefreshButton": {
+    "message": "На этой странице нет кнопки обновления Flow",
+    "description": "Message."
+  },
+  "cmdPauseTab": {
+    "message": "Приостановить автообновление в этой вкладке",
+    "description": "Command palette entry."
+  },
+  "cmdResumeTab": {
+    "message": "Возобновить автообновление в этой вкладке",
+    "description": "Command palette entry."
+  },
+  "toastPaused": {
+    "message": "Автообновление приостановлено для этой вкладки",
+    "description": "Message."
+  },
+  "toastResumed": {
+    "message": "Автообновление возобновлено",
+    "description": "Message."
+  },
+  "rowsChanged_one": {
+    "message": "Изменена $COUNT$ строка",
+    "description": "Message after a refresh. Plural form \"one\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "rowsChanged_other": {
+    "message": "Изменено $COUNT$ строк",
+    "description": "Message after a refresh. Plural form \"other\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "rowsChanged_few": {
+    "message": "Изменены $COUNT$ строки",
+    "description": "Message after a refresh. Plural form \"few\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "rowsChanged_many": {
+    "message": "Изменено $COUNT$ строк",
+    "description": "Message after a refresh. Plural form \"many\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "was": {
+    "message": "Было:",
+    "description": "Tooltip label before a cell's previous value."
+  },
+  "empty": {
+    "message": "(пусто)",
+    "description": "Shown in place of an empty previous value."
+  },
+  "notifyNew": {
+    "message": "Новое: $NAMES$",
+    "description": "Notification line. NAMES is a comma-separated list of new rows.",
+    "placeholders": {
+      "names": {
+        "content": "$1"
+      }
+    }
+  },
+  "notifyMore_one": {
+    "message": "и ещё $COUNT$",
+    "description": "Appended after a list of names. Plural form \"one\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "notifyMore_other": {
+    "message": "и ещё $COUNT$",
+    "description": "Appended after a list of names. Plural form \"other\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "notifyMore_few": {
+    "message": "и ещё $COUNT$",
+    "description": "Appended after a list of names. Plural form \"few\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "notifyMore_many": {
+    "message": "и ещё $COUNT$",
+    "description": "Appended after a list of names. Plural form \"many\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "notifyTitle_one": {
+    "message": "$PAGE$: $COUNT$ обновление",
+    "description": "Notification title. PAGE is a Flow page name such as \"Versions\". Plural form \"one\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "page": {
+        "content": "$2"
+      }
+    }
+  },
+  "notifyTitle_other": {
+    "message": "$PAGE$: $COUNT$ обновлений",
+    "description": "Notification title. Plural form \"other\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "page": {
+        "content": "$2"
+      }
+    }
+  },
+  "notifyTitle_few": {
+    "message": "$PAGE$: $COUNT$ обновления",
+    "description": "Notification title. Plural form \"few\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "page": {
+        "content": "$2"
+      }
+    }
+  },
+  "notifyTitle_many": {
+    "message": "$PAGE$: $COUNT$ обновлений",
+    "description": "Notification title. Plural form \"many\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "page": {
+        "content": "$2"
+      }
+    }
+  },
+  "notifyDefaultTitle": {
+    "message": "Данные Flow обновлены",
+    "description": "Fallback notification title. \"Flow\" is a product name."
+  },
+  "cmdClearChanges": {
+    "message": "Сбросить подсветку изменений",
+    "description": "Command palette entry."
+  },
+  "paletteLabel": {
+    "message": "Палитра команд Riptide",
+    "description": "Accessible name of the palette dialog."
+  },
+  "palettePlaceholder": {
+    "message": "Перейти к… (например, «shot 1240», название или команда)",
+    "description": "Placeholder in the palette search box. Keep “shot 1240” exactly as written: it is what the user types."
+  },
+  "groupGoTo": {
+    "message": "Перейти",
+    "description": "Result group heading."
+  },
+  "groupCommands": {
+    "message": "Команды",
+    "description": "Result group heading."
+  },
+  "groupOnPage": {
+    "message": "На этой странице",
+    "description": "Result group heading."
+  },
+  "groupRecent": {
+    "message": "Недавние",
+    "description": "Result group heading."
+  },
+  "groupProjects": {
+    "message": "Проекты",
+    "description": "Result group heading."
+  },
+  "groupSearch": {
+    "message": "Поиск",
+    "description": "Result group heading."
+  },
+  "openDetailPage": {
+    "message": "Открыть страницу записи",
+    "description": "Subtitle on a result that opens a record's page."
+  },
+  "pageNumber": {
+    "message": "Страница $ID$",
+    "description": "A Flow page by number, e.g. \"Page 4521\".",
+    "placeholders": {
+      "id": {
+        "content": "$1"
+      }
+    }
+  },
+  "projectNumber": {
+    "message": "Проект $ID$",
+    "description": "A Flow project by number, e.g. \"Project 122\".",
+    "placeholders": {
+      "id": {
+        "content": "$1"
+      }
+    }
+  },
+  "searchFlowFor": {
+    "message": "Искать «$QUERY$» во Flow",
+    "description": "Last palette result: searches the whole Flow site. \"Flow\" is a product name.",
+    "placeholders": {
+      "query": {
+        "content": "$1"
+      }
+    }
+  },
+  "noSearchBox": {
+    "message": "Не удалось найти поле поиска по сайту Flow",
+    "description": "Message."
+  },
+  "footMove": {
+    "message": "навигация",
+    "description": "Palette footer hint after ↑ ↓ keys. Lowercase, one word."
+  },
+  "footOpen": {
+    "message": "открыть",
+    "description": "Palette footer hint after the Enter key. Lowercase, one word."
+  },
+  "footNewTab": {
+    "message": "новая вкладка",
+    "description": "Palette footer hint after ⌘ Enter. Lowercase."
+  },
+  "footClose": {
+    "message": "закрыть",
+    "description": "Palette footer hint after the Esc key. Lowercase, one word."
+  },
+  "noMatches": {
+    "message": "Ничего не найдено",
+    "description": "Shown when the palette has no results."
+  },
+  "cmdOpenSettings": {
+    "message": "Открыть настройки Riptide",
+    "description": "Command palette entry."
+  },
+  "cmdClearRecent": {
+    "message": "Очистить список недавних страниц",
+    "description": "Command palette entry."
+  },
+  "toastRecentCleared": {
+    "message": "Список недавних страниц очищен",
+    "description": "Message."
+  },
+  "cmdShowShortcuts": {
+    "message": "Показать быстрые клавиши",
+    "description": "Command palette entry."
+  },
+  "formatTsv": {
+    "message": "для электронных таблиц",
+    "description": "Copy format, shown in parentheses after \"Copy 3 rows\". Tab-separated text that pastes into Excel or Google Sheets."
+  },
+  "formatCsv": {
+    "message": "CSV",
+    "description": "Copy format, shown in parentheses."
+  },
+  "formatMarkdown": {
+    "message": "таблица Markdown",
+    "description": "Copy format, shown in parentheses."
+  },
+  "formatIds": {
+    "message": "ID",
+    "description": "Copy format, shown in parentheses: record ID numbers."
+  },
+  "formatLinks": {
+    "message": "ссылки",
+    "description": "Copy format, shown in parentheses: page URLs."
+  },
+  "formatNamedLinks": {
+    "message": "названия со ссылками, Markdown",
+    "description": "Copy format, shown in parentheses."
+  },
+  "cmdCopySelected_one": {
+    "message": "Копировать $COUNT$ выбранную строку ($FORMAT$)",
+    "description": "Command palette entry. FORMAT is one of the copy formats. Plural form \"one\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "format": {
+        "content": "$2"
+      }
+    }
+  },
+  "cmdCopySelected_other": {
+    "message": "Копировать $COUNT$ выбранных строк ($FORMAT$)",
+    "description": "Command palette entry. Plural form \"other\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "format": {
+        "content": "$2"
+      }
+    }
+  },
+  "cmdCopySelected_few": {
+    "message": "Копировать $COUNT$ выбранные строки ($FORMAT$)",
+    "description": "Command palette entry. Plural form \"few\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "format": {
+        "content": "$2"
+      }
+    }
+  },
+  "cmdCopySelected_many": {
+    "message": "Копировать $COUNT$ выбранных строк ($FORMAT$)",
+    "description": "Command palette entry. Plural form \"many\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "format": {
+        "content": "$2"
+      }
+    }
+  },
+  "cmdCopyAll": {
+    "message": "Копировать все строки ($FORMAT$)",
+    "description": "Command palette entry. FORMAT is one of the copy formats.",
+    "placeholders": {
+      "format": {
+        "content": "$1"
+      }
+    }
+  },
+  "copiedRows_one": {
+    "message": "Скопирована $COUNT$ строка ($FORMAT$)",
+    "description": "Message. Plural form \"one\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "format": {
+        "content": "$2"
+      }
+    }
+  },
+  "copiedRows_other": {
+    "message": "Скопировано $COUNT$ строк ($FORMAT$)",
+    "description": "Message. Plural form \"other\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "format": {
+        "content": "$2"
+      }
+    }
+  },
+  "copiedRows_few": {
+    "message": "Скопированы $COUNT$ строки ($FORMAT$)",
+    "description": "Message. Plural form \"few\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "format": {
+        "content": "$2"
+      }
+    }
+  },
+  "copiedRows_many": {
+    "message": "Скопировано $COUNT$ строк ($FORMAT$)",
+    "description": "Message. Plural form \"many\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "format": {
+        "content": "$2"
+      }
+    }
+  },
+  "copiedAllNote": {
+    "message": "Ничего не было выбрано, поэтому скопированы все строки.",
+    "description": "Second line of the copy message."
+  },
+  "noRowsToCopy": {
+    "message": "На этой странице нет строк для копирования",
+    "description": "Message."
+  },
+  "copyFailed": {
+    "message": "Не удалось скопировать в буфер обмена",
+    "description": "Message."
+  },
+  "cellEmpty": {
+    "message": "Эта ячейка пуста",
+    "description": "Message."
+  },
+  "copiedValue": {
+    "message": "Скопировано: «$VALUE$»",
+    "description": "Message. VALUE is the copied text.",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "copiedLink": {
+    "message": "Скопирована ссылка на $NAME$",
+    "description": "Message. NAME is a record name such as a shot or version.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "snippetCopiedInstead": {
+    "message": "Нет активного текстового поля, поэтому шаблон скопирован в буфер обмена",
+    "description": "Message."
+  },
+  "cmdInsertSnippet": {
+    "message": "Вставить шаблон: $SNIPPET$ ($PREVIEW$)",
+    "description": "Command palette entry. SNIPPET is a short code like \";;ok\"; PREVIEW is the start of its text.",
+    "placeholders": {
+      "snippet": {
+        "content": "$1"
+      },
+      "preview": {
+        "content": "$2"
+      }
+    }
+  }
+}

@@ -1,0 +1,925 @@
+{
+  "extName": {
+    "message": "Riptide for Autodesk Flow Production Tracking",
+    "description": "Extension name: the product name \"Riptide\" and the Autodesk product it works with. Keep it exactly as written, in English, in every language. At most 45 characters."
+  },
+  "extShortName": {
+    "message": "Riptide",
+    "description": "Short extension name, at most 12 characters. Keep it as \"Riptide\"."
+  },
+  "extDescription": {
+    "message": "Autodesk Flow Production Tracking के लिए अनौपचारिक ऐड-ऑन: निष्क्रिय होने पर ऑटो-रिफ़्रेश, बदलाव हाइलाइट, कमांड पैलेट और बहुत कुछ।",
+    "description": "Extension description in the browser and the Chrome Web Store. At most 132 characters. \"Autodesk Flow Production Tracking\" is a product name: keep it in English."
+  },
+  "freeExtensionBy": {
+    "message": "$COMPANY$ की ओर से मुफ़्त एक्सटेंशन",
+    "description": "Credit under the extension name. COMPANY is the company name \"Makai Systems\" shown as a link with its logo; keep it untranslated.",
+    "placeholders": {
+      "company": {
+        "content": "$1"
+      }
+    }
+  },
+  "saved": {
+    "message": "सेव हो गया",
+    "description": "Brief confirmation shown after a setting is saved."
+  },
+  "saveFailed": {
+    "message": "सेव नहीं हो सका: $ERROR$",
+    "description": "Shown when saving settings fails. ERROR is the browser error message.",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "seconds": {
+    "message": "सेकंड",
+    "description": "Time unit, in a dropdown and after a number field."
+  },
+  "minutes": {
+    "message": "मिनट",
+    "description": "Time unit, in a dropdown."
+  },
+  "examples": {
+    "message": "उदाहरण:",
+    "description": "Label before a list of example rule buttons."
+  },
+  "language": {
+    "message": "भाषा",
+    "description": "Label for the language picker on the settings page."
+  },
+  "languageAuto": {
+    "message": "अपने-आप (ब्राउज़र की भाषा)",
+    "description": "First option in the language picker: use the browser's language. The other options are each language's own name."
+  },
+  "featureAutoRefresh": {
+    "message": "निष्क्रिय होने पर ऑटो-रिफ़्रेश",
+    "description": "Feature name: automatically refreshes the page data once the user stops interacting."
+  },
+  "featureChanges": {
+    "message": "बदलाव हाइलाइट",
+    "description": "Feature name: highlights grid cells that changed after a refresh."
+  },
+  "featureChangesDesc": {
+    "message": "रिफ़्रेश के बाद बदले हुए सेल को रंगें",
+    "description": "One-line feature description in the popup."
+  },
+  "featureNotify": {
+    "message": "डेस्कटॉप सूचनाएं",
+    "description": "Feature name."
+  },
+  "featureNotifyDesc": {
+    "message": "रिफ़्रेश में बदलाव मिलने पर सूचना दें",
+    "description": "One-line feature description in the popup."
+  },
+  "featurePalette": {
+    "message": "कमांड पैलेट",
+    "description": "Feature name: a search box opened with a keyboard shortcut, like in code editors."
+  },
+  "featurePaletteDesc": {
+    "message": "शॉर्टकट से कहीं भी तुरंत पहुंचें",
+    "description": "One-line feature description in the popup."
+  },
+  "featureCopy": {
+    "message": "कॉपी हेल्पर",
+    "description": "Feature name: tools for copying grid rows to the clipboard."
+  },
+  "featureCopyDesc": {
+    "message": "स्प्रेडशीट, CSV, Markdown के लिए पंक्तियां कॉपी करें",
+    "description": "One-line feature description in the popup."
+  },
+  "featureShortcuts": {
+    "message": "कीबोर्ड शॉर्टकट",
+    "description": "Feature name."
+  },
+  "featureShortcutsDesc": {
+    "message": "ग्रिड पेजों पर J/K, X, O, R, / और ?",
+    "description": "One-line feature description in the popup. Keep the key letters as they are."
+  },
+  "featureRowRules": {
+    "message": "पंक्ति हाइलाइट करने के नियम",
+    "description": "Feature name: colour grid rows that match user-defined rules."
+  },
+  "featureRowRulesDesc": {
+    "message": "अपने नियमों से मेल खाने वाली पंक्तियों को रंगें",
+    "description": "One-line feature description in the popup."
+  },
+  "featureThumbZoom": {
+    "message": "थंबनेल प्रीव्यू",
+    "description": "Feature name: shows a larger image when hovering a thumbnail."
+  },
+  "featureThumbZoomDesc": {
+    "message": "थंबनेल पर कर्सर रखकर उसे बड़ा देखें",
+    "description": "One-line feature description in the popup."
+  },
+  "featureSnippets": {
+    "message": "नोट स्निपेट",
+    "description": "Feature name: short codes that expand into saved text."
+  },
+  "featureSnippetsDesc": {
+    "message": "छोटे कोड को टेक्स्ट में बदलें",
+    "description": "One-line feature description in the popup."
+  },
+  "autoRefreshToggleTitle": {
+    "message": "हर Flow टैब में ऑटो-रिफ़्रेश चालू या बंद करें",
+    "description": "Tooltip on the auto-refresh on/off switch. \"Flow\" is a product name."
+  },
+  "refreshEvery": {
+    "message": "रिफ़्रेश का अंतराल",
+    "description": "Label before a number and a time unit, e.g. \"Refresh every [2] [minutes]\"."
+  },
+  "intervalUnit": {
+    "message": "अंतराल की इकाई",
+    "description": "Accessible label for the seconds/minutes dropdown."
+  },
+  "idleFor": {
+    "message": "जब मैं निष्क्रिय रहूं, कम से कम",
+    "description": "Label before a number of seconds, e.g. \"Once I've been idle for [20] seconds\"."
+  },
+  "refreshHidden": {
+    "message": "बैकग्राउंड वाले टैब भी रिफ़्रेश करें",
+    "description": "Checkbox label."
+  },
+  "features": {
+    "message": "सुविधाएं",
+    "description": "Heading above the list of feature switches."
+  },
+  "allSettings": {
+    "message": "सभी सेटिंग",
+    "description": "Button that opens the full settings page."
+  },
+  "paletteHint": {
+    "message": "Flow में $KEY$ दबाएं",
+    "description": "Hint in the popup footer. KEY is a keyboard shortcut such as ⌘K. \"Flow\" is a product name.",
+    "placeholders": {
+      "key": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsTitle": {
+    "message": "Riptide सेटिंग",
+    "description": "Title of the settings page (browser tab)."
+  },
+  "autoRefreshDesc": {
+    "message": "अंतराल पूरा होने और आपके निष्क्रिय होने पर यह Flow का अपना रिफ़्रेश बटन क्लिक करता है (पेज फिर से लोड नहीं होता)। जब आप माउस चला रहे हों, स्क्रॉल या टाइप कर रहे हों, कोई फ़ील्ड फ़ोकस में हो, कोई टेक्स्ट चुना हुआ हो या कोई मेन्यू खुला हो, तब यह इंतज़ार करता है।",
+    "description": "Description of the auto-refresh feature on the settings page."
+  },
+  "refreshHiddenNotify": {
+    "message": "बैकग्राउंड वाले टैब भी रिफ़्रेश करें (सूचनाओं के लिए ज़रूरी)",
+    "description": "Checkbox label on the settings page."
+  },
+  "showPill": {
+    "message": "Flow के रिफ़्रेश बटन के पास काउंटडाउन दिखाएं",
+    "description": "Checkbox label."
+  },
+  "changesDesc": {
+    "message": "हर रिफ़्रेश के बाद बदले हुए सेल रंग दिए जाते हैं (पुरानी वैल्यू देखने के लिए किसी सेल पर कर्सर रखें) और नई पंक्तियों का किनारा हरा हो जाता है।",
+    "description": "Feature description on the settings page."
+  },
+  "titleBadge": {
+    "message": "टैब के टाइटल में बिना देखे बदलावों की संख्या दिखाएं, जैसे “(3) वर्शन”",
+    "description": "Checkbox label. \"Versions\" is the name of a Flow page; translate it as a page title would be."
+  },
+  "clearOnHover": {
+    "message": "हाइलाइट की गई पंक्ति पर कर्सर रखने से वह देखी गई मान ली जाती है",
+    "description": "Checkbox label."
+  },
+  "notifyDesc": {
+    "message": "रिफ़्रेश में बदलाव मिलने पर सिस्टम सूचना पाएं। टैब पर जाने के लिए सूचना पर क्लिक करें। बैकग्राउंड वाले टैब के लिए, ऊपर “बैकग्राउंड वाले टैब भी रिफ़्रेश करें” चालू करें।",
+    "description": "Feature description. The quoted text must match the translation of \"refreshHidden\"."
+  },
+  "onStatus": {
+    "message": "जब कोई स्टेटस बदले",
+    "description": "Checkbox label: notify when a status field changes."
+  },
+  "onNewRows": {
+    "message": "जब नई पंक्तियां दिखें",
+    "description": "Checkbox label."
+  },
+  "onAnyChange": {
+    "message": "जब कोई दूसरा फ़ील्ड बदले",
+    "description": "Checkbox label."
+  },
+  "onlyWhenAway": {
+    "message": "सिर्फ़ तब, जब टैब मेरे सामने न हो",
+    "description": "Checkbox label."
+  },
+  "paletteDesc": {
+    "message": "कहीं भी तुरंत पहुंचें: “shot 1240” या “v 7290”, पेज पर किसी पंक्ति का नाम, हाल ही का कोई पेज, कोई प्रोजेक्ट या कोई कमांड टाइप करें। आखिरी विकल्प पूरी साइट में खोजता है।",
+    "description": "Feature description. Keep “shot 1240” and “v 7290” exactly as written: they are what the user types."
+  },
+  "shortcut": {
+    "message": "शॉर्टकट",
+    "description": "Label for the keyboard shortcut dropdown."
+  },
+  "copyDescHtml": {
+    "message": "पैलेट से चुनी गई पंक्तियां (या सभी पंक्तियां) स्प्रेडशीट के लिए, CSV के रूप में, Markdown टेबल के रूप में या ID या लिंक के रूप में कॉपी करें। शॉर्टकट: <kbd>⇧</kbd><kbd>C</kbd> स्प्रेडशीट के लिए कॉपी करता है।",
+    "description": "Feature description. Contains HTML: keep the <kbd> tags and their contents unchanged."
+  },
+  "altClickCell": {
+    "message": "किसी सेल की वैल्यू कॉपी करने के लिए उस पर $KEY$-क्लिक करें",
+    "description": "Checkbox label. KEY is \"Option\" on Mac or \"Alt\" elsewhere.",
+    "placeholders": {
+      "key": {
+        "content": "$1"
+      }
+    }
+  },
+  "includeHeader": {
+    "message": "पंक्तियां कॉपी करते समय कॉलम के नाम भी शामिल करें",
+    "description": "Checkbox label."
+  },
+  "shortcutsDesc": {
+    "message": "ग्रिड पेजों पर एक कुंजी वाले शॉर्टकट। किसी फ़ील्ड में टाइप करते समय ये बंद रहते हैं।",
+    "description": "Feature description."
+  },
+  "rowRulesDesc": {
+    "message": "किसी नियम से मेल खाने वाली पंक्तियों (या सिर्फ़ उस सेल) को रंगें। कॉलम वही नाम है जो ग्रिड के हेडर में दिखता है, जैसे “Status” या “Artist”। Status वैल्यू नाम या कोड से मेल खाती हैं (“Pending Review” या “rev”)। मेल खाने वाला पहला नियम लागू होता है। ये रंग सिर्फ़ आपके ब्राउज़र में दिखते हैं।",
+    "description": "Feature description. Keep “Status”, “Artist”, “Pending Review” and “rev” in English: they are Flow column names and values."
+  },
+  "addRule": {
+    "message": "नियम जोड़ें",
+    "description": "Button."
+  },
+  "presetMine": {
+    "message": "मुझे असाइन किए गए",
+    "description": "Example rule button."
+  },
+  "presetReview": {
+    "message": "रिव्यू बाकी",
+    "description": "Example rule button."
+  },
+  "presetNoDesc": {
+    "message": "ब्यौरा नहीं है",
+    "description": "Example rule button."
+  },
+  "myNameLabel": {
+    "message": "Flow में मेरा नाम (“मैं हूं” के लिए)",
+    "description": "Label for a text field. The quoted text must match the translation of \"ruleOp_is_me\"."
+  },
+  "myNamePlaceholder": {
+    "message": "अपने-आप पता लगाया जाता है",
+    "description": "Placeholder in the name field."
+  },
+  "myNameDetected": {
+    "message": "पता चला: $NAME$",
+    "description": "Placeholder in the name field. NAME is a person's name.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "noRules": {
+    "message": "अभी कोई नियम नहीं है।",
+    "description": "Shown when the user has no highlighting rules."
+  },
+  "ruleToggle": {
+    "message": "नियम चालू/बंद",
+    "description": "Tooltip on the checkbox that enables a rule."
+  },
+  "ruleColumnPlaceholder": {
+    "message": "कॉलम, जैसे Status",
+    "description": "Placeholder. Keep \"Status\" in English: it is a Flow column name."
+  },
+  "ruleValuePlaceholder": {
+    "message": "वैल्यू",
+    "description": "Placeholder."
+  },
+  "ruleColour": {
+    "message": "रंग",
+    "description": "Tooltip on the colour picker."
+  },
+  "scopeRow": {
+    "message": "पूरी पंक्ति",
+    "description": "Dropdown option: the rule colours the whole row. Lowercase, continues the rule sentence."
+  },
+  "scopeCell": {
+    "message": "सिर्फ़ वह सेल",
+    "description": "Dropdown option: the rule colours only the matching cell. Lowercase, continues the rule sentence."
+  },
+  "moveUp": {
+    "message": "ऊपर ले जाएं",
+    "description": "Tooltip."
+  },
+  "moveDown": {
+    "message": "नीचे ले जाएं",
+    "description": "Tooltip."
+  },
+  "deleteRule": {
+    "message": "नियम मिटाएं",
+    "description": "Tooltip."
+  },
+  "ruleOp_is": {
+    "message": "बराबर है",
+    "description": "Rule comparison, e.g. Status [is] rev. Lowercase."
+  },
+  "ruleOp_is_not": {
+    "message": "बराबर नहीं है",
+    "description": "Rule comparison. Lowercase."
+  },
+  "ruleOp_contains": {
+    "message": "में शामिल है",
+    "description": "Rule comparison. Lowercase."
+  },
+  "ruleOp_not_contains": {
+    "message": "में शामिल नहीं है",
+    "description": "Rule comparison. Lowercase."
+  },
+  "ruleOp_empty": {
+    "message": "खाली है",
+    "description": "Rule comparison. Lowercase."
+  },
+  "ruleOp_not_empty": {
+    "message": "खाली नहीं है",
+    "description": "Rule comparison. Lowercase."
+  },
+  "ruleOp_is_me": {
+    "message": "मैं हूं",
+    "description": "Rule comparison: the cell names the current user, e.g. Artist [is me]. Lowercase."
+  },
+  "thumbZoomTitle": {
+    "message": "कर्सर रखने पर थंबनेल प्रीव्यू",
+    "description": "Section heading on the settings page."
+  },
+  "thumbZoomDesc": {
+    "message": "थंबनेल पर कर्सर रखकर उसे बड़ा देखें। Flow में फ़ुल-रिज़ॉल्यूशन इमेज होने पर वही दिखती है।",
+    "description": "Feature description."
+  },
+  "previewWidth": {
+    "message": "प्रीव्यू की चौड़ाई",
+    "description": "Label for a number in pixels."
+  },
+  "hoverDelay": {
+    "message": "होवर करने पर देरी",
+    "description": "Label for a number in milliseconds."
+  },
+  "snippetsDescHtml": {
+    "message": "किसी भी Flow टेक्स्ट फ़ील्ड में ट्रिगर और कोड टाइप करें, जैसे <code id=\"triggerExample\">;;ok</code>, और वह स्निपेट में बदल जाएगा। आप कमांड पैलेट से भी स्निपेट डाल सकते हैं। प्लेसहोल्डर: <code>{date}</code>, <code>{time}</code>, <code>{me}</code>।",
+    "description": "Feature description. Contains HTML: keep every tag, the id attribute, and the text inside <code> unchanged."
+  },
+  "trigger": {
+    "message": "ट्रिगर",
+    "description": "Label for the characters that start a snippet, such as \";;\"."
+  },
+  "snippetKeyPlaceholder": {
+    "message": "कोड",
+    "description": "Placeholder for a snippet's short code. Lowercase, one word."
+  },
+  "snippetTextPlaceholder": {
+    "message": "स्निपेट टेक्स्ट",
+    "description": "Placeholder."
+  },
+  "deleteSnippet": {
+    "message": "स्निपेट मिटाएं",
+    "description": "Tooltip."
+  },
+  "addSnippet": {
+    "message": "स्निपेट जोड़ें",
+    "description": "Button."
+  },
+  "snippetDefaultOk": {
+    "message": "अप्रूव कर दिया, धन्यवाद!",
+    "description": "Default text for the \";;ok\" snippet, used in review notes."
+  },
+  "snippetDefaultNotes": {
+    "message": "कुल मिलाकर अच्छा लग रहा है। कुछ नोट्स:\n- \n- ",
+    "description": "Default text for the \";;notes\" snippet. Keep the line breaks and the \"- \" bullets."
+  },
+  "snippetDefaultWip": {
+    "message": "WIP फ़ीडबैक ({date}):\n- ",
+    "description": "Default text for the \";;wip\" snippet. WIP means work in progress. Keep {date} exactly as written, and the line break and \"- \" bullet."
+  },
+  "helpMoveCursor": {
+    "message": "पंक्ति कर्सर को नीचे / ऊपर ले जाएं",
+    "description": "Shortcut description for J / K."
+  },
+  "helpSelect": {
+    "message": "कर्सर वाली पंक्ति चुनें या उसका चुनाव हटाएं",
+    "description": "Shortcut description for X."
+  },
+  "helpOpen": {
+    "message": "कर्सर वाली पंक्ति खोलें (⇧ के साथ नए टैब में खुलती है)",
+    "description": "Shortcut description for O or Enter. ⇧ is the Shift key symbol: keep it."
+  },
+  "helpCopyLink": {
+    "message": "कर्सर वाली पंक्ति का लिंक कॉपी करें",
+    "description": "Shortcut description for Y."
+  },
+  "helpCopyRows": {
+    "message": "चुनी गई पंक्तियां स्प्रेडशीट के लिए कॉपी करें",
+    "description": "Shortcut description for Shift+C."
+  },
+  "helpRefresh": {
+    "message": "पेज का डेटा रिफ़्रेश करें",
+    "description": "Shortcut description for R, and a command palette entry."
+  },
+  "helpSearch": {
+    "message": "पेज के खोज बॉक्स पर जाएं",
+    "description": "Shortcut description for /."
+  },
+  "helpShowAll": {
+    "message": "सभी शॉर्टकट दिखाएं",
+    "description": "Shortcut description for ? on the settings page."
+  },
+  "helpShowList": {
+    "message": "यह सूची दिखाएं",
+    "description": "Shortcut description for ?, shown inside the shortcut list itself."
+  },
+  "helpClearCursor": {
+    "message": "पंक्ति कर्सर हटाएं",
+    "description": "Shortcut description for Esc."
+  },
+  "helpCopyCell": {
+    "message": "एक सेल कॉपी करें",
+    "description": "Shortcut description for Alt-click."
+  },
+  "keyClick": {
+    "message": "$KEY$ क्लिक",
+    "description": "A key held while clicking, e.g. \"⌥ click\" or \"Alt click\".",
+    "placeholders": {
+      "key": {
+        "content": "$1"
+      }
+    }
+  },
+  "helpTitle": {
+    "message": "Riptide शॉर्टकट",
+    "description": "Heading of the keyboard shortcut overlay."
+  },
+  "helpFooter": {
+    "message": "किसी फ़ील्ड में टाइप करते समय शॉर्टकट बंद रहते हैं। बंद करने के लिए कोई भी कुंजी दबाएं।",
+    "description": "Footer of the keyboard shortcut overlay."
+  },
+  "pillPaused": {
+    "message": "↻ रुका हुआ",
+    "description": "Very short status label. Keep the ↻ symbol."
+  },
+  "pillRefreshed": {
+    "message": "↻ रिफ़्रेश हुआ",
+    "description": "Very short status label. Keep the ↻ symbol."
+  },
+  "pillWaiting": {
+    "message": "↻ इंतज़ार · $REASON$",
+    "description": "Very short status label. REASON is one of the short block reasons. Keep the ↻ symbol.",
+    "placeholders": {
+      "reason": {
+        "content": "$1"
+      }
+    }
+  },
+  "pillTitlePause": {
+    "message": "Riptide ऑटो-रिफ़्रेश: $STATE$\nइस टैब में रोकने के लिए क्लिक करें।",
+    "description": "Tooltip. STATE is a sentence about the current state. Keep the line break.",
+    "placeholders": {
+      "state": {
+        "content": "$1"
+      }
+    }
+  },
+  "pillTitleResume": {
+    "message": "Riptide ऑटो-रिफ़्रेश: $STATE$\nइस टैब में फिर से शुरू करने के लिए क्लिक करें।",
+    "description": "Tooltip. STATE is a sentence about the current state. Keep the line break.",
+    "placeholders": {
+      "state": {
+        "content": "$1"
+      }
+    }
+  },
+  "statePaused": {
+    "message": "इस टैब में रुका हुआ",
+    "description": "Auto-refresh state."
+  },
+  "stateJustRefreshed": {
+    "message": "अभी-अभी रिफ़्रेश हुआ",
+    "description": "Auto-refresh state."
+  },
+  "stateNext": {
+    "message": "अगला रिफ़्रेश $TIME$ में (आपके निष्क्रिय होने पर)",
+    "description": "Auto-refresh state. TIME is like \"1:30\" or \"45s\".",
+    "placeholders": {
+      "time": {
+        "content": "$1"
+      }
+    }
+  },
+  "stateDue": {
+    "message": "रिफ़्रेश का समय हो गया है। इंतज़ार की वजह: $REASON$",
+    "description": "Auto-refresh state. REASON is one of the long block reasons.",
+    "placeholders": {
+      "reason": {
+        "content": "$1"
+      }
+    }
+  },
+  "blockNoButtonShort": {
+    "message": "बटन नहीं",
+    "description": "Very short reason (1–2 words) auto-refresh is waiting."
+  },
+  "blockNoButton": {
+    "message": "इस पेज पर Flow का रिफ़्रेश बटन नहीं है",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "blockBusyShort": {
+    "message": "व्यस्त",
+    "description": "Very short reason (1–2 words)."
+  },
+  "blockBusy": {
+    "message": "Flow व्यस्त है (रिफ़्रेश बटन बंद है)",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "blockHiddenShort": {
+    "message": "टैब छिपा है",
+    "description": "Very short reason (1–2 words)."
+  },
+  "blockHidden": {
+    "message": "टैब बैकग्राउंड में है",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "blockActiveShort": {
+    "message": "सक्रिय",
+    "description": "Very short reason (1–2 words): the user is active."
+  },
+  "blockActive": {
+    "message": "आप सक्रिय हैं। $SECONDS$ सेकंड तक कोई गतिविधि न होने पर रिफ़्रेश होगा",
+    "description": "Reason auto-refresh is waiting. SECONDS is a number; \"s\" is the abbreviation for seconds.",
+    "placeholders": {
+      "seconds": {
+        "content": "$1"
+      }
+    }
+  },
+  "blockDraggingShort": {
+    "message": "ड्रैग जारी",
+    "description": "Very short reason (1–2 words)."
+  },
+  "blockDragging": {
+    "message": "माउस बटन दबा हुआ है",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "blockEditingShort": {
+    "message": "एडिटिंग",
+    "description": "Very short reason (1–2 words)."
+  },
+  "blockEditing": {
+    "message": "कोई टेक्स्ट फ़ील्ड फ़ोकस में है। रिफ़्रेश होने देने के लिए कहीं और क्लिक करें",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "blockSelectionShort": {
+    "message": "चुना हुआ टेक्स्ट",
+    "description": "Very short reason (1–2 words): text is selected."
+  },
+  "blockSelection": {
+    "message": "टेक्स्ट चुना हुआ है",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "blockMenuShort": {
+    "message": "मेन्यू खुला",
+    "description": "Very short reason (1–2 words)."
+  },
+  "blockMenu": {
+    "message": "कोई मेन्यू या डायलॉग खुला है",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "noRefreshButton": {
+    "message": "इस पेज पर Flow का रिफ़्रेश बटन नहीं है",
+    "description": "Message."
+  },
+  "cmdPauseTab": {
+    "message": "इस टैब में ऑटो-रिफ़्रेश रोकें",
+    "description": "Command palette entry."
+  },
+  "cmdResumeTab": {
+    "message": "इस टैब में ऑटो-रिफ़्रेश फिर से शुरू करें",
+    "description": "Command palette entry."
+  },
+  "toastPaused": {
+    "message": "इस टैब में ऑटो-रिफ़्रेश रोक दिया गया",
+    "description": "Message."
+  },
+  "toastResumed": {
+    "message": "ऑटो-रिफ़्रेश फिर से शुरू हो गया",
+    "description": "Message."
+  },
+  "rowsChanged_one": {
+    "message": "$COUNT$ पंक्ति बदली",
+    "description": "Message after a refresh. Plural form \"one\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "rowsChanged_other": {
+    "message": "$COUNT$ पंक्तियां बदलीं",
+    "description": "Message after a refresh. Plural form \"other\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "was": {
+    "message": "पहले:",
+    "description": "Tooltip label before a cell's previous value."
+  },
+  "empty": {
+    "message": "(खाली)",
+    "description": "Shown in place of an empty previous value."
+  },
+  "notifyNew": {
+    "message": "नए: $NAMES$",
+    "description": "Notification line. NAMES is a comma-separated list of new rows.",
+    "placeholders": {
+      "names": {
+        "content": "$1"
+      }
+    }
+  },
+  "notifyMore_one": {
+    "message": "+$COUNT$ और",
+    "description": "Appended after a list of names. Plural form \"one\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "notifyMore_other": {
+    "message": "+$COUNT$ और",
+    "description": "Appended after a list of names. Plural form \"other\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "notifyTitle_one": {
+    "message": "$PAGE$ में $COUNT$ अपडेट",
+    "description": "Notification title. PAGE is a Flow page name such as \"Versions\". Plural form \"one\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "page": {
+        "content": "$2"
+      }
+    }
+  },
+  "notifyTitle_other": {
+    "message": "$PAGE$ में $COUNT$ अपडेट",
+    "description": "Notification title. Plural form \"other\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "page": {
+        "content": "$2"
+      }
+    }
+  },
+  "notifyDefaultTitle": {
+    "message": "Flow में अपडेट",
+    "description": "Fallback notification title. \"Flow\" is a product name."
+  },
+  "cmdClearChanges": {
+    "message": "बदलाव हाइलाइट हटाएं",
+    "description": "Command palette entry."
+  },
+  "paletteLabel": {
+    "message": "Riptide कमांड पैलेट",
+    "description": "Accessible name of the palette dialog."
+  },
+  "palettePlaceholder": {
+    "message": "यहां जाएं… (जैसे “shot 1240”, कोई नाम या कमांड)",
+    "description": "Placeholder in the palette search box. Keep “shot 1240” exactly as written: it is what the user types."
+  },
+  "groupGoTo": {
+    "message": "यहां जाएं",
+    "description": "Result group heading."
+  },
+  "groupCommands": {
+    "message": "कमांड",
+    "description": "Result group heading."
+  },
+  "groupOnPage": {
+    "message": "इस पेज पर",
+    "description": "Result group heading."
+  },
+  "groupRecent": {
+    "message": "हाल ही के",
+    "description": "Result group heading."
+  },
+  "groupProjects": {
+    "message": "प्रोजेक्ट",
+    "description": "Result group heading."
+  },
+  "groupSearch": {
+    "message": "खोजें",
+    "description": "Result group heading."
+  },
+  "openDetailPage": {
+    "message": "डिटेल पेज खोलें",
+    "description": "Subtitle on a result that opens a record's page."
+  },
+  "pageNumber": {
+    "message": "पेज $ID$",
+    "description": "A Flow page by number, e.g. \"Page 4521\".",
+    "placeholders": {
+      "id": {
+        "content": "$1"
+      }
+    }
+  },
+  "projectNumber": {
+    "message": "प्रोजेक्ट $ID$",
+    "description": "A Flow project by number, e.g. \"Project 122\".",
+    "placeholders": {
+      "id": {
+        "content": "$1"
+      }
+    }
+  },
+  "searchFlowFor": {
+    "message": "Flow में “$QUERY$” खोजें",
+    "description": "Last palette result: searches the whole Flow site. \"Flow\" is a product name.",
+    "placeholders": {
+      "query": {
+        "content": "$1"
+      }
+    }
+  },
+  "noSearchBox": {
+    "message": "Flow की साइट का खोज बॉक्स नहीं मिला",
+    "description": "Message."
+  },
+  "footMove": {
+    "message": "जाएं",
+    "description": "Palette footer hint after ↑ ↓ keys. Lowercase, one word."
+  },
+  "footOpen": {
+    "message": "खोलें",
+    "description": "Palette footer hint after the Enter key. Lowercase, one word."
+  },
+  "footNewTab": {
+    "message": "नया टैब",
+    "description": "Palette footer hint after ⌘ Enter. Lowercase."
+  },
+  "footClose": {
+    "message": "बंद करें",
+    "description": "Palette footer hint after the Esc key. Lowercase, one word."
+  },
+  "noMatches": {
+    "message": "कोई नतीजा नहीं",
+    "description": "Shown when the palette has no results."
+  },
+  "cmdOpenSettings": {
+    "message": "Riptide सेटिंग खोलें",
+    "description": "Command palette entry."
+  },
+  "cmdClearRecent": {
+    "message": "हाल ही के पेजों की सूची साफ़ करें",
+    "description": "Command palette entry."
+  },
+  "toastRecentCleared": {
+    "message": "हाल ही के पेज साफ़ कर दिए गए",
+    "description": "Message."
+  },
+  "cmdShowShortcuts": {
+    "message": "कीबोर्ड शॉर्टकट दिखाएं",
+    "description": "Command palette entry."
+  },
+  "formatTsv": {
+    "message": "स्प्रेडशीट के लिए",
+    "description": "Copy format, shown in parentheses after \"Copy 3 rows\". Tab-separated text that pastes into Excel or Google Sheets."
+  },
+  "formatCsv": {
+    "message": "CSV",
+    "description": "Copy format, shown in parentheses."
+  },
+  "formatMarkdown": {
+    "message": "Markdown टेबल",
+    "description": "Copy format, shown in parentheses."
+  },
+  "formatIds": {
+    "message": "ID",
+    "description": "Copy format, shown in parentheses: record ID numbers."
+  },
+  "formatLinks": {
+    "message": "लिंक",
+    "description": "Copy format, shown in parentheses: page URLs."
+  },
+  "formatNamedLinks": {
+    "message": "लिंक के साथ नाम, Markdown",
+    "description": "Copy format, shown in parentheses."
+  },
+  "cmdCopySelected_one": {
+    "message": "चुनी गई $COUNT$ पंक्ति कॉपी करें ($FORMAT$)",
+    "description": "Command palette entry. FORMAT is one of the copy formats. Plural form \"one\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "format": {
+        "content": "$2"
+      }
+    }
+  },
+  "cmdCopySelected_other": {
+    "message": "चुनी गई $COUNT$ पंक्तियां कॉपी करें ($FORMAT$)",
+    "description": "Command palette entry. Plural form \"other\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "format": {
+        "content": "$2"
+      }
+    }
+  },
+  "cmdCopyAll": {
+    "message": "सभी पंक्तियां कॉपी करें ($FORMAT$)",
+    "description": "Command palette entry. FORMAT is one of the copy formats.",
+    "placeholders": {
+      "format": {
+        "content": "$1"
+      }
+    }
+  },
+  "copiedRows_one": {
+    "message": "$COUNT$ पंक्ति कॉपी की गई ($FORMAT$)",
+    "description": "Message. Plural form \"one\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "format": {
+        "content": "$2"
+      }
+    }
+  },
+  "copiedRows_other": {
+    "message": "$COUNT$ पंक्तियां कॉपी की गईं ($FORMAT$)",
+    "description": "Message. Plural form \"other\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "format": {
+        "content": "$2"
+      }
+    }
+  },
+  "copiedAllNote": {
+    "message": "कुछ भी चुना नहीं गया था, इसलिए सभी पंक्तियां कॉपी की गईं।",
+    "description": "Second line of the copy message."
+  },
+  "noRowsToCopy": {
+    "message": "इस पेज पर कॉपी करने के लिए कोई पंक्ति नहीं है",
+    "description": "Message."
+  },
+  "copyFailed": {
+    "message": "क्लिपबोर्ड पर कॉपी नहीं हो सका",
+    "description": "Message."
+  },
+  "cellEmpty": {
+    "message": "यह सेल खाली है",
+    "description": "Message."
+  },
+  "copiedValue": {
+    "message": "“$VALUE$” कॉपी किया गया",
+    "description": "Message. VALUE is the copied text.",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "copiedLink": {
+    "message": "$NAME$ का लिंक कॉपी किया गया",
+    "description": "Message. NAME is a record name such as a shot or version.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "snippetCopiedInstead": {
+    "message": "कोई टेक्स्ट फ़ील्ड सक्रिय नहीं था, इसलिए स्निपेट कॉपी कर दिया गया",
+    "description": "Message."
+  },
+  "cmdInsertSnippet": {
+    "message": "स्निपेट डालें: $SNIPPET$ ($PREVIEW$)",
+    "description": "Command palette entry. SNIPPET is a short code like \";;ok\"; PREVIEW is the start of its text.",
+    "placeholders": {
+      "snippet": {
+        "content": "$1"
+      },
+      "preview": {
+        "content": "$2"
+      }
+    }
+  }
+}

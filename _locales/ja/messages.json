@@ -1,0 +1,925 @@
+{
+  "extName": {
+    "message": "Riptide for Autodesk Flow Production Tracking",
+    "description": "Extension name: the product name \"Riptide\" and the Autodesk product it works with. Keep it exactly as written, in English, in every language. At most 45 characters."
+  },
+  "extShortName": {
+    "message": "Riptide",
+    "description": "Short extension name, at most 12 characters. Keep it as \"Riptide\"."
+  },
+  "extDescription": {
+    "message": "Autodesk Flow Production Tracking 用の非公式アドオン。アイドル時の自動更新、変更のハイライト、コマンドパレットなど。",
+    "description": "Extension description in the browser and the Chrome Web Store. At most 132 characters. \"Autodesk Flow Production Tracking\" is a product name: keep it in English."
+  },
+  "freeExtensionBy": {
+    "message": "$COMPANY$ による無料の拡張機能",
+    "description": "Credit under the extension name. COMPANY is the company name \"Makai Systems\" shown as a link with its logo; keep it untranslated.",
+    "placeholders": {
+      "company": {
+        "content": "$1"
+      }
+    }
+  },
+  "saved": {
+    "message": "保存しました",
+    "description": "Brief confirmation shown after a setting is saved."
+  },
+  "saveFailed": {
+    "message": "保存できませんでした：$ERROR$",
+    "description": "Shown when saving settings fails. ERROR is the browser error message.",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "seconds": {
+    "message": "秒",
+    "description": "Time unit, in a dropdown and after a number field."
+  },
+  "minutes": {
+    "message": "分",
+    "description": "Time unit, in a dropdown."
+  },
+  "examples": {
+    "message": "例：",
+    "description": "Label before a list of example rule buttons."
+  },
+  "language": {
+    "message": "言語",
+    "description": "Label for the language picker on the settings page."
+  },
+  "languageAuto": {
+    "message": "自動（ブラウザの言語）",
+    "description": "First option in the language picker: use the browser's language. The other options are each language's own name."
+  },
+  "featureAutoRefresh": {
+    "message": "アイドル時に自動更新",
+    "description": "Feature name: automatically refreshes the page data once the user stops interacting."
+  },
+  "featureChanges": {
+    "message": "変更のハイライト",
+    "description": "Feature name: highlights grid cells that changed after a refresh."
+  },
+  "featureChangesDesc": {
+    "message": "更新後に変更されたセルを色付け",
+    "description": "One-line feature description in the popup."
+  },
+  "featureNotify": {
+    "message": "デスクトップ通知",
+    "description": "Feature name."
+  },
+  "featureNotifyDesc": {
+    "message": "更新で変更が見つかったら通知",
+    "description": "One-line feature description in the popup."
+  },
+  "featurePalette": {
+    "message": "コマンドパレット",
+    "description": "Feature name: a search box opened with a keyboard shortcut, like in code editors."
+  },
+  "featurePaletteDesc": {
+    "message": "ショートカットでどこへでも移動",
+    "description": "One-line feature description in the popup."
+  },
+  "featureCopy": {
+    "message": "コピー支援",
+    "description": "Feature name: tools for copying grid rows to the clipboard."
+  },
+  "featureCopyDesc": {
+    "message": "行をスプレッドシート用、CSV、Markdown でコピー",
+    "description": "One-line feature description in the popup."
+  },
+  "featureShortcuts": {
+    "message": "キーボード ショートカット",
+    "description": "Feature name."
+  },
+  "featureShortcutsDesc": {
+    "message": "グリッドページで J/K、X、O、R、/、? を使用",
+    "description": "One-line feature description in the popup. Keep the key letters as they are."
+  },
+  "featureRowRules": {
+    "message": "行のハイライトルール",
+    "description": "Feature name: colour grid rows that match user-defined rules."
+  },
+  "featureRowRulesDesc": {
+    "message": "ルールに一致する行を色付け",
+    "description": "One-line feature description in the popup."
+  },
+  "featureThumbZoom": {
+    "message": "サムネイルのプレビュー",
+    "description": "Feature name: shows a larger image when hovering a thumbnail."
+  },
+  "featureThumbZoomDesc": {
+    "message": "サムネイルにカーソルを合わせて拡大表示",
+    "description": "One-line feature description in the popup."
+  },
+  "featureSnippets": {
+    "message": "ノートのスニペット",
+    "description": "Feature name: short codes that expand into saved text."
+  },
+  "featureSnippetsDesc": {
+    "message": "短いコードをテキストに展開",
+    "description": "One-line feature description in the popup."
+  },
+  "autoRefreshToggleTitle": {
+    "message": "すべての Flow タブで自動更新をオン / オフ",
+    "description": "Tooltip on the auto-refresh on/off switch. \"Flow\" is a product name."
+  },
+  "refreshEvery": {
+    "message": "更新間隔",
+    "description": "Label before a number and a time unit, e.g. \"Refresh every [2] [minutes]\"."
+  },
+  "intervalUnit": {
+    "message": "間隔の単位",
+    "description": "Accessible label for the seconds/minutes dropdown."
+  },
+  "idleFor": {
+    "message": "アイドルと判定するまでの時間",
+    "description": "Label before a number of seconds, e.g. \"Once I've been idle for [20] seconds\"."
+  },
+  "refreshHidden": {
+    "message": "バックグラウンドのタブも更新する",
+    "description": "Checkbox label."
+  },
+  "features": {
+    "message": "機能",
+    "description": "Heading above the list of feature switches."
+  },
+  "allSettings": {
+    "message": "すべての設定",
+    "description": "Button that opens the full settings page."
+  },
+  "paletteHint": {
+    "message": "Flow で $KEY$ を押す",
+    "description": "Hint in the popup footer. KEY is a keyboard shortcut such as ⌘K. \"Flow\" is a product name.",
+    "placeholders": {
+      "key": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsTitle": {
+    "message": "Riptide の設定",
+    "description": "Title of the settings page (browser tab)."
+  },
+  "autoRefreshDesc": {
+    "message": "設定した間隔が経過し、操作していない状態になると、Flow の更新ボタンを自動でクリックします（ページの再読み込みは行いません）。マウスの移動、スクロール、入力の最中や、フィールドにフォーカスがある、テキストを選択している、メニューが開いている間は待機します。",
+    "description": "Description of the auto-refresh feature on the settings page."
+  },
+  "refreshHiddenNotify": {
+    "message": "バックグラウンドのタブも更新する（通知に必要）",
+    "description": "Checkbox label on the settings page."
+  },
+  "showPill": {
+    "message": "Flow の更新ボタンの横にカウントダウンを表示する",
+    "description": "Checkbox label."
+  },
+  "changesDesc": {
+    "message": "更新のたびに、変更されたセルが色付けされ（カーソルを合わせると以前の値を表示）、新しい行には緑のラインが付きます。",
+    "description": "Feature description on the settings page."
+  },
+  "titleBadge": {
+    "message": "未確認の変更数をタブのタイトルに表示する（例：「(3) バージョン」）",
+    "description": "Checkbox label. \"Versions\" is the name of a Flow page; translate it as a page title would be."
+  },
+  "clearOnHover": {
+    "message": "ハイライトされた行にカーソルを合わせると確認済みにする",
+    "description": "Checkbox label."
+  },
+  "notifyDesc": {
+    "message": "更新で変更が見つかったときにシステム通知を表示します。通知をクリックするとそのタブに移動します。バックグラウンドのタブにも適用するには、上の「バックグラウンドのタブも更新する」をオンにしてください。",
+    "description": "Feature description. The quoted text must match the translation of \"refreshHidden\"."
+  },
+  "onStatus": {
+    "message": "ステータスが変わったとき",
+    "description": "Checkbox label: notify when a status field changes."
+  },
+  "onNewRows": {
+    "message": "新しい行が追加されたとき",
+    "description": "Checkbox label."
+  },
+  "onAnyChange": {
+    "message": "その他のフィールドが変わったとき",
+    "description": "Checkbox label."
+  },
+  "onlyWhenAway": {
+    "message": "タブを見ていないときのみ",
+    "description": "Checkbox label."
+  },
+  "paletteDesc": {
+    "message": "どこへでも移動：「shot 1240」や「v 7290」、ページ上の行の名前、最近のページ、プロジェクト、コマンドを入力します。最後の候補ではサイト全体を検索します。",
+    "description": "Feature description. Keep “shot 1240” and “v 7290” exactly as written: they are what the user types."
+  },
+  "shortcut": {
+    "message": "ショートカット",
+    "description": "Label for the keyboard shortcut dropdown."
+  },
+  "copyDescHtml": {
+    "message": "パレットから、選択した行（またはすべての行）をスプレッドシート用、CSV、Markdown の表、ID、リンクとしてコピーできます。ショートカット：<kbd>⇧</kbd><kbd>C</kbd> でスプレッドシート用にコピーします。",
+    "description": "Feature description. Contains HTML: keep the <kbd> tags and their contents unchanged."
+  },
+  "altClickCell": {
+    "message": "$KEY$+クリックでセルの値をコピー",
+    "description": "Checkbox label. KEY is \"Option\" on Mac or \"Alt\" elsewhere.",
+    "placeholders": {
+      "key": {
+        "content": "$1"
+      }
+    }
+  },
+  "includeHeader": {
+    "message": "行をコピーするときに列名を含める",
+    "description": "Checkbox label."
+  },
+  "shortcutsDesc": {
+    "message": "グリッドページで使える 1 キーのショートカットです。フィールドに入力している間は無効になります。",
+    "description": "Feature description."
+  },
+  "rowRulesDesc": {
+    "message": "ルールに一致する行（または個々のセル）を色付けします。列はグリッドのヘッダーに表示される名前です（「Status」や「Artist」など）。ステータスの値は名前またはコードで一致します（「Pending Review」または「rev」）。最初に一致したルールが適用されます。これらの色はお使いのブラウザでのみ表示されます。",
+    "description": "Feature description. Keep “Status”, “Artist”, “Pending Review” and “rev” in English: they are Flow column names and values."
+  },
+  "addRule": {
+    "message": "ルールを追加",
+    "description": "Button."
+  },
+  "presetMine": {
+    "message": "自分に割り当て",
+    "description": "Example rule button."
+  },
+  "presetReview": {
+    "message": "レビュー待ち",
+    "description": "Example rule button."
+  },
+  "presetNoDesc": {
+    "message": "説明なし",
+    "description": "Example rule button."
+  },
+  "myNameLabel": {
+    "message": "Flow での自分の名前（「自分である」用）",
+    "description": "Label for a text field. The quoted text must match the translation of \"ruleOp_is_me\"."
+  },
+  "myNamePlaceholder": {
+    "message": "自動検出",
+    "description": "Placeholder in the name field."
+  },
+  "myNameDetected": {
+    "message": "検出済み：$NAME$",
+    "description": "Placeholder in the name field. NAME is a person's name.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "noRules": {
+    "message": "ルールはまだありません。",
+    "description": "Shown when the user has no highlighting rules."
+  },
+  "ruleToggle": {
+    "message": "ルールのオン / オフ",
+    "description": "Tooltip on the checkbox that enables a rule."
+  },
+  "ruleColumnPlaceholder": {
+    "message": "列（例：Status）",
+    "description": "Placeholder. Keep \"Status\" in English: it is a Flow column name."
+  },
+  "ruleValuePlaceholder": {
+    "message": "値",
+    "description": "Placeholder."
+  },
+  "ruleColour": {
+    "message": "色",
+    "description": "Tooltip on the colour picker."
+  },
+  "scopeRow": {
+    "message": "行全体",
+    "description": "Dropdown option: the rule colours the whole row. Lowercase, continues the rule sentence."
+  },
+  "scopeCell": {
+    "message": "そのセルのみ",
+    "description": "Dropdown option: the rule colours only the matching cell. Lowercase, continues the rule sentence."
+  },
+  "moveUp": {
+    "message": "上へ移動",
+    "description": "Tooltip."
+  },
+  "moveDown": {
+    "message": "下へ移動",
+    "description": "Tooltip."
+  },
+  "deleteRule": {
+    "message": "ルールを削除",
+    "description": "Tooltip."
+  },
+  "ruleOp_is": {
+    "message": "次と等しい",
+    "description": "Rule comparison, e.g. Status [is] rev. Lowercase."
+  },
+  "ruleOp_is_not": {
+    "message": "次と等しくない",
+    "description": "Rule comparison. Lowercase."
+  },
+  "ruleOp_contains": {
+    "message": "次を含む",
+    "description": "Rule comparison. Lowercase."
+  },
+  "ruleOp_not_contains": {
+    "message": "次を含まない",
+    "description": "Rule comparison. Lowercase."
+  },
+  "ruleOp_empty": {
+    "message": "空である",
+    "description": "Rule comparison. Lowercase."
+  },
+  "ruleOp_not_empty": {
+    "message": "空ではない",
+    "description": "Rule comparison. Lowercase."
+  },
+  "ruleOp_is_me": {
+    "message": "自分である",
+    "description": "Rule comparison: the cell names the current user, e.g. Artist [is me]. Lowercase."
+  },
+  "thumbZoomTitle": {
+    "message": "カーソルを合わせてサムネイルをプレビュー",
+    "description": "Section heading on the settings page."
+  },
+  "thumbZoomDesc": {
+    "message": "サムネイルにカーソルを合わせると拡大表示します。Flow にフル解像度の画像がある場合はそれを表示します。",
+    "description": "Feature description."
+  },
+  "previewWidth": {
+    "message": "プレビューの幅",
+    "description": "Label for a number in pixels."
+  },
+  "hoverDelay": {
+    "message": "表示までの時間",
+    "description": "Label for a number in milliseconds."
+  },
+  "snippetsDescHtml": {
+    "message": "Flow のテキストフィールドでトリガーとキーを入力すると（例：<code id=\"triggerExample\">;;ok</code>）、スニペットに展開されます。コマンドパレットから挿入することもできます。プレースホルダー：<code>{date}</code>、<code>{time}</code>、<code>{me}</code>。",
+    "description": "Feature description. Contains HTML: keep every tag, the id attribute, and the text inside <code> unchanged."
+  },
+  "trigger": {
+    "message": "トリガー",
+    "description": "Label for the characters that start a snippet, such as \";;\"."
+  },
+  "snippetKeyPlaceholder": {
+    "message": "キー",
+    "description": "Placeholder for a snippet's short code. Lowercase, one word."
+  },
+  "snippetTextPlaceholder": {
+    "message": "スニペットのテキスト",
+    "description": "Placeholder."
+  },
+  "deleteSnippet": {
+    "message": "スニペットを削除",
+    "description": "Tooltip."
+  },
+  "addSnippet": {
+    "message": "スニペットを追加",
+    "description": "Button."
+  },
+  "snippetDefaultOk": {
+    "message": "承認です。お疲れさまでした！",
+    "description": "Default text for the \";;ok\" snippet, used in review notes."
+  },
+  "snippetDefaultNotes": {
+    "message": "全体的に良い感じです。何点かコメントです：\n- \n- ",
+    "description": "Default text for the \";;notes\" snippet. Keep the line breaks and the \"- \" bullets."
+  },
+  "snippetDefaultWip": {
+    "message": "WIP フィードバック（{date}）：\n- ",
+    "description": "Default text for the \";;wip\" snippet. WIP means work in progress. Keep {date} exactly as written, and the line break and \"- \" bullet."
+  },
+  "helpMoveCursor": {
+    "message": "行カーソルを下 / 上に移動",
+    "description": "Shortcut description for J / K."
+  },
+  "helpSelect": {
+    "message": "カーソル行を選択 / 選択解除",
+    "description": "Shortcut description for X."
+  },
+  "helpOpen": {
+    "message": "カーソル行を開く（⇧ で新しいタブで開く）",
+    "description": "Shortcut description for O or Enter. ⇧ is the Shift key symbol: keep it."
+  },
+  "helpCopyLink": {
+    "message": "カーソル行のリンクをコピー",
+    "description": "Shortcut description for Y."
+  },
+  "helpCopyRows": {
+    "message": "選択した行をスプレッドシート用にコピー",
+    "description": "Shortcut description for Shift+C."
+  },
+  "helpRefresh": {
+    "message": "ページのデータを更新",
+    "description": "Shortcut description for R, and a command palette entry."
+  },
+  "helpSearch": {
+    "message": "ページの検索ボックスにフォーカス",
+    "description": "Shortcut description for /."
+  },
+  "helpShowAll": {
+    "message": "すべてのショートカットを表示",
+    "description": "Shortcut description for ? on the settings page."
+  },
+  "helpShowList": {
+    "message": "この一覧を表示",
+    "description": "Shortcut description for ?, shown inside the shortcut list itself."
+  },
+  "helpClearCursor": {
+    "message": "行カーソルを解除",
+    "description": "Shortcut description for Esc."
+  },
+  "helpCopyCell": {
+    "message": "1 つのセルをコピー",
+    "description": "Shortcut description for Alt-click."
+  },
+  "keyClick": {
+    "message": "$KEY$+クリック",
+    "description": "A key held while clicking, e.g. \"⌥ click\" or \"Alt click\".",
+    "placeholders": {
+      "key": {
+        "content": "$1"
+      }
+    }
+  },
+  "helpTitle": {
+    "message": "Riptide のショートカット",
+    "description": "Heading of the keyboard shortcut overlay."
+  },
+  "helpFooter": {
+    "message": "フィールドに入力している間はショートカットが無効になります。いずれかのキーを押すと閉じます。",
+    "description": "Footer of the keyboard shortcut overlay."
+  },
+  "pillPaused": {
+    "message": "↻ 一時停止中",
+    "description": "Very short status label. Keep the ↻ symbol."
+  },
+  "pillRefreshed": {
+    "message": "↻ 更新済み",
+    "description": "Very short status label. Keep the ↻ symbol."
+  },
+  "pillWaiting": {
+    "message": "↻ 待機中 · $REASON$",
+    "description": "Very short status label. REASON is one of the short block reasons. Keep the ↻ symbol.",
+    "placeholders": {
+      "reason": {
+        "content": "$1"
+      }
+    }
+  },
+  "pillTitlePause": {
+    "message": "Riptide 自動更新：$STATE$\nクリックするとこのタブで一時停止します。",
+    "description": "Tooltip. STATE is a sentence about the current state. Keep the line break.",
+    "placeholders": {
+      "state": {
+        "content": "$1"
+      }
+    }
+  },
+  "pillTitleResume": {
+    "message": "Riptide 自動更新：$STATE$\nクリックするとこのタブで再開します。",
+    "description": "Tooltip. STATE is a sentence about the current state. Keep the line break.",
+    "placeholders": {
+      "state": {
+        "content": "$1"
+      }
+    }
+  },
+  "statePaused": {
+    "message": "このタブで一時停止中",
+    "description": "Auto-refresh state."
+  },
+  "stateJustRefreshed": {
+    "message": "更新しました",
+    "description": "Auto-refresh state."
+  },
+  "stateNext": {
+    "message": "次の更新まで $TIME$（操作していない場合）",
+    "description": "Auto-refresh state. TIME is like \"1:30\" or \"45s\".",
+    "placeholders": {
+      "time": {
+        "content": "$1"
+      }
+    }
+  },
+  "stateDue": {
+    "message": "更新のタイミングです。待機中：$REASON$",
+    "description": "Auto-refresh state. REASON is one of the long block reasons.",
+    "placeholders": {
+      "reason": {
+        "content": "$1"
+      }
+    }
+  },
+  "blockNoButtonShort": {
+    "message": "ボタンなし",
+    "description": "Very short reason (1–2 words) auto-refresh is waiting."
+  },
+  "blockNoButton": {
+    "message": "このページに Flow の更新ボタンがありません",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "blockBusyShort": {
+    "message": "処理中",
+    "description": "Very short reason (1–2 words)."
+  },
+  "blockBusy": {
+    "message": "Flow が処理中です（更新ボタンが無効）",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "blockHiddenShort": {
+    "message": "非表示タブ",
+    "description": "Very short reason (1–2 words)."
+  },
+  "blockHidden": {
+    "message": "タブがバックグラウンドにあります",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "blockActiveShort": {
+    "message": "操作中",
+    "description": "Very short reason (1–2 words): the user is active."
+  },
+  "blockActive": {
+    "message": "操作中です。操作がない状態が $SECONDS$ 秒続くと更新します",
+    "description": "Reason auto-refresh is waiting. SECONDS is a number; \"s\" is the abbreviation for seconds.",
+    "placeholders": {
+      "seconds": {
+        "content": "$1"
+      }
+    }
+  },
+  "blockDraggingShort": {
+    "message": "ドラッグ中",
+    "description": "Very short reason (1–2 words)."
+  },
+  "blockDragging": {
+    "message": "マウスボタンが押されています",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "blockEditingShort": {
+    "message": "編集中",
+    "description": "Very short reason (1–2 words)."
+  },
+  "blockEditing": {
+    "message": "テキストフィールドにフォーカスがあります。更新するには他の場所をクリックしてください",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "blockSelectionShort": {
+    "message": "選択中",
+    "description": "Very short reason (1–2 words): text is selected."
+  },
+  "blockSelection": {
+    "message": "テキストが選択されています",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "blockMenuShort": {
+    "message": "メニュー表示中",
+    "description": "Very short reason (1–2 words)."
+  },
+  "blockMenu": {
+    "message": "メニューまたはダイアログが開いています",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "noRefreshButton": {
+    "message": "このページには Flow の更新ボタンがありません",
+    "description": "Message."
+  },
+  "cmdPauseTab": {
+    "message": "このタブで自動更新を一時停止",
+    "description": "Command palette entry."
+  },
+  "cmdResumeTab": {
+    "message": "このタブで自動更新を再開",
+    "description": "Command palette entry."
+  },
+  "toastPaused": {
+    "message": "このタブの自動更新を一時停止しました",
+    "description": "Message."
+  },
+  "toastResumed": {
+    "message": "自動更新を再開しました",
+    "description": "Message."
+  },
+  "rowsChanged_one": {
+    "message": "$COUNT$ 行が変更されました",
+    "description": "Message after a refresh. Plural form \"one\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "rowsChanged_other": {
+    "message": "$COUNT$ 行が変更されました",
+    "description": "Message after a refresh. Plural form \"other\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "was": {
+    "message": "変更前：",
+    "description": "Tooltip label before a cell's previous value."
+  },
+  "empty": {
+    "message": "（空）",
+    "description": "Shown in place of an empty previous value."
+  },
+  "notifyNew": {
+    "message": "新規：$NAMES$",
+    "description": "Notification line. NAMES is a comma-separated list of new rows.",
+    "placeholders": {
+      "names": {
+        "content": "$1"
+      }
+    }
+  },
+  "notifyMore_one": {
+    "message": "ほか $COUNT$ 件",
+    "description": "Appended after a list of names. Plural form \"one\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "notifyMore_other": {
+    "message": "ほか $COUNT$ 件",
+    "description": "Appended after a list of names. Plural form \"other\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "notifyTitle_one": {
+    "message": "$PAGE$ で $COUNT$ 件の更新",
+    "description": "Notification title. PAGE is a Flow page name such as \"Versions\". Plural form \"one\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "page": {
+        "content": "$2"
+      }
+    }
+  },
+  "notifyTitle_other": {
+    "message": "$PAGE$ で $COUNT$ 件の更新",
+    "description": "Notification title. Plural form \"other\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "page": {
+        "content": "$2"
+      }
+    }
+  },
+  "notifyDefaultTitle": {
+    "message": "Flow が更新されました",
+    "description": "Fallback notification title. \"Flow\" is a product name."
+  },
+  "cmdClearChanges": {
+    "message": "変更のハイライトをクリア",
+    "description": "Command palette entry."
+  },
+  "paletteLabel": {
+    "message": "Riptide コマンドパレット",
+    "description": "Accessible name of the palette dialog."
+  },
+  "palettePlaceholder": {
+    "message": "移動先…（例：「shot 1240」、名前、コマンド）",
+    "description": "Placeholder in the palette search box. Keep “shot 1240” exactly as written: it is what the user types."
+  },
+  "groupGoTo": {
+    "message": "移動",
+    "description": "Result group heading."
+  },
+  "groupCommands": {
+    "message": "コマンド",
+    "description": "Result group heading."
+  },
+  "groupOnPage": {
+    "message": "このページ",
+    "description": "Result group heading."
+  },
+  "groupRecent": {
+    "message": "最近",
+    "description": "Result group heading."
+  },
+  "groupProjects": {
+    "message": "プロジェクト",
+    "description": "Result group heading."
+  },
+  "groupSearch": {
+    "message": "検索",
+    "description": "Result group heading."
+  },
+  "openDetailPage": {
+    "message": "詳細ページを開く",
+    "description": "Subtitle on a result that opens a record's page."
+  },
+  "pageNumber": {
+    "message": "ページ $ID$",
+    "description": "A Flow page by number, e.g. \"Page 4521\".",
+    "placeholders": {
+      "id": {
+        "content": "$1"
+      }
+    }
+  },
+  "projectNumber": {
+    "message": "プロジェクト $ID$",
+    "description": "A Flow project by number, e.g. \"Project 122\".",
+    "placeholders": {
+      "id": {
+        "content": "$1"
+      }
+    }
+  },
+  "searchFlowFor": {
+    "message": "Flow で「$QUERY$」を検索",
+    "description": "Last palette result: searches the whole Flow site. \"Flow\" is a product name.",
+    "placeholders": {
+      "query": {
+        "content": "$1"
+      }
+    }
+  },
+  "noSearchBox": {
+    "message": "Flow のサイト検索ボックスが見つかりませんでした",
+    "description": "Message."
+  },
+  "footMove": {
+    "message": "移動",
+    "description": "Palette footer hint after ↑ ↓ keys. Lowercase, one word."
+  },
+  "footOpen": {
+    "message": "開く",
+    "description": "Palette footer hint after the Enter key. Lowercase, one word."
+  },
+  "footNewTab": {
+    "message": "新しいタブ",
+    "description": "Palette footer hint after ⌘ Enter. Lowercase."
+  },
+  "footClose": {
+    "message": "閉じる",
+    "description": "Palette footer hint after the Esc key. Lowercase, one word."
+  },
+  "noMatches": {
+    "message": "一致する項目はありません",
+    "description": "Shown when the palette has no results."
+  },
+  "cmdOpenSettings": {
+    "message": "Riptide の設定を開く",
+    "description": "Command palette entry."
+  },
+  "cmdClearRecent": {
+    "message": "最近のページの一覧をクリア",
+    "description": "Command palette entry."
+  },
+  "toastRecentCleared": {
+    "message": "最近のページをクリアしました",
+    "description": "Message."
+  },
+  "cmdShowShortcuts": {
+    "message": "キーボード ショートカットを表示",
+    "description": "Command palette entry."
+  },
+  "formatTsv": {
+    "message": "スプレッドシート用",
+    "description": "Copy format, shown in parentheses after \"Copy 3 rows\". Tab-separated text that pastes into Excel or Google Sheets."
+  },
+  "formatCsv": {
+    "message": "CSV",
+    "description": "Copy format, shown in parentheses."
+  },
+  "formatMarkdown": {
+    "message": "Markdown の表",
+    "description": "Copy format, shown in parentheses."
+  },
+  "formatIds": {
+    "message": "ID",
+    "description": "Copy format, shown in parentheses: record ID numbers."
+  },
+  "formatLinks": {
+    "message": "リンク",
+    "description": "Copy format, shown in parentheses: page URLs."
+  },
+  "formatNamedLinks": {
+    "message": "名前とリンク、Markdown",
+    "description": "Copy format, shown in parentheses."
+  },
+  "cmdCopySelected_one": {
+    "message": "選択した $COUNT$ 行をコピー（$FORMAT$）",
+    "description": "Command palette entry. FORMAT is one of the copy formats. Plural form \"one\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "format": {
+        "content": "$2"
+      }
+    }
+  },
+  "cmdCopySelected_other": {
+    "message": "選択した $COUNT$ 行をコピー（$FORMAT$）",
+    "description": "Command palette entry. Plural form \"other\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "format": {
+        "content": "$2"
+      }
+    }
+  },
+  "cmdCopyAll": {
+    "message": "すべての行をコピー（$FORMAT$）",
+    "description": "Command palette entry. FORMAT is one of the copy formats.",
+    "placeholders": {
+      "format": {
+        "content": "$1"
+      }
+    }
+  },
+  "copiedRows_one": {
+    "message": "$COUNT$ 行をコピーしました（$FORMAT$）",
+    "description": "Message. Plural form \"one\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "format": {
+        "content": "$2"
+      }
+    }
+  },
+  "copiedRows_other": {
+    "message": "$COUNT$ 行をコピーしました（$FORMAT$）",
+    "description": "Message. Plural form \"other\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "format": {
+        "content": "$2"
+      }
+    }
+  },
+  "copiedAllNote": {
+    "message": "何も選択されていなかったため、すべての行をコピーしました。",
+    "description": "Second line of the copy message."
+  },
+  "noRowsToCopy": {
+    "message": "このページにはコピーできる行がありません",
+    "description": "Message."
+  },
+  "copyFailed": {
+    "message": "クリップボードにコピーできませんでした",
+    "description": "Message."
+  },
+  "cellEmpty": {
+    "message": "このセルは空です",
+    "description": "Message."
+  },
+  "copiedValue": {
+    "message": "「$VALUE$」をコピーしました",
+    "description": "Message. VALUE is the copied text.",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "copiedLink": {
+    "message": "$NAME$ のリンクをコピーしました",
+    "description": "Message. NAME is a record name such as a shot or version.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "snippetCopiedInstead": {
+    "message": "アクティブなテキストフィールドがないため、代わりにスニペットをコピーしました",
+    "description": "Message."
+  },
+  "cmdInsertSnippet": {
+    "message": "スニペットを挿入：$SNIPPET$（$PREVIEW$）",
+    "description": "Command palette entry. SNIPPET is a short code like \";;ok\"; PREVIEW is the start of its text.",
+    "placeholders": {
+      "snippet": {
+        "content": "$1"
+      },
+      "preview": {
+        "content": "$2"
+      }
+    }
+  }
+}

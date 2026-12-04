@@ -1,0 +1,180 @@
+/*!
+ * Riptide
+ * Copyright 2026 Makai Systems LLC (https://makaisystems.com)
+ * Authored by Michael Oliver
+ * Licensed under the Apache License 2.0 with the Commons Clause. See LICENSE.
+ */
+:root {
+  color-scheme: light dark;
+  --bg: #f6f8fa;
+  --card: #ffffff;
+  --fg: #1f2328;
+  --muted: #656d76;
+  --line: #d0d7de;
+  --accent: #2f7de1;
+  --ok: #1a7f37;
+  --bad: #cf222e;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #15181c;
+    --card: #1e2227;
+    --fg: #e6edf3;
+    --muted: #9198a1;
+    --line: #353c45;
+    --accent: #4a9df8;
+    --ok: #57c27d;
+    --bad: #f47067;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font: 14px/1.45 -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  color: var(--fg);
+  background: var(--bg);
+}
+
+.top {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 28px;
+  background: var(--bg);
+  border-bottom: 1px solid var(--line);
+}
+
+h1 { margin: 0; font-size: 18px; font-weight: 600; }
+h2 { margin: 0; font-size: 15px; font-weight: 600; }
+.saved { margin-inline-start: auto; color: var(--ok); font-size: 13px; }
+.saved.bad { color: var(--bad); }
+.language { display: inline-flex; align-items: center; gap: 8px; color: var(--muted); font-size: 13px; }
+
+main {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+  gap: 16px;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px 28px 24px;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 16px 18px;
+}
+
+.card.wide { grid-column: 1 / -1; }
+
+.head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.desc { margin: 6px 0 12px; color: var(--muted); font-size: 13px; }
+.card.off .fields, .card.off .keys, .card.off #rules, .card.off #snippets, .card.off .actions { opacity: 0.45; }
+
+.fields { display: flex; flex-direction: column; gap: 8px; }
+.row { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.check { display: flex; align-items: center; gap: 8px; }
+.pair { display: inline-flex; align-items: center; gap: 6px; }
+.unit { color: var(--muted); }
+
+input[type='text'], input[type='number'], select, textarea {
+  font: inherit;
+  color: inherit;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 4px 8px;
+}
+input[type='number'] { width: 72px; }
+input.short { width: 64px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+#myName { width: 240px; }
+input[type='checkbox'] { accent-color: var(--accent); margin: 0; }
+input:disabled { opacity: 0.4; }
+
+button {
+  font: inherit;
+  color: inherit;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 4px 12px;
+  cursor: pointer;
+}
+button:hover { border-color: var(--accent); }
+button:disabled { opacity: 0.35; cursor: default; }
+button.icon { padding: 2px 7px; }
+button.link { border: 0; padding: 0 4px; color: var(--accent); background: none; }
+button.link:hover { text-decoration: underline; }
+
+.actions { display: flex; align-items: center; gap: 12px; margin: 10px 0 12px; flex-wrap: wrap; }
+.presets { color: var(--muted); font-size: 13px; }
+
+.rule {
+  display: grid;
+  grid-template-columns: auto minmax(120px, 1fr) auto minmax(100px, 1fr) 40px auto auto;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 0;
+  border-bottom: 1px solid var(--line);
+}
+.rule.disabled > :not(.r-enabled):not(.move) { opacity: 0.45; }
+.rule input[type='color'] { width: 36px; height: 28px; padding: 2px; border: 1px solid var(--line); border-radius: 6px; background: var(--card); }
+.move { display: inline-flex; gap: 4px; }
+
+.snippet {
+  display: grid;
+  grid-template-columns: 180px 1fr auto;
+  gap: 10px;
+  align-items: start;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--line);
+}
+.snippet .key { display: inline-flex; align-items: center; gap: 2px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+.snippet .trig { color: var(--muted); }
+.snippet .s-key { width: 140px; font-family: inherit; }
+.snippet textarea { width: 100%; resize: vertical; min-height: 34px; }
+
+.empty { color: var(--muted); margin: 4px 0; }
+
+.keys { border-collapse: collapse; font-size: 13px; }
+.keys td { padding: 3px 12px 3px 0; }
+.keys td:first-child { white-space: nowrap; }
+
+kbd, code {
+  font: 12px/1 ui-monospace, SFMono-Regular, Menlo, monospace;
+  padding: 2px 5px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: var(--bg);
+}
+
+/* Toggle switch */
+.switch { position: relative; display: inline-block; width: 34px; height: 20px; flex: none; }
+.switch input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
+.track { position: absolute; inset: 0; border-radius: 10px; background: var(--line); transition: background-color 0.15s; pointer-events: none; }
+.track::after { content: ''; position: absolute; top: 2px; inset-inline-start: 2px; width: 16px; height: 16px; border-radius: 50%; background: #fff; transition: transform 0.15s; }
+.switch input:checked + .track { background: var(--accent); }
+.switch input:checked + .track::after { transform: translateX(14px); }
+.switch input:focus-visible + .track { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+[dir='rtl'] .switch input:checked + .track::after { transform: translateX(-14px); }
+
+/* Makai Systems credit */
+.top .title { display: flex; flex-direction: column; gap: 1px; }
+.brand { display: flex; flex-wrap: wrap; align-items: center; column-gap: 0.3em; color: var(--muted); font-size: 12.5px; }
+.brand-link { display: inline-flex; align-items: center; gap: 5px; color: inherit; font-weight: 600; text-decoration: none; }
+.brand-link:hover { color: var(--accent); }
+.brand-link img { height: 15px; width: auto; }
+.page-foot { max-width: 1100px; margin: 0 auto; padding: 0 28px 32px; text-align: center; color: var(--muted); font-size: 12.5px; }
+.page-foot a { color: inherit; text-decoration: none; }
+.page-foot a:hover { color: var(--accent); text-decoration: underline; }
+@media (prefers-color-scheme: dark) {
+  .brand-link img { box-sizing: content-box; padding: 1px 2px; border-radius: 3px; background: #fff; }
+}
