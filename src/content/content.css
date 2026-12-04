@@ -1,0 +1,92 @@
+/*!
+ * Riptide
+ * Copyright 2026 Makai Systems LLC (https://makaisystems.com)
+ * Authored by Michael Oliver
+ * Licensed under the Apache License 2.0 with the Commons Clause. See LICENSE.
+ */
+/* Status pill shown next to Flow's "Refresh this Page" button. */
+.flowkit-ar-pill {
+  display: inline-flex;
+  align-items: center;
+  height: 20px;
+  margin-right: 6px;
+  padding: 0 8px;
+  border-radius: 10px;
+  font: 500 11px/20px ArtifaktElement, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  cursor: pointer;
+  user-select: none;
+  color: inherit;
+  background: rgba(127, 127, 127, 0.18);
+  border: 1px solid rgba(127, 127, 127, 0.28);
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.flowkit-ar-pill:hover {
+  background: rgba(127, 127, 127, 0.3);
+}
+
+.flowkit-ar-pill[data-state='waiting'] {
+  color: #e8c16a;
+  border-color: rgba(232, 193, 106, 0.45);
+}
+
+.flowkit-ar-pill[data-state='done'] {
+  color: #7ed4a0;
+  border-color: rgba(126, 212, 160, 0.5);
+}
+
+.flowkit-ar-pill[data-state='paused'] {
+  color: inherit;
+  opacity: 0.6;
+  border-style: dashed;
+}
+
+/* ---- Change highlights -------------------------------------------------- */
+
+/* Tint layered over Flow's own cell colour, so status colours still show through.
+   Hovering a changed cell shows its old value (see changes.js). */
+td.flowkit-cell-changed {
+  background-image: linear-gradient(rgba(255, 196, 0, 0.28), rgba(255, 196, 0, 0.28)) !important;
+  box-shadow: inset 0 0 0 1px rgba(255, 196, 0, 0.75);
+}
+
+.row.flowkit-row-new .row_table {
+  box-shadow: inset 4px 0 0 #2ea043;
+}
+
+.row.flowkit-row-new td.sg_cell {
+  background-image: linear-gradient(rgba(46, 160, 67, 0.18), rgba(46, 160, 67, 0.18)) !important;
+}
+
+.row.flowkit-row-changed .row_table {
+  box-shadow: inset 4px 0 0 #d4a72c;
+}
+
+/* ---- Row rules ----------------------------------------------------------- */
+
+.row.flowkit-rule-row td.sg_cell:not(.sg_cell_status_list),
+td.flowkit-rule-cell {
+  background-image: linear-gradient(
+    color-mix(in srgb, var(--flowkit-rule-color) 24%, transparent),
+    color-mix(in srgb, var(--flowkit-rule-color) 24%, transparent)
+  ) !important;
+}
+
+.row.flowkit-rule-row:not(.flowkit-row-new):not(.flowkit-row-changed) .row_table {
+  box-shadow: inset 4px 0 0 var(--flowkit-rule-color);
+}
+
+/* ---- Keyboard row cursor ------------------------------------------------- */
+
+.row.flowkit-row-cursor .row_table {
+  outline: 2px solid #4a9df8;
+  outline-offset: -2px;
+}
+
+/* ---- Copy feedback -------------------------------------------------------- */
+
+td.flowkit-cell-copied {
+  box-shadow: inset 0 0 0 2px #4a9df8 !important;
+}

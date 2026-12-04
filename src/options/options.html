@@ -1,0 +1,218 @@
+<!doctype html>
+<!--
+  Riptide
+  Copyright 2026 Makai Systems LLC (https://makaisystems.com)
+  Authored by Michael Oliver
+  Licensed under the Apache License 2.0 with the Commons Clause. See LICENSE.
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title data-i18n="optionsTitle">Riptide settings</title>
+  <link rel="icon" href="../../icons/icon32.png">
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <header class="top">
+    <img src="../../icons/icon48.png" alt="" width="36" height="36">
+    <div class="title">
+      <h1>Riptide</h1>
+      <span class="brand" data-brand></span>
+    </div>
+    <span class="saved" id="saved" aria-live="polite"></span>
+    <label class="language"><span data-i18n="language">Language</span>
+      <select id="language"><option value="" data-i18n="languageAuto">Automatic (browser language)</option></select>
+    </label>
+  </header>
+
+  <main>
+    <!-- Auto-refresh -->
+    <section class="card" data-feature="autoRefresh">
+      <div class="head">
+        <h2 data-i18n="featureAutoRefresh">Auto-refresh when idle</h2>
+        <label class="switch"><input type="checkbox" data-key="enabled"><span class="track"></span></label>
+      </div>
+      <p class="desc" data-i18n="autoRefreshDesc">Clicks Flow's own refresh button (the page isn't reloaded) once the interval has passed and you've been idle. It waits while you move the mouse, scroll, type, have a field focused, have text selected, or have a menu open.</p>
+      <div class="fields">
+        <label class="row"><span data-i18n="refreshEvery">Refresh every</span>
+          <span class="pair"><input type="number" data-key="intervalSec" data-unit="interval" min="1"><select data-unit-for="interval"><option value="1" data-i18n="seconds">seconds</option><option value="60" data-i18n="minutes">minutes</option></select></span>
+        </label>
+        <label class="row"><span data-i18n="idleFor">Once I've been idle for</span>
+          <span class="pair"><input type="number" data-key="idleSec" min="3"> <span class="unit" data-i18n="seconds">seconds</span></span>
+        </label>
+        <label class="check"><input type="checkbox" data-key="refreshHidden"> <span data-i18n="refreshHiddenNotify">Also refresh tabs in the background (needed for notifications)</span></label>
+        <label class="check"><input type="checkbox" data-key="showPill"> <span data-i18n="showPill">Show the countdown next to Flow's refresh button</span></label>
+      </div>
+    </section>
+
+    <!-- Change highlights -->
+    <section class="card" data-feature="changes">
+      <div class="head">
+        <h2 data-i18n="featureChanges">Change highlights</h2>
+        <label class="switch"><input type="checkbox" data-key="enabled"><span class="track"></span></label>
+      </div>
+      <p class="desc" data-i18n="changesDesc">After each refresh, changed cells are tinted (hover one to see its old value) and new rows get a green edge.</p>
+      <div class="fields">
+        <label class="check"><input type="checkbox" data-key="titleBadge"> <span data-i18n="titleBadge">Show the number of unseen changes in the tab title, e.g. “(3) Versions”</span></label>
+        <label class="check"><input type="checkbox" data-key="clearOnHover"> <span data-i18n="clearOnHover">Hovering a highlighted row marks it as seen</span></label>
+      </div>
+    </section>
+
+    <!-- Notifications -->
+    <section class="card" data-feature="notify">
+      <div class="head">
+        <h2 data-i18n="featureNotify">Desktop notifications</h2>
+        <label class="switch"><input type="checkbox" data-key="enabled"><span class="track"></span></label>
+      </div>
+      <p class="desc" data-i18n="notifyDesc">Get a system notification when a refresh finds changes. Click it to jump to the tab. For tabs in the background, turn on “Also refresh tabs in the background” above.</p>
+      <div class="fields">
+        <label class="check"><input type="checkbox" data-key="onStatus"> <span data-i18n="onStatus">When a status changes</span></label>
+        <label class="check"><input type="checkbox" data-key="onNewRows"> <span data-i18n="onNewRows">When new rows appear</span></label>
+        <label class="check"><input type="checkbox" data-key="onAnyChange"> <span data-i18n="onAnyChange">When any other field changes</span></label>
+        <label class="check"><input type="checkbox" data-key="onlyWhenAway"> <span data-i18n="onlyWhenAway">Only when I'm not looking at the tab</span></label>
+      </div>
+      <div class="actions always">
+        <button type="button" id="testNotify" data-i18n="testNotify">Send a test notification</button>
+        <span class="hint" id="testNotifyResult" aria-live="polite"></span>
+      </div>
+    </section>
+
+    <!-- Palette -->
+    <section class="card" data-feature="palette">
+      <div class="head">
+        <h2 data-i18n="featurePalette">Command palette</h2>
+        <label class="switch"><input type="checkbox" data-key="enabled"><span class="track"></span></label>
+      </div>
+      <p class="desc" data-i18n="paletteDesc">Jump to anything: type “shot 1240” or “v 7290”, the name of a row on the page, a recent page, a project, or a command. The last option searches the whole site.</p>
+      <div class="fields">
+        <label class="row"><span data-i18n="shortcut">Shortcut</span>
+          <select data-key="shortcut" id="paletteShortcut">
+            <option value="mod+k"></option>
+            <option value="mod+shift+k"></option>
+            <option value="mod+shift+p"></option>
+          </select>
+        </label>
+      </div>
+    </section>
+
+    <!-- Copy -->
+    <section class="card" data-feature="copy">
+      <div class="head">
+        <h2 data-i18n="featureCopy">Copy helpers</h2>
+        <label class="switch"><input type="checkbox" data-key="enabled"><span class="track"></span></label>
+      </div>
+      <p class="desc" data-i18n-html="copyDescHtml">From the palette, copy selected rows (or all rows) for spreadsheets, as CSV, as a Markdown table, or as IDs or links. Shortcut: <kbd>⇧</kbd><kbd>C</kbd> copies for spreadsheets.</p>
+      <div class="fields">
+        <label class="check"><input type="checkbox" data-key="altClickCell"> <span id="altClickLabel">Alt-click a cell to copy its value</span></label>
+        <label class="check"><input type="checkbox" data-key="includeHeader"> <span data-i18n="includeHeader">Include column names when copying rows</span></label>
+      </div>
+    </section>
+
+    <!-- Shortcuts -->
+    <section class="card" data-feature="shortcuts">
+      <div class="head">
+        <h2 data-i18n="featureShortcuts">Keyboard shortcuts</h2>
+        <label class="switch"><input type="checkbox" data-key="enabled"><span class="track"></span></label>
+      </div>
+      <p class="desc" data-i18n="shortcutsDesc">Single-key shortcuts on grid pages. They're off while you type in a field.</p>
+      <table class="keys">
+        <tr><td><kbd>J</kbd> <kbd>K</kbd></td><td data-i18n="helpMoveCursor">Move the row cursor down / up</td></tr>
+        <tr><td><kbd>X</kbd></td><td data-i18n="helpSelect">Select or deselect the cursor row</td></tr>
+        <tr><td><kbd>O</kbd> / <kbd>↵</kbd></td><td data-i18n="helpOpen">Open the cursor row (⇧ opens it in a new tab)</td></tr>
+        <tr><td><kbd>Y</kbd></td><td data-i18n="helpCopyLink">Copy the cursor row's link</td></tr>
+        <tr><td><kbd>⇧</kbd><kbd>C</kbd></td><td data-i18n="helpCopyRows">Copy selected rows for spreadsheets</td></tr>
+        <tr><td><kbd>R</kbd></td><td data-i18n="helpRefresh">Refresh page data</td></tr>
+        <tr><td><kbd>/</kbd></td><td data-i18n="helpSearch">Focus the page's search box</td></tr>
+        <tr><td><kbd>?</kbd></td><td data-i18n="helpShowAll">Show all shortcuts</td></tr>
+      </table>
+    </section>
+
+    <!-- Row rules -->
+    <section class="card wide" data-feature="rowRules">
+      <div class="head">
+        <h2 data-i18n="featureRowRules">Row highlighting rules</h2>
+        <label class="switch"><input type="checkbox" data-key="enabled"><span class="track"></span></label>
+      </div>
+      <p class="desc" data-i18n="rowRulesDesc">Tint rows (or single cells) that match a rule. The column is the name shown in the grid header, like “Status” or “Artist”. Status values match by name or code (“Pending Review” or “rev”). The first matching rule wins. These colours only show in your browser.</p>
+      <div id="rules"></div>
+      <div class="actions">
+        <button type="button" id="addRule" data-i18n="addRule">Add rule</button>
+        <span class="presets"><span data-i18n="examples">Examples:</span>
+          <button type="button" class="link" data-preset="mine" data-i18n="presetMine">Assigned to me</button>
+          <button type="button" class="link" data-preset="review" data-i18n="presetReview">Pending review</button>
+          <button type="button" class="link" data-preset="nodesc" data-i18n="presetNoDesc">Missing description</button>
+        </span>
+      </div>
+      <div class="fields">
+        <label class="row"><span data-i18n="myNameLabel">My name in Flow (for “is me”)</span>
+          <input type="text" id="myName" placeholder="Detected automatically" data-i18n-placeholder="myNamePlaceholder">
+        </label>
+      </div>
+    </section>
+
+    <!-- Thumbnails -->
+    <section class="card" data-feature="thumbZoom">
+      <div class="head">
+        <h2 data-i18n="thumbZoomTitle">Thumbnail preview on hover</h2>
+        <label class="switch"><input type="checkbox" data-key="enabled"><span class="track"></span></label>
+      </div>
+      <p class="desc" data-i18n="thumbZoomDesc">Hover a thumbnail to see it larger. Shows the full-resolution image when Flow has one.</p>
+      <div class="fields">
+        <label class="row"><span data-i18n="previewWidth">Preview width</span>
+          <span class="pair"><input type="number" data-key="size" min="200" max="1200" step="20"> <span class="unit">px</span></span>
+        </label>
+        <label class="row"><span data-i18n="hoverDelay">Hover delay</span>
+          <span class="pair"><input type="number" data-key="delayMs" min="0" max="2000" step="50"> <span class="unit">ms</span></span>
+        </label>
+      </div>
+    </section>
+
+    <!-- Snippets -->
+    <section class="card wide" data-feature="snippets">
+      <div class="head">
+        <h2 data-i18n="featureSnippets">Note snippets</h2>
+        <label class="switch"><input type="checkbox" data-key="enabled"><span class="track"></span></label>
+      </div>
+      <p class="desc" data-i18n-html="snippetsDescHtml">Type the trigger and a key in any Flow text field, e.g. <code id="triggerExample">;;ok</code>, and it expands to the snippet. You can also insert one from the command palette. Placeholders: <code>{date}</code>, <code>{time}</code>, <code>{me}</code>.</p>
+      <div class="fields">
+        <label class="row"><span data-i18n="trigger">Trigger</span> <input type="text" data-key="trigger" maxlength="4" class="short"></label>
+      </div>
+      <div id="snippets"></div>
+      <div class="actions"><button type="button" id="addSnippet" data-i18n="addSnippet">Add snippet</button></div>
+    </section>
+  </main>
+
+  <footer class="page-foot">
+    © 2026 Makai Systems LLC · <a data-brand-href>makaisystems.com</a> · <a href="https://github.com/makai-sys/riptide-for-autodesk-flow" target="_blank" rel="noopener">GitHub</a>
+  </footer>
+
+  <template id="ruleTpl">
+    <div class="rule">
+      <input type="checkbox" class="r-enabled" title="Rule on/off" data-i18n-title="ruleToggle">
+      <input type="text" class="r-column" placeholder="Column, e.g. Status" data-i18n-placeholder="ruleColumnPlaceholder">
+      <select class="r-op"></select>
+      <input type="text" class="r-value" placeholder="Value" data-i18n-placeholder="ruleValuePlaceholder">
+      <input type="color" class="r-color" title="Colour" data-i18n-title="ruleColour">
+      <select class="r-scope"><option value="row" data-i18n="scopeRow">whole row</option><option value="cell" data-i18n="scopeCell">that cell</option></select>
+      <span class="move">
+        <button type="button" class="icon r-up" title="Move up" data-i18n-title="moveUp">↑</button>
+        <button type="button" class="icon r-down" title="Move down" data-i18n-title="moveDown">↓</button>
+        <button type="button" class="icon r-del" title="Delete rule" data-i18n-title="deleteRule">✕</button>
+      </span>
+    </div>
+  </template>
+
+  <template id="snippetTpl">
+    <div class="snippet">
+      <span class="key"><span class="trig"></span><input type="text" class="s-key" placeholder="key" data-i18n-placeholder="snippetKeyPlaceholder" pattern="[\w-]+"></span>
+      <textarea class="s-text" rows="2" placeholder="Snippet text" data-i18n-placeholder="snippetTextPlaceholder"></textarea>
+      <button type="button" class="icon s-del" title="Delete snippet" data-i18n-title="deleteSnippet">✕</button>
+    </div>
+  </template>
+
+  <script src="../shared/i18n.js"></script>
+  <script src="../shared/brand.js"></script>
+  <script src="../shared/defaults.js"></script>
+  <script src="options.js"></script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+name: Bug report
+description: Something in Riptide isn't working
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! Please don't paste anything private from your Flow site (project names, client names, links with tokens, screenshots of confidential shots).
+  - type: dropdown
+    id: feature
+    attributes:
+      label: Feature
+      options:
+        - Auto-refresh
+        - Change highlights
+        - Desktop notifications
+        - Command palette
+        - Copy helpers
+        - Keyboard shortcuts
+        - Row highlighting rules
+        - Thumbnail preview
+        - Note snippets
+        - Settings / popup
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open a Versions page in list view
+        2. ...
+  - type: input
+    id: page
+    attributes:
+      label: Kind of Flow page
+      description: For example "project Versions page, list view", "Shot detail page", "My Tasks". No URLs needed.
+  - type: input
+    id: pill
+    attributes:
+      label: What the ↻ status pill says (for auto-refresh issues)
+      description: Hover the pill next to Flow's refresh button and copy the tooltip.
+  - type: input
+    id: versions
+    attributes:
+      label: Extension version and browser
+      placeholder: Riptide 1.4, Chrome 142 on macOS
+    validations:
+      required: true

@@ -1,0 +1,58 @@
+{
+  "manifest_version": 3,
+  "name": "__MSG_extName__",
+  "short_name": "__MSG_extShortName__",
+  "version": "1.8",
+  "description": "__MSG_extDescription__",
+  "default_locale": "en",
+  "permissions": [
+    "storage",
+    "notifications",
+    "clipboardWrite"
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "__MSG_extName__",
+    "default_popup": "src/popup/popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png"
+    }
+  },
+  "options_page": "src/options/options.html",
+  "background": {
+    "service_worker": "src/background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.shotgrid.autodesk.com/*",
+        "https://*.shotgunstudio.com/*"
+      ],
+      "js": [
+        "src/shared/i18n.js",
+        "src/shared/defaults.js",
+        "src/content/core.js",
+        "src/content/grid.js",
+        "src/content/features/auto-refresh.js",
+        "src/content/features/changes.js",
+        "src/content/features/copy.js",
+        "src/content/features/row-rules.js",
+        "src/content/features/shortcuts.js",
+        "src/content/features/thumb-zoom.js",
+        "src/content/features/snippets.js",
+        "src/content/features/palette.js"
+      ],
+      "css": [
+        "src/content/content.css"
+      ],
+      "run_at": "document_idle",
+      "all_frames": true
+    }
+  ]
+}

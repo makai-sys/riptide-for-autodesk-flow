@@ -1,0 +1,941 @@
+{
+  "extName": {
+    "message": "Riptide for Autodesk Flow Production Tracking",
+    "description": "Extension name: the product name \"Riptide\" and the Autodesk product it works with. Keep it exactly as written, in English, in every language. At most 45 characters."
+  },
+  "extShortName": {
+    "message": "Riptide",
+    "description": "Short extension name, at most 12 characters. Keep it as \"Riptide\"."
+  },
+  "extDescription": {
+    "message": "Autodesk Flow Production Tracking 的非官方擴充功能：閒置時自動重新整理、醒目標示變更、指令面板等。",
+    "description": "Extension description in the browser and the Chrome Web Store. At most 132 characters. \"Autodesk Flow Production Tracking\" is a product name: keep it in English."
+  },
+  "freeExtensionBy": {
+    "message": "由 $COMPANY$ 免費提供",
+    "description": "Credit under the extension name. COMPANY is the company name \"Makai Systems\" shown as a link with its logo; keep it untranslated.",
+    "placeholders": {
+      "company": {
+        "content": "$1"
+      }
+    }
+  },
+  "saved": {
+    "message": "已儲存",
+    "description": "Brief confirmation shown after a setting is saved."
+  },
+  "saveFailed": {
+    "message": "無法儲存：$ERROR$",
+    "description": "Shown when saving settings fails. ERROR is the browser error message.",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "seconds": {
+    "message": "秒",
+    "description": "Time unit, in a dropdown and after a number field."
+  },
+  "minutes": {
+    "message": "分鐘",
+    "description": "Time unit, in a dropdown."
+  },
+  "examples": {
+    "message": "範例：",
+    "description": "Label before a list of example rule buttons."
+  },
+  "language": {
+    "message": "語言",
+    "description": "Label for the language picker on the settings page."
+  },
+  "languageAuto": {
+    "message": "自動（瀏覽器語言）",
+    "description": "First option in the language picker: use the browser's language. The other options are each language's own name."
+  },
+  "featureAutoRefresh": {
+    "message": "閒置時自動重新整理",
+    "description": "Feature name: automatically refreshes the page data once the user stops interacting."
+  },
+  "featureChanges": {
+    "message": "醒目標示變更",
+    "description": "Feature name: highlights grid cells that changed after a refresh."
+  },
+  "featureChangesDesc": {
+    "message": "重新整理後為有變更的儲存格上色",
+    "description": "One-line feature description in the popup."
+  },
+  "featureNotify": {
+    "message": "桌面通知",
+    "description": "Feature name."
+  },
+  "featureNotifyDesc": {
+    "message": "重新整理發現變更時通知",
+    "description": "One-line feature description in the popup."
+  },
+  "featurePalette": {
+    "message": "指令面板",
+    "description": "Feature name: a search box opened with a keyboard shortcut, like in code editors."
+  },
+  "featurePaletteDesc": {
+    "message": "用快速鍵跳到任何地方",
+    "description": "One-line feature description in the popup."
+  },
+  "featureCopy": {
+    "message": "複製小幫手",
+    "description": "Feature name: tools for copying grid rows to the clipboard."
+  },
+  "featureCopyDesc": {
+    "message": "將列複製到試算表，或複製為 CSV、Markdown",
+    "description": "One-line feature description in the popup."
+  },
+  "featureShortcuts": {
+    "message": "鍵盤快速鍵",
+    "description": "Feature name."
+  },
+  "featureShortcutsDesc": {
+    "message": "在表格頁面使用 J/K、X、O、R、/ 和 ?",
+    "description": "One-line feature description in the popup. Keep the key letters as they are."
+  },
+  "featureRowRules": {
+    "message": "列醒目標示規則",
+    "description": "Feature name: colour grid rows that match user-defined rules."
+  },
+  "featureRowRulesDesc": {
+    "message": "為符合規則的列上色",
+    "description": "One-line feature description in the popup."
+  },
+  "featureThumbZoom": {
+    "message": "縮圖預覽",
+    "description": "Feature name: shows a larger image when hovering a thumbnail."
+  },
+  "featureThumbZoomDesc": {
+    "message": "將游標停在縮圖上即可放大檢視",
+    "description": "One-line feature description in the popup."
+  },
+  "featureSnippets": {
+    "message": "備註片段",
+    "description": "Feature name: short codes that expand into saved text."
+  },
+  "featureSnippetsDesc": {
+    "message": "將短代碼展開為文字",
+    "description": "One-line feature description in the popup."
+  },
+  "autoRefreshToggleTitle": {
+    "message": "在所有 Flow 分頁中開啟或關閉自動重新整理",
+    "description": "Tooltip on the auto-refresh on/off switch. \"Flow\" is a product name."
+  },
+  "refreshEvery": {
+    "message": "重新整理間隔",
+    "description": "Label before a number and a time unit, e.g. \"Refresh every [2] [minutes]\"."
+  },
+  "intervalUnit": {
+    "message": "間隔單位",
+    "description": "Accessible label for the seconds/minutes dropdown."
+  },
+  "idleFor": {
+    "message": "閒置時間達到",
+    "description": "Label before a number of seconds, e.g. \"Once I've been idle for [20] seconds\"."
+  },
+  "refreshHidden": {
+    "message": "同時重新整理背景分頁",
+    "description": "Checkbox label."
+  },
+  "features": {
+    "message": "功能",
+    "description": "Heading above the list of feature switches."
+  },
+  "allSettings": {
+    "message": "所有設定",
+    "description": "Button that opens the full settings page."
+  },
+  "paletteHint": {
+    "message": "在 Flow 中按下 $KEY$",
+    "description": "Hint in the popup footer. KEY is a keyboard shortcut such as ⌘K. \"Flow\" is a product name.",
+    "placeholders": {
+      "key": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsTitle": {
+    "message": "Riptide 設定",
+    "description": "Title of the settings page (browser tab)."
+  },
+  "autoRefreshDesc": {
+    "message": "間隔時間到了且你處於閒置狀態時，自動點選 Flow 本身的重新整理按鈕（不會重新載入頁面）。當你移動滑鼠、捲動、輸入、焦點位於欄位中、選取了文字或開啟了選單時，會暫緩重新整理。",
+    "description": "Description of the auto-refresh feature on the settings page."
+  },
+  "refreshHiddenNotify": {
+    "message": "同時重新整理背景分頁（開啟桌面通知時一律開啟）",
+    "description": "Checkbox label on the settings page. Background tabs always refresh while desktop notifications are on."
+  },
+  "showPill": {
+    "message": "在 Flow 的重新整理按鈕旁顯示倒數計時",
+    "description": "Checkbox label."
+  },
+  "changesDesc": {
+    "message": "每次重新整理後，有變更的儲存格會上色（將游標停在上面可查看舊值），新增的列會顯示綠色邊線。",
+    "description": "Feature description on the settings page."
+  },
+  "titleBadge": {
+    "message": "在分頁標題中顯示未查看的變更數量，例如「(3) 版本」",
+    "description": "Checkbox label. \"Versions\" is the name of a Flow page; translate it as a page title would be."
+  },
+  "clearOnHover": {
+    "message": "將游標停在醒目標示的列上即標示為已查看",
+    "description": "Checkbox label."
+  },
+  "notifyDesc": {
+    "message": "重新整理發現變更時接收系統通知。點選通知即可跳到該分頁。開啟通知期間，背景分頁也會持續重新整理。",
+    "description": "Feature description on the settings page."
+  },
+  "onStatus": {
+    "message": "狀態變更時",
+    "description": "Checkbox label: notify when a status field changes."
+  },
+  "onNewRows": {
+    "message": "出現新的列時",
+    "description": "Checkbox label."
+  },
+  "onAnyChange": {
+    "message": "其他任何欄位變更時",
+    "description": "Checkbox label."
+  },
+  "onlyWhenAway": {
+    "message": "僅在我沒有查看該分頁時",
+    "description": "Checkbox label."
+  },
+  "testNotify": {
+    "message": "傳送測試通知",
+    "description": "Button on the settings page and command palette entry: shows a sample desktop notification."
+  },
+  "testNotifyTitle": {
+    "message": "Riptide 通知運作正常",
+    "description": "Title of the sample desktop notification. \"Riptide\" is the product name."
+  },
+  "testNotifyBody": {
+    "message": "重新整理發現變更時，你會收到像這樣的通知。",
+    "description": "Text of the sample desktop notification."
+  },
+  "testNotifySent": {
+    "message": "已傳送。如果沒有看到通知，請在系統設定中允許瀏覽器傳送通知。",
+    "description": "Shown after sending the sample notification, in case the operating system blocks it."
+  },
+  "paletteDesc": {
+    "message": "跳到任何地方：輸入「shot 1240」或「v 7290」、頁面上某一列的名稱、最近瀏覽的頁面、專案或指令。最後一個選項會搜尋整個網站。",
+    "description": "Feature description. Keep “shot 1240” and “v 7290” exactly as written: they are what the user types."
+  },
+  "shortcut": {
+    "message": "快速鍵",
+    "description": "Label for the keyboard shortcut dropdown."
+  },
+  "copyDescHtml": {
+    "message": "可從指令面板將選取的列（或所有列）複製到試算表，或複製為 CSV、Markdown 表格、ID 或連結。快速鍵：<kbd>⇧</kbd><kbd>C</kbd> 可複製到試算表。",
+    "description": "Feature description. Contains HTML: keep the <kbd> tags and their contents unchanged."
+  },
+  "altClickCell": {
+    "message": "按住 $KEY$ 並點選儲存格即可複製其值",
+    "description": "Checkbox label. KEY is \"Option\" on Mac or \"Alt\" elsewhere.",
+    "placeholders": {
+      "key": {
+        "content": "$1"
+      }
+    }
+  },
+  "includeHeader": {
+    "message": "複製列時包含欄名稱",
+    "description": "Checkbox label."
+  },
+  "shortcutsDesc": {
+    "message": "表格頁面上的單鍵快速鍵。在欄位中輸入時不會觸發。",
+    "description": "Feature description."
+  },
+  "rowRulesDesc": {
+    "message": "為符合規則的列（或個別儲存格）上色。欄是表格標題列中顯示的名稱，例如「Status」或「Artist」。狀態值可依名稱或代碼比對（「Pending Review」或「rev」）。以第一條符合的規則為準。這些顏色只會顯示在你的瀏覽器中。",
+    "description": "Feature description. Keep “Status”, “Artist”, “Pending Review” and “rev” in English: they are Flow column names and values."
+  },
+  "addRule": {
+    "message": "新增規則",
+    "description": "Button."
+  },
+  "presetMine": {
+    "message": "指派給我",
+    "description": "Example rule button."
+  },
+  "presetReview": {
+    "message": "待審核",
+    "description": "Example rule button."
+  },
+  "presetNoDesc": {
+    "message": "缺少說明",
+    "description": "Example rule button."
+  },
+  "myNameLabel": {
+    "message": "我在 Flow 中的名稱（用於「是我」）",
+    "description": "Label for a text field. The quoted text must match the translation of \"ruleOp_is_me\"."
+  },
+  "myNamePlaceholder": {
+    "message": "自動偵測",
+    "description": "Placeholder in the name field."
+  },
+  "myNameDetected": {
+    "message": "已偵測到：$NAME$",
+    "description": "Placeholder in the name field. NAME is a person's name.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "noRules": {
+    "message": "尚未建立任何規則。",
+    "description": "Shown when the user has no highlighting rules."
+  },
+  "ruleToggle": {
+    "message": "開啟/關閉規則",
+    "description": "Tooltip on the checkbox that enables a rule."
+  },
+  "ruleColumnPlaceholder": {
+    "message": "欄，例如 Status",
+    "description": "Placeholder. Keep \"Status\" in English: it is a Flow column name."
+  },
+  "ruleValuePlaceholder": {
+    "message": "值",
+    "description": "Placeholder."
+  },
+  "ruleColour": {
+    "message": "顏色",
+    "description": "Tooltip on the colour picker."
+  },
+  "scopeRow": {
+    "message": "整列",
+    "description": "Dropdown option: the rule colours the whole row. Lowercase, continues the rule sentence."
+  },
+  "scopeCell": {
+    "message": "僅該儲存格",
+    "description": "Dropdown option: the rule colours only the matching cell. Lowercase, continues the rule sentence."
+  },
+  "moveUp": {
+    "message": "上移",
+    "description": "Tooltip."
+  },
+  "moveDown": {
+    "message": "下移",
+    "description": "Tooltip."
+  },
+  "deleteRule": {
+    "message": "刪除規則",
+    "description": "Tooltip."
+  },
+  "ruleOp_is": {
+    "message": "是",
+    "description": "Rule comparison, e.g. Status [is] rev. Lowercase."
+  },
+  "ruleOp_is_not": {
+    "message": "不是",
+    "description": "Rule comparison. Lowercase."
+  },
+  "ruleOp_contains": {
+    "message": "包含",
+    "description": "Rule comparison. Lowercase."
+  },
+  "ruleOp_not_contains": {
+    "message": "不包含",
+    "description": "Rule comparison. Lowercase."
+  },
+  "ruleOp_empty": {
+    "message": "空白",
+    "description": "Rule comparison. Lowercase."
+  },
+  "ruleOp_not_empty": {
+    "message": "不是空白",
+    "description": "Rule comparison. Lowercase."
+  },
+  "ruleOp_is_me": {
+    "message": "是我",
+    "description": "Rule comparison: the cell names the current user, e.g. Artist [is me]. Lowercase."
+  },
+  "thumbZoomTitle": {
+    "message": "游標停留時預覽縮圖",
+    "description": "Section heading on the settings page."
+  },
+  "thumbZoomDesc": {
+    "message": "將游標停在縮圖上即可放大檢視。如果 Flow 有完整解析度的圖片，就會顯示該圖片。",
+    "description": "Feature description."
+  },
+  "previewWidth": {
+    "message": "預覽寬度",
+    "description": "Label for a number in pixels."
+  },
+  "hoverDelay": {
+    "message": "停留延遲時間",
+    "description": "Label for a number in milliseconds."
+  },
+  "snippetsDescHtml": {
+    "message": "在任何 Flow 文字欄位中輸入觸發字元和關鍵字，例如 <code id=\"triggerExample\">;;ok</code>，就會展開為片段內容。也可以從指令面板插入。預留位置：<code>{date}</code>、<code>{time}</code>、<code>{me}</code>。",
+    "description": "Feature description. Contains HTML: keep every tag, the id attribute, and the text inside <code> unchanged."
+  },
+  "trigger": {
+    "message": "觸發字元",
+    "description": "Label for the characters that start a snippet, such as \";;\"."
+  },
+  "snippetKeyPlaceholder": {
+    "message": "關鍵字",
+    "description": "Placeholder for a snippet's short code. Lowercase, one word."
+  },
+  "snippetTextPlaceholder": {
+    "message": "片段文字",
+    "description": "Placeholder."
+  },
+  "deleteSnippet": {
+    "message": "刪除片段",
+    "description": "Tooltip."
+  },
+  "addSnippet": {
+    "message": "新增片段",
+    "description": "Button."
+  },
+  "snippetDefaultOk": {
+    "message": "通過，辛苦了！",
+    "description": "Default text for the \";;ok\" snippet, used in review notes."
+  },
+  "snippetDefaultNotes": {
+    "message": "整體不錯，有幾點意見：\n- \n- ",
+    "description": "Default text for the \";;notes\" snippet. Keep the line breaks and the \"- \" bullets."
+  },
+  "snippetDefaultWip": {
+    "message": "WIP 回饋（{date}）：\n- ",
+    "description": "Default text for the \";;wip\" snippet. WIP means work in progress. Keep {date} exactly as written, and the line break and \"- \" bullet."
+  },
+  "helpMoveCursor": {
+    "message": "將列游標下移/上移",
+    "description": "Shortcut description for J / K."
+  },
+  "helpSelect": {
+    "message": "選取或取消選取游標所在列",
+    "description": "Shortcut description for X."
+  },
+  "helpOpen": {
+    "message": "開啟游標所在列（按 ⇧ 可在新分頁中開啟）",
+    "description": "Shortcut description for O or Enter. ⇧ is the Shift key symbol: keep it."
+  },
+  "helpCopyLink": {
+    "message": "複製游標所在列的連結",
+    "description": "Shortcut description for Y."
+  },
+  "helpCopyRows": {
+    "message": "將選取的列複製到試算表",
+    "description": "Shortcut description for Shift+C."
+  },
+  "helpRefresh": {
+    "message": "重新整理頁面資料",
+    "description": "Shortcut description for R, and a command palette entry."
+  },
+  "helpSearch": {
+    "message": "將焦點移至頁面搜尋框",
+    "description": "Shortcut description for /."
+  },
+  "helpShowAll": {
+    "message": "顯示所有快速鍵",
+    "description": "Shortcut description for ? on the settings page."
+  },
+  "helpShowList": {
+    "message": "顯示這份清單",
+    "description": "Shortcut description for ?, shown inside the shortcut list itself."
+  },
+  "helpClearCursor": {
+    "message": "清除列游標",
+    "description": "Shortcut description for Esc."
+  },
+  "helpCopyCell": {
+    "message": "複製單一儲存格",
+    "description": "Shortcut description for Alt-click."
+  },
+  "keyClick": {
+    "message": "$KEY$ + 點選",
+    "description": "A key held while clicking, e.g. \"⌥ click\" or \"Alt click\".",
+    "placeholders": {
+      "key": {
+        "content": "$1"
+      }
+    }
+  },
+  "helpTitle": {
+    "message": "Riptide 快速鍵",
+    "description": "Heading of the keyboard shortcut overlay."
+  },
+  "helpFooter": {
+    "message": "在欄位中輸入時不會觸發快速鍵。按任意鍵即可關閉。",
+    "description": "Footer of the keyboard shortcut overlay."
+  },
+  "pillPaused": {
+    "message": "↻ 已暫停",
+    "description": "Very short status label. Keep the ↻ symbol."
+  },
+  "pillRefreshed": {
+    "message": "↻ 已重新整理",
+    "description": "Very short status label. Keep the ↻ symbol."
+  },
+  "pillWaiting": {
+    "message": "↻ 等待中 · $REASON$",
+    "description": "Very short status label. REASON is one of the short block reasons. Keep the ↻ symbol.",
+    "placeholders": {
+      "reason": {
+        "content": "$1"
+      }
+    }
+  },
+  "pillTitlePause": {
+    "message": "Riptide 自動重新整理：$STATE$\n點選即可在這個分頁中暫停。",
+    "description": "Tooltip. STATE is a sentence about the current state. Keep the line break.",
+    "placeholders": {
+      "state": {
+        "content": "$1"
+      }
+    }
+  },
+  "pillTitleResume": {
+    "message": "Riptide 自動重新整理：$STATE$\n點選即可在這個分頁中繼續。",
+    "description": "Tooltip. STATE is a sentence about the current state. Keep the line break.",
+    "placeholders": {
+      "state": {
+        "content": "$1"
+      }
+    }
+  },
+  "statePaused": {
+    "message": "已在這個分頁中暫停",
+    "description": "Auto-refresh state."
+  },
+  "stateJustRefreshed": {
+    "message": "剛剛已重新整理",
+    "description": "Auto-refresh state."
+  },
+  "stateNext": {
+    "message": "$TIME$ 後再次重新整理（在你閒置時）",
+    "description": "Auto-refresh state. TIME is like \"1:30\" or \"45s\".",
+    "placeholders": {
+      "time": {
+        "content": "$1"
+      }
+    }
+  },
+  "stateDue": {
+    "message": "已到重新整理時間。等待原因：$REASON$",
+    "description": "Auto-refresh state. REASON is one of the long block reasons.",
+    "placeholders": {
+      "reason": {
+        "content": "$1"
+      }
+    }
+  },
+  "blockNoButtonShort": {
+    "message": "無按鈕",
+    "description": "Very short reason (1–2 words) auto-refresh is waiting."
+  },
+  "blockNoButton": {
+    "message": "這個頁面上沒有 Flow 的重新整理按鈕",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "blockBusyShort": {
+    "message": "忙碌中",
+    "description": "Very short reason (1–2 words)."
+  },
+  "blockBusy": {
+    "message": "Flow 忙碌中（重新整理按鈕已停用）",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "blockHiddenShort": {
+    "message": "在背景",
+    "description": "Very short reason (1–2 words)."
+  },
+  "blockHidden": {
+    "message": "分頁位於背景",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "blockActiveShort": {
+    "message": "使用中",
+    "description": "Very short reason (1–2 words): the user is active."
+  },
+  "blockActive": {
+    "message": "你正在操作。無操作 $SECONDS$ 秒後重新整理",
+    "description": "Reason auto-refresh is waiting. SECONDS is a number; \"s\" is the abbreviation for seconds.",
+    "placeholders": {
+      "seconds": {
+        "content": "$1"
+      }
+    }
+  },
+  "blockDraggingShort": {
+    "message": "拖曳中",
+    "description": "Very short reason (1–2 words)."
+  },
+  "blockDragging": {
+    "message": "滑鼠按鍵正被按住",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "blockEditingShort": {
+    "message": "編輯中",
+    "description": "Very short reason (1–2 words)."
+  },
+  "blockEditing": {
+    "message": "焦點位於文字欄位中。點選其他地方即可允許重新整理",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "blockSelectionShort": {
+    "message": "已選取文字",
+    "description": "Very short reason (1–2 words): text is selected."
+  },
+  "blockSelection": {
+    "message": "有文字處於選取狀態",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "blockMenuShort": {
+    "message": "選單開啟中",
+    "description": "Very short reason (1–2 words)."
+  },
+  "blockMenu": {
+    "message": "選單或對話方塊已開啟",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "noRefreshButton": {
+    "message": "這個頁面上沒有 Flow 重新整理按鈕",
+    "description": "Message."
+  },
+  "cmdPauseTab": {
+    "message": "暫停這個分頁的自動重新整理",
+    "description": "Command palette entry."
+  },
+  "cmdResumeTab": {
+    "message": "繼續這個分頁的自動重新整理",
+    "description": "Command palette entry."
+  },
+  "toastPaused": {
+    "message": "已暫停這個分頁的自動重新整理",
+    "description": "Message."
+  },
+  "toastResumed": {
+    "message": "已繼續自動重新整理",
+    "description": "Message."
+  },
+  "rowsChanged_one": {
+    "message": "$COUNT$ 列有變更",
+    "description": "Message after a refresh. Plural form \"one\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "rowsChanged_other": {
+    "message": "$COUNT$ 列有變更",
+    "description": "Message after a refresh. Plural form \"other\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "was": {
+    "message": "原值：",
+    "description": "Tooltip label before a cell's previous value."
+  },
+  "empty": {
+    "message": "（空白）",
+    "description": "Shown in place of an empty previous value."
+  },
+  "notifyNew": {
+    "message": "新增：$NAMES$",
+    "description": "Notification line. NAMES is a comma-separated list of new rows.",
+    "placeholders": {
+      "names": {
+        "content": "$1"
+      }
+    }
+  },
+  "notifyMore_one": {
+    "message": "另有 $COUNT$ 項",
+    "description": "Appended after a list of names. Plural form \"one\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "notifyMore_other": {
+    "message": "另有 $COUNT$ 項",
+    "description": "Appended after a list of names. Plural form \"other\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "notifyTitle_one": {
+    "message": "$PAGE$ 有 $COUNT$ 項更新",
+    "description": "Notification title. PAGE is a Flow page name such as \"Versions\". Plural form \"one\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "page": {
+        "content": "$2"
+      }
+    }
+  },
+  "notifyTitle_other": {
+    "message": "$PAGE$ 有 $COUNT$ 項更新",
+    "description": "Notification title. Plural form \"other\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "page": {
+        "content": "$2"
+      }
+    }
+  },
+  "notifyDefaultTitle": {
+    "message": "Flow 已更新",
+    "description": "Fallback notification title. \"Flow\" is a product name."
+  },
+  "cmdClearChanges": {
+    "message": "清除變更醒目標示",
+    "description": "Command palette entry."
+  },
+  "paletteLabel": {
+    "message": "Riptide 指令面板",
+    "description": "Accessible name of the palette dialog."
+  },
+  "palettePlaceholder": {
+    "message": "跳到…（例如「shot 1240」、名稱或指令）",
+    "description": "Placeholder in the palette search box. Keep “shot 1240” exactly as written: it is what the user types."
+  },
+  "groupGoTo": {
+    "message": "前往",
+    "description": "Result group heading."
+  },
+  "groupCommands": {
+    "message": "指令",
+    "description": "Result group heading."
+  },
+  "groupOnPage": {
+    "message": "這個頁面",
+    "description": "Result group heading."
+  },
+  "groupRecent": {
+    "message": "最近瀏覽",
+    "description": "Result group heading."
+  },
+  "groupProjects": {
+    "message": "專案",
+    "description": "Result group heading."
+  },
+  "groupSearch": {
+    "message": "搜尋",
+    "description": "Result group heading."
+  },
+  "openDetailPage": {
+    "message": "開啟詳細資料頁面",
+    "description": "Subtitle on a result that opens a record's page."
+  },
+  "pageNumber": {
+    "message": "頁面 $ID$",
+    "description": "A Flow page by number, e.g. \"Page 4521\".",
+    "placeholders": {
+      "id": {
+        "content": "$1"
+      }
+    }
+  },
+  "projectNumber": {
+    "message": "專案 $ID$",
+    "description": "A Flow project by number, e.g. \"Project 122\".",
+    "placeholders": {
+      "id": {
+        "content": "$1"
+      }
+    }
+  },
+  "searchFlowFor": {
+    "message": "在 Flow 中搜尋「$QUERY$」",
+    "description": "Last palette result: searches the whole Flow site. \"Flow\" is a product name.",
+    "placeholders": {
+      "query": {
+        "content": "$1"
+      }
+    }
+  },
+  "noSearchBox": {
+    "message": "找不到 Flow 的網站搜尋框",
+    "description": "Message."
+  },
+  "footMove": {
+    "message": "移動",
+    "description": "Palette footer hint after ↑ ↓ keys. Lowercase, one word."
+  },
+  "footOpen": {
+    "message": "開啟",
+    "description": "Palette footer hint after the Enter key. Lowercase, one word."
+  },
+  "footNewTab": {
+    "message": "新分頁",
+    "description": "Palette footer hint after ⌘ Enter. Lowercase."
+  },
+  "footClose": {
+    "message": "關閉",
+    "description": "Palette footer hint after the Esc key. Lowercase, one word."
+  },
+  "noMatches": {
+    "message": "沒有相符的結果",
+    "description": "Shown when the palette has no results."
+  },
+  "cmdOpenSettings": {
+    "message": "開啟 Riptide 設定",
+    "description": "Command palette entry."
+  },
+  "cmdClearRecent": {
+    "message": "清除最近瀏覽的頁面清單",
+    "description": "Command palette entry."
+  },
+  "toastRecentCleared": {
+    "message": "已清除最近瀏覽的頁面",
+    "description": "Message."
+  },
+  "cmdShowShortcuts": {
+    "message": "顯示鍵盤快速鍵",
+    "description": "Command palette entry."
+  },
+  "formatTsv": {
+    "message": "用於試算表",
+    "description": "Copy format, shown in parentheses after \"Copy 3 rows\". Tab-separated text that pastes into Excel or Google Sheets."
+  },
+  "formatCsv": {
+    "message": "CSV",
+    "description": "Copy format, shown in parentheses."
+  },
+  "formatMarkdown": {
+    "message": "Markdown 表格",
+    "description": "Copy format, shown in parentheses."
+  },
+  "formatIds": {
+    "message": "ID",
+    "description": "Copy format, shown in parentheses: record ID numbers."
+  },
+  "formatLinks": {
+    "message": "連結",
+    "description": "Copy format, shown in parentheses: page URLs."
+  },
+  "formatNamedLinks": {
+    "message": "名稱及連結，Markdown",
+    "description": "Copy format, shown in parentheses."
+  },
+  "cmdCopySelected_one": {
+    "message": "複製選取的 $COUNT$ 列（$FORMAT$）",
+    "description": "Command palette entry. FORMAT is one of the copy formats. Plural form \"one\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "format": {
+        "content": "$2"
+      }
+    }
+  },
+  "cmdCopySelected_other": {
+    "message": "複製選取的 $COUNT$ 列（$FORMAT$）",
+    "description": "Command palette entry. Plural form \"other\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "format": {
+        "content": "$2"
+      }
+    }
+  },
+  "cmdCopyAll": {
+    "message": "複製所有列（$FORMAT$）",
+    "description": "Command palette entry. FORMAT is one of the copy formats.",
+    "placeholders": {
+      "format": {
+        "content": "$1"
+      }
+    }
+  },
+  "copiedRows_one": {
+    "message": "已複製 $COUNT$ 列（$FORMAT$）",
+    "description": "Message. Plural form \"one\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "format": {
+        "content": "$2"
+      }
+    }
+  },
+  "copiedRows_other": {
+    "message": "已複製 $COUNT$ 列（$FORMAT$）",
+    "description": "Message. Plural form \"other\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "format": {
+        "content": "$2"
+      }
+    }
+  },
+  "copiedAllNote": {
+    "message": "未選取任何列，因此已複製所有列。",
+    "description": "Second line of the copy message."
+  },
+  "noRowsToCopy": {
+    "message": "這個頁面上沒有可複製的列",
+    "description": "Message."
+  },
+  "copyFailed": {
+    "message": "無法複製到剪貼簿",
+    "description": "Message."
+  },
+  "cellEmpty": {
+    "message": "這個儲存格是空的",
+    "description": "Message."
+  },
+  "copiedValue": {
+    "message": "已複製「$VALUE$」",
+    "description": "Message. VALUE is the copied text.",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "copiedLink": {
+    "message": "已複製 $NAME$ 的連結",
+    "description": "Message. NAME is a record name such as a shot or version.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "snippetCopiedInstead": {
+    "message": "目前沒有使用中的文字欄位，因此已改為複製片段",
+    "description": "Message."
+  },
+  "cmdInsertSnippet": {
+    "message": "插入片段：$SNIPPET$（$PREVIEW$）",
+    "description": "Command palette entry. SNIPPET is a short code like \";;ok\"; PREVIEW is the start of its text.",
+    "placeholders": {
+      "snippet": {
+        "content": "$1"
+      },
+      "preview": {
+        "content": "$2"
+      }
+    }
+  }
+}
