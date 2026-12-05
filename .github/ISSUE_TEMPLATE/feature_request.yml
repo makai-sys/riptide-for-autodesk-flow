@@ -1,0 +1,19 @@
+name: Feature idea
+description: Suggest something Riptide could do
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What's slow or annoying in Flow today?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help?
+  - type: textarea
+    id: who
+    attributes:
+      label: Who would use it, and how often?
+      placeholder: Coordinators, many times a day, on Versions and Playlists pages

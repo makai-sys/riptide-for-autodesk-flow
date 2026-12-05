@@ -1,0 +1,941 @@
+{
+  "extName": {
+    "message": "Riptide for Autodesk Flow Production Tracking",
+    "description": "Extension name: the product name \"Riptide\" and the Autodesk product it works with. Keep it exactly as written, in English, in every language. At most 45 characters."
+  },
+  "extShortName": {
+    "message": "Riptide",
+    "description": "Short extension name, at most 12 characters. Keep it as \"Riptide\"."
+  },
+  "extDescription": {
+    "message": "Autodesk Flow Production Tracking için resmi olmayan eklentiler: otomatik yenileme, değişiklik vurgulama, komut paleti ve dahası.",
+    "description": "Extension description in the browser and the Chrome Web Store. At most 132 characters. \"Autodesk Flow Production Tracking\" is a product name: keep it in English."
+  },
+  "freeExtensionBy": {
+    "message": "$COMPANY$ tarafından sunulan ücretsiz uzantı",
+    "description": "Credit under the extension name. COMPANY is the company name \"Makai Systems\" shown as a link with its logo; keep it untranslated.",
+    "placeholders": {
+      "company": {
+        "content": "$1"
+      }
+    }
+  },
+  "saved": {
+    "message": "Kaydedildi",
+    "description": "Brief confirmation shown after a setting is saved."
+  },
+  "saveFailed": {
+    "message": "Kaydedilemedi: $ERROR$",
+    "description": "Shown when saving settings fails. ERROR is the browser error message.",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "seconds": {
+    "message": "saniye",
+    "description": "Time unit, in a dropdown and after a number field."
+  },
+  "minutes": {
+    "message": "dakika",
+    "description": "Time unit, in a dropdown."
+  },
+  "examples": {
+    "message": "Örnekler:",
+    "description": "Label before a list of example rule buttons."
+  },
+  "language": {
+    "message": "Dil",
+    "description": "Label for the language picker on the settings page."
+  },
+  "languageAuto": {
+    "message": "Otomatik (tarayıcı dili)",
+    "description": "First option in the language picker: use the browser's language. The other options are each language's own name."
+  },
+  "featureAutoRefresh": {
+    "message": "Boştayken otomatik yenileme",
+    "description": "Feature name: automatically refreshes the page data once the user stops interacting."
+  },
+  "featureChanges": {
+    "message": "Değişiklik vurgulama",
+    "description": "Feature name: highlights grid cells that changed after a refresh."
+  },
+  "featureChangesDesc": {
+    "message": "Yenilemeden sonra değişen hücreleri renklendirir",
+    "description": "One-line feature description in the popup."
+  },
+  "featureNotify": {
+    "message": "Masaüstü bildirimleri",
+    "description": "Feature name."
+  },
+  "featureNotifyDesc": {
+    "message": "Yenileme değişiklik bulduğunda bildirim gönderir",
+    "description": "One-line feature description in the popup."
+  },
+  "featurePalette": {
+    "message": "Komut paleti",
+    "description": "Feature name: a search box opened with a keyboard shortcut, like in code editors."
+  },
+  "featurePaletteDesc": {
+    "message": "Bir kısayolla her yere hızlıca gidin",
+    "description": "One-line feature description in the popup."
+  },
+  "featureCopy": {
+    "message": "Kopyalama yardımcıları",
+    "description": "Feature name: tools for copying grid rows to the clipboard."
+  },
+  "featureCopyDesc": {
+    "message": "Satırları elektronik tablo, CSV veya Markdown olarak kopyalar",
+    "description": "One-line feature description in the popup."
+  },
+  "featureShortcuts": {
+    "message": "Klavye kısayolları",
+    "description": "Feature name."
+  },
+  "featureShortcutsDesc": {
+    "message": "Tablo sayfalarında J/K, X, O, R, / ve ?",
+    "description": "One-line feature description in the popup. Keep the key letters as they are."
+  },
+  "featureRowRules": {
+    "message": "Satır vurgulama kuralları",
+    "description": "Feature name: colour grid rows that match user-defined rules."
+  },
+  "featureRowRulesDesc": {
+    "message": "Kurallarınıza uyan satırları renklendirir",
+    "description": "One-line feature description in the popup."
+  },
+  "featureThumbZoom": {
+    "message": "Küçük resim önizleme",
+    "description": "Feature name: shows a larger image when hovering a thumbnail."
+  },
+  "featureThumbZoomDesc": {
+    "message": "Üzerine gelince küçük resmi büyütür",
+    "description": "One-line feature description in the popup."
+  },
+  "featureSnippets": {
+    "message": "Not şablonları",
+    "description": "Feature name: short codes that expand into saved text."
+  },
+  "featureSnippetsDesc": {
+    "message": "Kısa kodları metne dönüştürür",
+    "description": "One-line feature description in the popup."
+  },
+  "autoRefreshToggleTitle": {
+    "message": "Tüm Flow sekmelerinde otomatik yenilemeyi aç veya kapat",
+    "description": "Tooltip on the auto-refresh on/off switch. \"Flow\" is a product name."
+  },
+  "refreshEvery": {
+    "message": "Yenileme aralığı:",
+    "description": "Label before a number and a time unit, e.g. \"Refresh every [2] [minutes]\"."
+  },
+  "intervalUnit": {
+    "message": "Aralık birimi",
+    "description": "Accessible label for the seconds/minutes dropdown."
+  },
+  "idleFor": {
+    "message": "Boşta kalma süresi:",
+    "description": "Label before a number of seconds, e.g. \"Once I've been idle for [20] seconds\"."
+  },
+  "refreshHidden": {
+    "message": "Arka plandaki sekmeleri de yenile",
+    "description": "Checkbox label."
+  },
+  "features": {
+    "message": "Özellikler",
+    "description": "Heading above the list of feature switches."
+  },
+  "allSettings": {
+    "message": "Tüm ayarlar",
+    "description": "Button that opens the full settings page."
+  },
+  "paletteHint": {
+    "message": "Flow'da $KEY$ kısayolunu kullanın",
+    "description": "Hint in the popup footer. KEY is a keyboard shortcut such as ⌘K. \"Flow\" is a product name.",
+    "placeholders": {
+      "key": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsTitle": {
+    "message": "Riptide ayarları",
+    "description": "Title of the settings page (browser tab)."
+  },
+  "autoRefreshDesc": {
+    "message": "Aralık dolduğunda ve siz boştayken Flow'un kendi yenileme düğmesine tıklar (sayfa yeniden yüklenmez). Fareyi hareket ettirirken, kaydırırken veya yazarken, bir alan odaktayken, metin seçiliyken ya da bir menü açıkken bekler.",
+    "description": "Description of the auto-refresh feature on the settings page."
+  },
+  "refreshHiddenNotify": {
+    "message": "Arka plandaki sekmeleri de yenile (masaüstü bildirimleri açıkken her zaman açık)",
+    "description": "Checkbox label on the settings page. Background tabs always refresh while desktop notifications are on."
+  },
+  "showPill": {
+    "message": "Geri sayımı Flow'un yenileme düğmesinin yanında göster",
+    "description": "Checkbox label."
+  },
+  "changesDesc": {
+    "message": "Her yenilemeden sonra değişen hücreler renklendirilir (eski değeri görmek için üzerine gelin) ve yeni satırlara yeşil bir kenar eklenir.",
+    "description": "Feature description on the settings page."
+  },
+  "titleBadge": {
+    "message": "Görülmemiş değişiklik sayısını sekme başlığında göster, ör. “(3) Versiyonlar”",
+    "description": "Checkbox label. \"Versions\" is the name of a Flow page; translate it as a page title would be."
+  },
+  "clearOnHover": {
+    "message": "Vurgulanan bir satırın üzerine gelince satır görüldü olarak işaretlenir",
+    "description": "Checkbox label."
+  },
+  "notifyDesc": {
+    "message": "Yenileme değişiklik bulduğunda sistem bildirimi alın. Sekmeye gitmek için bildirime tıklayın. Bildirimler açıkken arka plandaki sekmeler de yenilenmeye devam eder.",
+    "description": "Feature description on the settings page."
+  },
+  "onStatus": {
+    "message": "Bir durum değiştiğinde",
+    "description": "Checkbox label: notify when a status field changes."
+  },
+  "onNewRows": {
+    "message": "Yeni satırlar göründüğünde",
+    "description": "Checkbox label."
+  },
+  "onAnyChange": {
+    "message": "Başka herhangi bir alan değiştiğinde",
+    "description": "Checkbox label."
+  },
+  "onlyWhenAway": {
+    "message": "Yalnızca sekmeye bakmadığımda",
+    "description": "Checkbox label."
+  },
+  "testNotify": {
+    "message": "Test bildirimi gönder",
+    "description": "Button on the settings page and command palette entry: shows a sample desktop notification."
+  },
+  "testNotifyTitle": {
+    "message": "Riptide bildirimleri çalışıyor",
+    "description": "Title of the sample desktop notification. \"Riptide\" is the product name."
+  },
+  "testNotifyBody": {
+    "message": "Yenileme değişiklik bulduğunda bunun gibi bildirimler alırsınız.",
+    "description": "Text of the sample desktop notification."
+  },
+  "testNotifySent": {
+    "message": "Gönderildi. Bildirim görünmediyse sistem ayarlarından tarayıcınızın bildirimlerine izin verin.",
+    "description": "Shown after sending the sample notification, in case the operating system blocks it."
+  },
+  "paletteDesc": {
+    "message": "Her yere hızlıca gidin: “shot 1240” veya “v 7290”, sayfadaki bir satırın adını, son ziyaret edilen bir sayfayı, bir projeyi ya da bir komutu yazın. Son seçenek tüm sitede arama yapar.",
+    "description": "Feature description. Keep “shot 1240” and “v 7290” exactly as written: they are what the user types."
+  },
+  "shortcut": {
+    "message": "Kısayol",
+    "description": "Label for the keyboard shortcut dropdown."
+  },
+  "copyDescHtml": {
+    "message": "Paletten seçili satırları (veya tüm satırları) elektronik tablolar için, CSV olarak, Markdown tablosu olarak ya da ID veya bağlantı olarak kopyalayın. Kısayol: <kbd>⇧</kbd><kbd>C</kbd> elektronik tablolar için kopyalar.",
+    "description": "Feature description. Contains HTML: keep the <kbd> tags and their contents unchanged."
+  },
+  "altClickCell": {
+    "message": "Bir hücreye $KEY$ ile tıklayınca değerini kopyala",
+    "description": "Checkbox label. KEY is \"Option\" on Mac or \"Alt\" elsewhere.",
+    "placeholders": {
+      "key": {
+        "content": "$1"
+      }
+    }
+  },
+  "includeHeader": {
+    "message": "Satırları kopyalarken sütun adlarını ekle",
+    "description": "Checkbox label."
+  },
+  "shortcutsDesc": {
+    "message": "Tablo sayfalarında tek tuşlu kısayollar. Bir alana yazarken devre dışıdır.",
+    "description": "Feature description."
+  },
+  "rowRulesDesc": {
+    "message": "Bir kurala uyan satırları (veya tek tek hücreleri) renklendirin. Sütun, tablo başlığında görünen addır, ör. “Status” veya “Artist”. Durum değerleri ada veya koda göre eşleşir (“Pending Review” veya “rev”). İlk eşleşen kural geçerli olur. Bu renkler yalnızca sizin tarayıcınızda görünür.",
+    "description": "Feature description. Keep “Status”, “Artist”, “Pending Review” and “rev” in English: they are Flow column names and values."
+  },
+  "addRule": {
+    "message": "Kural ekle",
+    "description": "Button."
+  },
+  "presetMine": {
+    "message": "Bana atananlar",
+    "description": "Example rule button."
+  },
+  "presetReview": {
+    "message": "İnceleme bekleyenler",
+    "description": "Example rule button."
+  },
+  "presetNoDesc": {
+    "message": "Açıklaması olmayanlar",
+    "description": "Example rule button."
+  },
+  "myNameLabel": {
+    "message": "Flow'daki adım (“benim” için)",
+    "description": "Label for a text field. The quoted text must match the translation of \"ruleOp_is_me\"."
+  },
+  "myNamePlaceholder": {
+    "message": "Otomatik algılanır",
+    "description": "Placeholder in the name field."
+  },
+  "myNameDetected": {
+    "message": "Algılanan: $NAME$",
+    "description": "Placeholder in the name field. NAME is a person's name.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "noRules": {
+    "message": "Henüz kural yok.",
+    "description": "Shown when the user has no highlighting rules."
+  },
+  "ruleToggle": {
+    "message": "Kuralı aç/kapat",
+    "description": "Tooltip on the checkbox that enables a rule."
+  },
+  "ruleColumnPlaceholder": {
+    "message": "Sütun, ör. Status",
+    "description": "Placeholder. Keep \"Status\" in English: it is a Flow column name."
+  },
+  "ruleValuePlaceholder": {
+    "message": "Değer",
+    "description": "Placeholder."
+  },
+  "ruleColour": {
+    "message": "Renk",
+    "description": "Tooltip on the colour picker."
+  },
+  "scopeRow": {
+    "message": "tüm satır",
+    "description": "Dropdown option: the rule colours the whole row. Lowercase, continues the rule sentence."
+  },
+  "scopeCell": {
+    "message": "yalnızca hücre",
+    "description": "Dropdown option: the rule colours only the matching cell. Lowercase, continues the rule sentence."
+  },
+  "moveUp": {
+    "message": "Yukarı taşı",
+    "description": "Tooltip."
+  },
+  "moveDown": {
+    "message": "Aşağı taşı",
+    "description": "Tooltip."
+  },
+  "deleteRule": {
+    "message": "Kuralı sil",
+    "description": "Tooltip."
+  },
+  "ruleOp_is": {
+    "message": "eşittir",
+    "description": "Rule comparison, e.g. Status [is] rev. Lowercase."
+  },
+  "ruleOp_is_not": {
+    "message": "eşit değildir",
+    "description": "Rule comparison. Lowercase."
+  },
+  "ruleOp_contains": {
+    "message": "içerir",
+    "description": "Rule comparison. Lowercase."
+  },
+  "ruleOp_not_contains": {
+    "message": "içermez",
+    "description": "Rule comparison. Lowercase."
+  },
+  "ruleOp_empty": {
+    "message": "boş",
+    "description": "Rule comparison. Lowercase."
+  },
+  "ruleOp_not_empty": {
+    "message": "boş değil",
+    "description": "Rule comparison. Lowercase."
+  },
+  "ruleOp_is_me": {
+    "message": "benim",
+    "description": "Rule comparison: the cell names the current user, e.g. Artist [is me]. Lowercase."
+  },
+  "thumbZoomTitle": {
+    "message": "Üzerine gelince küçük resim önizleme",
+    "description": "Section heading on the settings page."
+  },
+  "thumbZoomDesc": {
+    "message": "Büyütmek için bir küçük resmin üzerine gelin. Flow'da tam çözünürlüklü görüntü varsa onu gösterir.",
+    "description": "Feature description."
+  },
+  "previewWidth": {
+    "message": "Önizleme genişliği",
+    "description": "Label for a number in pixels."
+  },
+  "hoverDelay": {
+    "message": "Üzerine gelme gecikmesi",
+    "description": "Label for a number in milliseconds."
+  },
+  "snippetsDescHtml": {
+    "message": "Herhangi bir Flow metin alanına tetikleyiciyi ve bir anahtar yazın, ör. <code id=\"triggerExample\">;;ok</code>; yazdığınız şablon metniyle değiştirilir. Komut paletinden de şablon ekleyebilirsiniz. Yer tutucular: <code>{date}</code>, <code>{time}</code>, <code>{me}</code>.",
+    "description": "Feature description. Contains HTML: keep every tag, the id attribute, and the text inside <code> unchanged."
+  },
+  "trigger": {
+    "message": "Tetikleyici",
+    "description": "Label for the characters that start a snippet, such as \";;\"."
+  },
+  "snippetKeyPlaceholder": {
+    "message": "anahtar",
+    "description": "Placeholder for a snippet's short code. Lowercase, one word."
+  },
+  "snippetTextPlaceholder": {
+    "message": "Şablon metni",
+    "description": "Placeholder."
+  },
+  "deleteSnippet": {
+    "message": "Şablonu sil",
+    "description": "Tooltip."
+  },
+  "addSnippet": {
+    "message": "Şablon ekle",
+    "description": "Button."
+  },
+  "snippetDefaultOk": {
+    "message": "Onaylandı, teşekkürler!",
+    "description": "Default text for the \";;ok\" snippet, used in review notes."
+  },
+  "snippetDefaultNotes": {
+    "message": "Genel olarak iyi görünüyor. Birkaç not:\n- \n- ",
+    "description": "Default text for the \";;notes\" snippet. Keep the line breaks and the \"- \" bullets."
+  },
+  "snippetDefaultWip": {
+    "message": "WIP geri bildirimi ({date}):\n- ",
+    "description": "Default text for the \";;wip\" snippet. WIP means work in progress. Keep {date} exactly as written, and the line break and \"- \" bullet."
+  },
+  "helpMoveCursor": {
+    "message": "Satır imlecini aşağı / yukarı taşı",
+    "description": "Shortcut description for J / K."
+  },
+  "helpSelect": {
+    "message": "İmleçteki satırı seç veya seçimi kaldır",
+    "description": "Shortcut description for X."
+  },
+  "helpOpen": {
+    "message": "İmleçteki satırı aç (⇧ ile yeni sekmede açılır)",
+    "description": "Shortcut description for O or Enter. ⇧ is the Shift key symbol: keep it."
+  },
+  "helpCopyLink": {
+    "message": "İmleçteki satırın bağlantısını kopyala",
+    "description": "Shortcut description for Y."
+  },
+  "helpCopyRows": {
+    "message": "Seçili satırları elektronik tablolar için kopyala",
+    "description": "Shortcut description for Shift+C."
+  },
+  "helpRefresh": {
+    "message": "Sayfa verilerini yenile",
+    "description": "Shortcut description for R, and a command palette entry."
+  },
+  "helpSearch": {
+    "message": "Sayfanın arama kutusuna odaklan",
+    "description": "Shortcut description for /."
+  },
+  "helpShowAll": {
+    "message": "Tüm kısayolları göster",
+    "description": "Shortcut description for ? on the settings page."
+  },
+  "helpShowList": {
+    "message": "Bu listeyi göster",
+    "description": "Shortcut description for ?, shown inside the shortcut list itself."
+  },
+  "helpClearCursor": {
+    "message": "Satır imlecini kaldır",
+    "description": "Shortcut description for Esc."
+  },
+  "helpCopyCell": {
+    "message": "Tek bir hücreyi kopyala",
+    "description": "Shortcut description for Alt-click."
+  },
+  "keyClick": {
+    "message": "$KEY$ + tıklama",
+    "description": "A key held while clicking, e.g. \"⌥ click\" or \"Alt click\".",
+    "placeholders": {
+      "key": {
+        "content": "$1"
+      }
+    }
+  },
+  "helpTitle": {
+    "message": "Riptide kısayolları",
+    "description": "Heading of the keyboard shortcut overlay."
+  },
+  "helpFooter": {
+    "message": "Bir alana yazarken kısayollar devre dışıdır. Kapatmak için herhangi bir tuşa basın.",
+    "description": "Footer of the keyboard shortcut overlay."
+  },
+  "pillPaused": {
+    "message": "↻ duraklatıldı",
+    "description": "Very short status label. Keep the ↻ symbol."
+  },
+  "pillRefreshed": {
+    "message": "↻ yenilendi",
+    "description": "Very short status label. Keep the ↻ symbol."
+  },
+  "pillWaiting": {
+    "message": "↻ bekliyor · $REASON$",
+    "description": "Very short status label. REASON is one of the short block reasons. Keep the ↻ symbol.",
+    "placeholders": {
+      "reason": {
+        "content": "$1"
+      }
+    }
+  },
+  "pillTitlePause": {
+    "message": "Riptide otomatik yenileme: $STATE$\nBu sekmede duraklatmak için tıklayın.",
+    "description": "Tooltip. STATE is a sentence about the current state. Keep the line break.",
+    "placeholders": {
+      "state": {
+        "content": "$1"
+      }
+    }
+  },
+  "pillTitleResume": {
+    "message": "Riptide otomatik yenileme: $STATE$\nBu sekmede sürdürmek için tıklayın.",
+    "description": "Tooltip. STATE is a sentence about the current state. Keep the line break.",
+    "placeholders": {
+      "state": {
+        "content": "$1"
+      }
+    }
+  },
+  "statePaused": {
+    "message": "Bu sekmede duraklatıldı",
+    "description": "Auto-refresh state."
+  },
+  "stateJustRefreshed": {
+    "message": "Az önce yenilendi",
+    "description": "Auto-refresh state."
+  },
+  "stateNext": {
+    "message": "Sonraki yenileme $TIME$ sonra (boştayken)",
+    "description": "Auto-refresh state. TIME is like \"1:30\" or \"45s\".",
+    "placeholders": {
+      "time": {
+        "content": "$1"
+      }
+    }
+  },
+  "stateDue": {
+    "message": "Yenileme zamanı geldi. Bekleme nedeni: $REASON$",
+    "description": "Auto-refresh state. REASON is one of the long block reasons.",
+    "placeholders": {
+      "reason": {
+        "content": "$1"
+      }
+    }
+  },
+  "blockNoButtonShort": {
+    "message": "düğme yok",
+    "description": "Very short reason (1–2 words) auto-refresh is waiting."
+  },
+  "blockNoButton": {
+    "message": "Flow'un yenileme düğmesi bu sayfada yok",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "blockBusyShort": {
+    "message": "meşgul",
+    "description": "Very short reason (1–2 words)."
+  },
+  "blockBusy": {
+    "message": "Flow meşgul (yenileme düğmesi devre dışı)",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "blockHiddenShort": {
+    "message": "sekme gizli",
+    "description": "Very short reason (1–2 words)."
+  },
+  "blockHidden": {
+    "message": "Sekme arka planda",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "blockActiveShort": {
+    "message": "etkin",
+    "description": "Very short reason (1–2 words): the user is active."
+  },
+  "blockActive": {
+    "message": "Etkinsiniz. $SECONDS$ sn hareketsizlikten sonra yenilenecek",
+    "description": "Reason auto-refresh is waiting. SECONDS is a number; \"s\" is the abbreviation for seconds.",
+    "placeholders": {
+      "seconds": {
+        "content": "$1"
+      }
+    }
+  },
+  "blockDraggingShort": {
+    "message": "sürükleme",
+    "description": "Very short reason (1–2 words)."
+  },
+  "blockDragging": {
+    "message": "Bir fare düğmesi basılı tutuluyor",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "blockEditingShort": {
+    "message": "düzenleme",
+    "description": "Very short reason (1–2 words)."
+  },
+  "blockEditing": {
+    "message": "Bir metin alanı odakta. Yenilemeye izin vermek için başka bir yere tıklayın",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "blockSelectionShort": {
+    "message": "seçim",
+    "description": "Very short reason (1–2 words): text is selected."
+  },
+  "blockSelection": {
+    "message": "Metin seçili",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "blockMenuShort": {
+    "message": "menü açık",
+    "description": "Very short reason (1–2 words)."
+  },
+  "blockMenu": {
+    "message": "Bir menü veya iletişim kutusu açık",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "noRefreshButton": {
+    "message": "Bu sayfada Flow yenileme düğmesi yok",
+    "description": "Message."
+  },
+  "cmdPauseTab": {
+    "message": "Bu sekmede otomatik yenilemeyi duraklat",
+    "description": "Command palette entry."
+  },
+  "cmdResumeTab": {
+    "message": "Bu sekmede otomatik yenilemeyi sürdür",
+    "description": "Command palette entry."
+  },
+  "toastPaused": {
+    "message": "Bu sekmede otomatik yenileme duraklatıldı",
+    "description": "Message."
+  },
+  "toastResumed": {
+    "message": "Otomatik yenileme sürdürüldü",
+    "description": "Message."
+  },
+  "rowsChanged_one": {
+    "message": "$COUNT$ satır değişti",
+    "description": "Message after a refresh. Plural form \"one\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "rowsChanged_other": {
+    "message": "$COUNT$ satır değişti",
+    "description": "Message after a refresh. Plural form \"other\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "was": {
+    "message": "Önceki:",
+    "description": "Tooltip label before a cell's previous value."
+  },
+  "empty": {
+    "message": "(boş)",
+    "description": "Shown in place of an empty previous value."
+  },
+  "notifyNew": {
+    "message": "Yeni: $NAMES$",
+    "description": "Notification line. NAMES is a comma-separated list of new rows.",
+    "placeholders": {
+      "names": {
+        "content": "$1"
+      }
+    }
+  },
+  "notifyMore_one": {
+    "message": "+$COUNT$ tane daha",
+    "description": "Appended after a list of names. Plural form \"one\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "notifyMore_other": {
+    "message": "+$COUNT$ tane daha",
+    "description": "Appended after a list of names. Plural form \"other\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "notifyTitle_one": {
+    "message": "$PAGE$: $COUNT$ güncelleme",
+    "description": "Notification title. PAGE is a Flow page name such as \"Versions\". Plural form \"one\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "page": {
+        "content": "$2"
+      }
+    }
+  },
+  "notifyTitle_other": {
+    "message": "$PAGE$: $COUNT$ güncelleme",
+    "description": "Notification title. Plural form \"other\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "page": {
+        "content": "$2"
+      }
+    }
+  },
+  "notifyDefaultTitle": {
+    "message": "Flow güncellendi",
+    "description": "Fallback notification title. \"Flow\" is a product name."
+  },
+  "cmdClearChanges": {
+    "message": "Değişiklik vurgularını temizle",
+    "description": "Command palette entry."
+  },
+  "paletteLabel": {
+    "message": "Riptide komut paleti",
+    "description": "Accessible name of the palette dialog."
+  },
+  "palettePlaceholder": {
+    "message": "Git… (ör. “shot 1240”, bir ad veya bir komut)",
+    "description": "Placeholder in the palette search box. Keep “shot 1240” exactly as written: it is what the user types."
+  },
+  "groupGoTo": {
+    "message": "Git",
+    "description": "Result group heading."
+  },
+  "groupCommands": {
+    "message": "Komutlar",
+    "description": "Result group heading."
+  },
+  "groupOnPage": {
+    "message": "Bu sayfada",
+    "description": "Result group heading."
+  },
+  "groupRecent": {
+    "message": "Son ziyaret edilenler",
+    "description": "Result group heading."
+  },
+  "groupProjects": {
+    "message": "Projeler",
+    "description": "Result group heading."
+  },
+  "groupSearch": {
+    "message": "Arama",
+    "description": "Result group heading."
+  },
+  "openDetailPage": {
+    "message": "Ayrıntı sayfasını aç",
+    "description": "Subtitle on a result that opens a record's page."
+  },
+  "pageNumber": {
+    "message": "Sayfa $ID$",
+    "description": "A Flow page by number, e.g. \"Page 4521\".",
+    "placeholders": {
+      "id": {
+        "content": "$1"
+      }
+    }
+  },
+  "projectNumber": {
+    "message": "Proje $ID$",
+    "description": "A Flow project by number, e.g. \"Project 122\".",
+    "placeholders": {
+      "id": {
+        "content": "$1"
+      }
+    }
+  },
+  "searchFlowFor": {
+    "message": "Flow'da “$QUERY$” ara",
+    "description": "Last palette result: searches the whole Flow site. \"Flow\" is a product name.",
+    "placeholders": {
+      "query": {
+        "content": "$1"
+      }
+    }
+  },
+  "noSearchBox": {
+    "message": "Flow'un site arama kutusu bulunamadı",
+    "description": "Message."
+  },
+  "footMove": {
+    "message": "gezin",
+    "description": "Palette footer hint after ↑ ↓ keys. Lowercase, one word."
+  },
+  "footOpen": {
+    "message": "aç",
+    "description": "Palette footer hint after the Enter key. Lowercase, one word."
+  },
+  "footNewTab": {
+    "message": "yeni sekme",
+    "description": "Palette footer hint after ⌘ Enter. Lowercase."
+  },
+  "footClose": {
+    "message": "kapat",
+    "description": "Palette footer hint after the Esc key. Lowercase, one word."
+  },
+  "noMatches": {
+    "message": "Eşleşme yok",
+    "description": "Shown when the palette has no results."
+  },
+  "cmdOpenSettings": {
+    "message": "Riptide ayarlarını aç",
+    "description": "Command palette entry."
+  },
+  "cmdClearRecent": {
+    "message": "Son ziyaret edilen sayfalar listesini temizle",
+    "description": "Command palette entry."
+  },
+  "toastRecentCleared": {
+    "message": "Son ziyaret edilen sayfalar temizlendi",
+    "description": "Message."
+  },
+  "cmdShowShortcuts": {
+    "message": "Klavye kısayollarını göster",
+    "description": "Command palette entry."
+  },
+  "formatTsv": {
+    "message": "elektronik tablolar için",
+    "description": "Copy format, shown in parentheses after \"Copy 3 rows\". Tab-separated text that pastes into Excel or Google Sheets."
+  },
+  "formatCsv": {
+    "message": "CSV",
+    "description": "Copy format, shown in parentheses."
+  },
+  "formatMarkdown": {
+    "message": "Markdown tablosu",
+    "description": "Copy format, shown in parentheses."
+  },
+  "formatIds": {
+    "message": "ID'ler",
+    "description": "Copy format, shown in parentheses: record ID numbers."
+  },
+  "formatLinks": {
+    "message": "bağlantılar",
+    "description": "Copy format, shown in parentheses: page URLs."
+  },
+  "formatNamedLinks": {
+    "message": "bağlantılı adlar, Markdown",
+    "description": "Copy format, shown in parentheses."
+  },
+  "cmdCopySelected_one": {
+    "message": "$COUNT$ seçili satırı kopyala ($FORMAT$)",
+    "description": "Command palette entry. FORMAT is one of the copy formats. Plural form \"one\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "format": {
+        "content": "$2"
+      }
+    }
+  },
+  "cmdCopySelected_other": {
+    "message": "$COUNT$ seçili satırı kopyala ($FORMAT$)",
+    "description": "Command palette entry. Plural form \"other\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "format": {
+        "content": "$2"
+      }
+    }
+  },
+  "cmdCopyAll": {
+    "message": "Tüm satırları kopyala ($FORMAT$)",
+    "description": "Command palette entry. FORMAT is one of the copy formats.",
+    "placeholders": {
+      "format": {
+        "content": "$1"
+      }
+    }
+  },
+  "copiedRows_one": {
+    "message": "$COUNT$ satır kopyalandı ($FORMAT$)",
+    "description": "Message. Plural form \"one\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "format": {
+        "content": "$2"
+      }
+    }
+  },
+  "copiedRows_other": {
+    "message": "$COUNT$ satır kopyalandı ($FORMAT$)",
+    "description": "Message. Plural form \"other\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "format": {
+        "content": "$2"
+      }
+    }
+  },
+  "copiedAllNote": {
+    "message": "Hiçbir şey seçili değildi, bu yüzden tüm satırlar kopyalandı.",
+    "description": "Second line of the copy message."
+  },
+  "noRowsToCopy": {
+    "message": "Bu sayfada kopyalanacak satır yok",
+    "description": "Message."
+  },
+  "copyFailed": {
+    "message": "Panoya kopyalanamadı",
+    "description": "Message."
+  },
+  "cellEmpty": {
+    "message": "Bu hücre boş",
+    "description": "Message."
+  },
+  "copiedValue": {
+    "message": "“$VALUE$” kopyalandı",
+    "description": "Message. VALUE is the copied text.",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "copiedLink": {
+    "message": "$NAME$ için bağlantı kopyalandı",
+    "description": "Message. NAME is a record name such as a shot or version.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "snippetCopiedInstead": {
+    "message": "Etkin bir metin alanı yoktu, bu yüzden şablon panoya kopyalandı",
+    "description": "Message."
+  },
+  "cmdInsertSnippet": {
+    "message": "Şablon ekle: $SNIPPET$ ($PREVIEW$)",
+    "description": "Command palette entry. SNIPPET is a short code like \";;ok\"; PREVIEW is the start of its text.",
+    "placeholders": {
+      "snippet": {
+        "content": "$1"
+      },
+      "preview": {
+        "content": "$2"
+      }
+    }
+  }
+}
