@@ -1,0 +1,941 @@
+{
+  "extName": {
+    "message": "Riptide for Autodesk Flow Production Tracking",
+    "description": "Extension name: the product name \"Riptide\" and the Autodesk product it works with. Keep it exactly as written, in English, in every language. At most 45 characters."
+  },
+  "extShortName": {
+    "message": "Riptide",
+    "description": "Short extension name, at most 12 characters. Keep it as \"Riptide\"."
+  },
+  "extDescription": {
+    "message": "Unofficial add-ons for Autodesk Flow Production Tracking: idle auto-refresh, change highlights, a command palette, and more.",
+    "description": "Extension description in the browser and the Chrome Web Store. At most 132 characters. \"Autodesk Flow Production Tracking\" is a product name: keep it in English."
+  },
+  "freeExtensionBy": {
+    "message": "Free extension by $COMPANY$",
+    "description": "Credit under the extension name. COMPANY is the company name \"Makai Systems\" shown as a link with its logo; keep it untranslated.",
+    "placeholders": {
+      "company": {
+        "content": "$1"
+      }
+    }
+  },
+  "saved": {
+    "message": "Saved",
+    "description": "Brief confirmation shown after a setting is saved."
+  },
+  "saveFailed": {
+    "message": "Couldn't save: $ERROR$",
+    "description": "Shown when saving settings fails. ERROR is the browser error message.",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "seconds": {
+    "message": "seconds",
+    "description": "Time unit, in a dropdown and after a number field."
+  },
+  "minutes": {
+    "message": "minutes",
+    "description": "Time unit, in a dropdown."
+  },
+  "examples": {
+    "message": "Examples:",
+    "description": "Label before a list of example rule buttons."
+  },
+  "language": {
+    "message": "Language",
+    "description": "Label for the language picker on the settings page."
+  },
+  "languageAuto": {
+    "message": "Automatic (browser language)",
+    "description": "First option in the language picker: use the browser's language. The other options are each language's own name."
+  },
+  "featureAutoRefresh": {
+    "message": "Auto-refresh when idle",
+    "description": "Feature name: automatically refreshes the page data once the user stops interacting."
+  },
+  "featureChanges": {
+    "message": "Change highlights",
+    "description": "Feature name: highlights grid cells that changed after a refresh."
+  },
+  "featureChangesDesc": {
+    "message": "Tint cells that changed after a refresh",
+    "description": "One-line feature description in the popup."
+  },
+  "featureNotify": {
+    "message": "Desktop notifications",
+    "description": "Feature name."
+  },
+  "featureNotifyDesc": {
+    "message": "Notify when a refresh finds changes",
+    "description": "One-line feature description in the popup."
+  },
+  "featurePalette": {
+    "message": "Command palette",
+    "description": "Feature name: a search box opened with a keyboard shortcut, like in code editors."
+  },
+  "featurePaletteDesc": {
+    "message": "Jump to anything with a shortcut",
+    "description": "One-line feature description in the popup."
+  },
+  "featureCopy": {
+    "message": "Copy helpers",
+    "description": "Feature name: tools for copying grid rows to the clipboard."
+  },
+  "featureCopyDesc": {
+    "message": "Copy rows for spreadsheets, CSV, Markdown",
+    "description": "One-line feature description in the popup."
+  },
+  "featureShortcuts": {
+    "message": "Keyboard shortcuts",
+    "description": "Feature name."
+  },
+  "featureShortcutsDesc": {
+    "message": "J/K, X, O, R, / and ? on grid pages",
+    "description": "One-line feature description in the popup. Keep the key letters as they are."
+  },
+  "featureRowRules": {
+    "message": "Row highlighting rules",
+    "description": "Feature name: colour grid rows that match user-defined rules."
+  },
+  "featureRowRulesDesc": {
+    "message": "Colour rows that match your rules",
+    "description": "One-line feature description in the popup."
+  },
+  "featureThumbZoom": {
+    "message": "Thumbnail preview",
+    "description": "Feature name: shows a larger image when hovering a thumbnail."
+  },
+  "featureThumbZoomDesc": {
+    "message": "Hover a thumbnail to see it bigger",
+    "description": "One-line feature description in the popup."
+  },
+  "featureSnippets": {
+    "message": "Note snippets",
+    "description": "Feature name: short codes that expand into saved text."
+  },
+  "featureSnippetsDesc": {
+    "message": "Expand short codes into text",
+    "description": "One-line feature description in the popup."
+  },
+  "autoRefreshToggleTitle": {
+    "message": "Turn auto-refresh on or off in every Flow tab",
+    "description": "Tooltip on the auto-refresh on/off switch. \"Flow\" is a product name."
+  },
+  "refreshEvery": {
+    "message": "Refresh every",
+    "description": "Label before a number and a time unit, e.g. \"Refresh every [2] [minutes]\"."
+  },
+  "intervalUnit": {
+    "message": "Interval unit",
+    "description": "Accessible label for the seconds/minutes dropdown."
+  },
+  "idleFor": {
+    "message": "Once I've been idle for",
+    "description": "Label before a number of seconds, e.g. \"Once I've been idle for [20] seconds\"."
+  },
+  "refreshHidden": {
+    "message": "Also refresh tabs in the background",
+    "description": "Checkbox label."
+  },
+  "features": {
+    "message": "Features",
+    "description": "Heading above the list of feature switches."
+  },
+  "allSettings": {
+    "message": "All settings",
+    "description": "Button that opens the full settings page."
+  },
+  "paletteHint": {
+    "message": "Press $KEY$ in Flow",
+    "description": "Hint in the popup footer. KEY is a keyboard shortcut such as ⌘K. \"Flow\" is a product name.",
+    "placeholders": {
+      "key": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsTitle": {
+    "message": "Riptide settings",
+    "description": "Title of the settings page (browser tab)."
+  },
+  "autoRefreshDesc": {
+    "message": "Clicks Flow's own refresh button (the page isn't reloaded) once the interval has passed and you've been idle. It waits while you move the mouse, scroll, type, have a field focused, have text selected, or have a menu open.",
+    "description": "Description of the auto-refresh feature on the settings page."
+  },
+  "refreshHiddenNotify": {
+    "message": "Also refresh tabs in the background (always on while desktop notifications are on)",
+    "description": "Checkbox label on the settings page. Background tabs always refresh while desktop notifications are on."
+  },
+  "showPill": {
+    "message": "Show the countdown next to Flow's refresh button",
+    "description": "Checkbox label."
+  },
+  "changesDesc": {
+    "message": "After each refresh, changed cells are tinted (hover one to see its old value) and new rows get a green edge.",
+    "description": "Feature description on the settings page."
+  },
+  "titleBadge": {
+    "message": "Show the number of unseen changes in the tab title, e.g. “(3) Versions”",
+    "description": "Checkbox label. \"Versions\" is the name of a Flow page; translate it as a page title would be."
+  },
+  "clearOnHover": {
+    "message": "Hovering a highlighted row marks it as seen",
+    "description": "Checkbox label."
+  },
+  "notifyDesc": {
+    "message": "Get a system notification when a refresh finds changes. Click it to jump to the tab. While notifications are on, tabs in the background keep refreshing too.",
+    "description": "Feature description on the settings page."
+  },
+  "onStatus": {
+    "message": "When a status changes",
+    "description": "Checkbox label: notify when a status field changes."
+  },
+  "onNewRows": {
+    "message": "When new rows appear",
+    "description": "Checkbox label."
+  },
+  "onAnyChange": {
+    "message": "When any other field changes",
+    "description": "Checkbox label."
+  },
+  "onlyWhenAway": {
+    "message": "Only when I'm not looking at the tab",
+    "description": "Checkbox label."
+  },
+  "testNotify": {
+    "message": "Send a test notification",
+    "description": "Button on the settings page and command palette entry: shows a sample desktop notification."
+  },
+  "testNotifyTitle": {
+    "message": "Riptide notifications are working",
+    "description": "Title of the sample desktop notification. \"Riptide\" is the product name."
+  },
+  "testNotifyBody": {
+    "message": "You'll get notifications like this when a refresh finds changes.",
+    "description": "Text of the sample desktop notification."
+  },
+  "testNotifySent": {
+    "message": "Sent. If no notification appeared, allow notifications for your browser in your system settings.",
+    "description": "Shown after sending the sample notification, in case the operating system blocks it."
+  },
+  "paletteDesc": {
+    "message": "Jump to anything: type “shot 1240” or “v 7290”, the name of a row on the page, a recent page, a project, or a command. The last option searches the whole site.",
+    "description": "Feature description. Keep “shot 1240” and “v 7290” exactly as written: they are what the user types."
+  },
+  "shortcut": {
+    "message": "Shortcut",
+    "description": "Label for the keyboard shortcut dropdown."
+  },
+  "copyDescHtml": {
+    "message": "From the palette, copy selected rows (or all rows) for spreadsheets, as CSV, as a Markdown table, or as IDs or links. Shortcut: <kbd>⇧</kbd><kbd>C</kbd> copies for spreadsheets.",
+    "description": "Feature description. Contains HTML: keep the <kbd> tags and their contents unchanged."
+  },
+  "altClickCell": {
+    "message": "$KEY$-click a cell to copy its value",
+    "description": "Checkbox label. KEY is \"Option\" on Mac or \"Alt\" elsewhere.",
+    "placeholders": {
+      "key": {
+        "content": "$1"
+      }
+    }
+  },
+  "includeHeader": {
+    "message": "Include column names when copying rows",
+    "description": "Checkbox label."
+  },
+  "shortcutsDesc": {
+    "message": "Single-key shortcuts on grid pages. They're off while you type in a field.",
+    "description": "Feature description."
+  },
+  "rowRulesDesc": {
+    "message": "Tint rows (or single cells) that match a rule. The column is the name shown in the grid header, like “Status” or “Artist”. Status values match by name or code (“Pending Review” or “rev”). The first matching rule wins. These colours only show in your browser.",
+    "description": "Feature description. Keep “Status”, “Artist”, “Pending Review” and “rev” in English: they are Flow column names and values."
+  },
+  "addRule": {
+    "message": "Add rule",
+    "description": "Button."
+  },
+  "presetMine": {
+    "message": "Assigned to me",
+    "description": "Example rule button."
+  },
+  "presetReview": {
+    "message": "Pending review",
+    "description": "Example rule button."
+  },
+  "presetNoDesc": {
+    "message": "Missing description",
+    "description": "Example rule button."
+  },
+  "myNameLabel": {
+    "message": "My name in Flow (for “is me”)",
+    "description": "Label for a text field. The quoted text must match the translation of \"ruleOp_is_me\"."
+  },
+  "myNamePlaceholder": {
+    "message": "Detected automatically",
+    "description": "Placeholder in the name field."
+  },
+  "myNameDetected": {
+    "message": "Detected: $NAME$",
+    "description": "Placeholder in the name field. NAME is a person's name.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "noRules": {
+    "message": "No rules yet.",
+    "description": "Shown when the user has no highlighting rules."
+  },
+  "ruleToggle": {
+    "message": "Rule on/off",
+    "description": "Tooltip on the checkbox that enables a rule."
+  },
+  "ruleColumnPlaceholder": {
+    "message": "Column, e.g. Status",
+    "description": "Placeholder. Keep \"Status\" in English: it is a Flow column name."
+  },
+  "ruleValuePlaceholder": {
+    "message": "Value",
+    "description": "Placeholder."
+  },
+  "ruleColour": {
+    "message": "Colour",
+    "description": "Tooltip on the colour picker."
+  },
+  "scopeRow": {
+    "message": "whole row",
+    "description": "Dropdown option: the rule colours the whole row. Lowercase, continues the rule sentence."
+  },
+  "scopeCell": {
+    "message": "that cell",
+    "description": "Dropdown option: the rule colours only the matching cell. Lowercase, continues the rule sentence."
+  },
+  "moveUp": {
+    "message": "Move up",
+    "description": "Tooltip."
+  },
+  "moveDown": {
+    "message": "Move down",
+    "description": "Tooltip."
+  },
+  "deleteRule": {
+    "message": "Delete rule",
+    "description": "Tooltip."
+  },
+  "ruleOp_is": {
+    "message": "is",
+    "description": "Rule comparison, e.g. Status [is] rev. Lowercase."
+  },
+  "ruleOp_is_not": {
+    "message": "is not",
+    "description": "Rule comparison. Lowercase."
+  },
+  "ruleOp_contains": {
+    "message": "contains",
+    "description": "Rule comparison. Lowercase."
+  },
+  "ruleOp_not_contains": {
+    "message": "doesn't contain",
+    "description": "Rule comparison. Lowercase."
+  },
+  "ruleOp_empty": {
+    "message": "is empty",
+    "description": "Rule comparison. Lowercase."
+  },
+  "ruleOp_not_empty": {
+    "message": "is not empty",
+    "description": "Rule comparison. Lowercase."
+  },
+  "ruleOp_is_me": {
+    "message": "is me",
+    "description": "Rule comparison: the cell names the current user, e.g. Artist [is me]. Lowercase."
+  },
+  "thumbZoomTitle": {
+    "message": "Thumbnail preview on hover",
+    "description": "Section heading on the settings page."
+  },
+  "thumbZoomDesc": {
+    "message": "Hover a thumbnail to see it larger. Shows the full-resolution image when Flow has one.",
+    "description": "Feature description."
+  },
+  "previewWidth": {
+    "message": "Preview width",
+    "description": "Label for a number in pixels."
+  },
+  "hoverDelay": {
+    "message": "Hover delay",
+    "description": "Label for a number in milliseconds."
+  },
+  "snippetsDescHtml": {
+    "message": "Type the trigger and a key in any Flow text field, e.g. <code id=\"triggerExample\">;;ok</code>, and it expands to the snippet. You can also insert one from the command palette. Placeholders: <code>{date}</code>, <code>{time}</code>, <code>{me}</code>.",
+    "description": "Feature description. Contains HTML: keep every tag, the id attribute, and the text inside <code> unchanged."
+  },
+  "trigger": {
+    "message": "Trigger",
+    "description": "Label for the characters that start a snippet, such as \";;\"."
+  },
+  "snippetKeyPlaceholder": {
+    "message": "key",
+    "description": "Placeholder for a snippet's short code. Lowercase, one word."
+  },
+  "snippetTextPlaceholder": {
+    "message": "Snippet text",
+    "description": "Placeholder."
+  },
+  "deleteSnippet": {
+    "message": "Delete snippet",
+    "description": "Tooltip."
+  },
+  "addSnippet": {
+    "message": "Add snippet",
+    "description": "Button."
+  },
+  "snippetDefaultOk": {
+    "message": "Approved, thanks!",
+    "description": "Default text for the \";;ok\" snippet, used in review notes."
+  },
+  "snippetDefaultNotes": {
+    "message": "Looks good overall. A few notes:\n- \n- ",
+    "description": "Default text for the \";;notes\" snippet. Keep the line breaks and the \"- \" bullets."
+  },
+  "snippetDefaultWip": {
+    "message": "WIP feedback ({date}):\n- ",
+    "description": "Default text for the \";;wip\" snippet. WIP means work in progress. Keep {date} exactly as written, and the line break and \"- \" bullet."
+  },
+  "helpMoveCursor": {
+    "message": "Move the row cursor down / up",
+    "description": "Shortcut description for J / K."
+  },
+  "helpSelect": {
+    "message": "Select or deselect the cursor row",
+    "description": "Shortcut description for X."
+  },
+  "helpOpen": {
+    "message": "Open the cursor row (⇧ opens it in a new tab)",
+    "description": "Shortcut description for O or Enter. ⇧ is the Shift key symbol: keep it."
+  },
+  "helpCopyLink": {
+    "message": "Copy the cursor row's link",
+    "description": "Shortcut description for Y."
+  },
+  "helpCopyRows": {
+    "message": "Copy selected rows for spreadsheets",
+    "description": "Shortcut description for Shift+C."
+  },
+  "helpRefresh": {
+    "message": "Refresh page data",
+    "description": "Shortcut description for R, and a command palette entry."
+  },
+  "helpSearch": {
+    "message": "Focus the page's search box",
+    "description": "Shortcut description for /."
+  },
+  "helpShowAll": {
+    "message": "Show all shortcuts",
+    "description": "Shortcut description for ? on the settings page."
+  },
+  "helpShowList": {
+    "message": "Show this list",
+    "description": "Shortcut description for ?, shown inside the shortcut list itself."
+  },
+  "helpClearCursor": {
+    "message": "Clear the row cursor",
+    "description": "Shortcut description for Esc."
+  },
+  "helpCopyCell": {
+    "message": "Copy a single cell",
+    "description": "Shortcut description for Alt-click."
+  },
+  "keyClick": {
+    "message": "$KEY$ click",
+    "description": "A key held while clicking, e.g. \"⌥ click\" or \"Alt click\".",
+    "placeholders": {
+      "key": {
+        "content": "$1"
+      }
+    }
+  },
+  "helpTitle": {
+    "message": "Riptide shortcuts",
+    "description": "Heading of the keyboard shortcut overlay."
+  },
+  "helpFooter": {
+    "message": "Shortcuts are off while you're typing in a field. Press any key to close.",
+    "description": "Footer of the keyboard shortcut overlay."
+  },
+  "pillPaused": {
+    "message": "↻ paused",
+    "description": "Very short status label. Keep the ↻ symbol."
+  },
+  "pillRefreshed": {
+    "message": "↻ refreshed",
+    "description": "Very short status label. Keep the ↻ symbol."
+  },
+  "pillWaiting": {
+    "message": "↻ waiting · $REASON$",
+    "description": "Very short status label. REASON is one of the short block reasons. Keep the ↻ symbol.",
+    "placeholders": {
+      "reason": {
+        "content": "$1"
+      }
+    }
+  },
+  "pillTitlePause": {
+    "message": "Riptide auto-refresh: $STATE$\nClick to pause for this tab.",
+    "description": "Tooltip. STATE is a sentence about the current state. Keep the line break.",
+    "placeholders": {
+      "state": {
+        "content": "$1"
+      }
+    }
+  },
+  "pillTitleResume": {
+    "message": "Riptide auto-refresh: $STATE$\nClick to resume for this tab.",
+    "description": "Tooltip. STATE is a sentence about the current state. Keep the line break.",
+    "placeholders": {
+      "state": {
+        "content": "$1"
+      }
+    }
+  },
+  "statePaused": {
+    "message": "Paused for this tab",
+    "description": "Auto-refresh state."
+  },
+  "stateJustRefreshed": {
+    "message": "Just refreshed",
+    "description": "Auto-refresh state."
+  },
+  "stateNext": {
+    "message": "Next refresh in $TIME$ (once you're idle)",
+    "description": "Auto-refresh state. TIME is like \"1:30\" or \"45s\".",
+    "placeholders": {
+      "time": {
+        "content": "$1"
+      }
+    }
+  },
+  "stateDue": {
+    "message": "Refresh is due. Waiting: $REASON$",
+    "description": "Auto-refresh state. REASON is one of the long block reasons.",
+    "placeholders": {
+      "reason": {
+        "content": "$1"
+      }
+    }
+  },
+  "blockNoButtonShort": {
+    "message": "no button",
+    "description": "Very short reason (1–2 words) auto-refresh is waiting."
+  },
+  "blockNoButton": {
+    "message": "Flow's refresh button isn't on this page",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "blockBusyShort": {
+    "message": "busy",
+    "description": "Very short reason (1–2 words)."
+  },
+  "blockBusy": {
+    "message": "Flow is busy (refresh button disabled)",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "blockHiddenShort": {
+    "message": "tab hidden",
+    "description": "Very short reason (1–2 words)."
+  },
+  "blockHidden": {
+    "message": "Tab is in the background",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "blockActiveShort": {
+    "message": "active",
+    "description": "Very short reason (1–2 words): the user is active."
+  },
+  "blockActive": {
+    "message": "You're active. Refreshing after $SECONDS$s with no activity",
+    "description": "Reason auto-refresh is waiting. SECONDS is a number; \"s\" is the abbreviation for seconds.",
+    "placeholders": {
+      "seconds": {
+        "content": "$1"
+      }
+    }
+  },
+  "blockDraggingShort": {
+    "message": "dragging",
+    "description": "Very short reason (1–2 words)."
+  },
+  "blockDragging": {
+    "message": "A mouse button is held down",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "blockEditingShort": {
+    "message": "editing",
+    "description": "Very short reason (1–2 words)."
+  },
+  "blockEditing": {
+    "message": "A text field has focus. Click elsewhere to allow refresh",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "blockSelectionShort": {
+    "message": "selection",
+    "description": "Very short reason (1–2 words): text is selected."
+  },
+  "blockSelection": {
+    "message": "Text is selected",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "blockMenuShort": {
+    "message": "menu open",
+    "description": "Very short reason (1–2 words)."
+  },
+  "blockMenu": {
+    "message": "A menu or dialog is open",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "noRefreshButton": {
+    "message": "There's no Flow refresh button on this page",
+    "description": "Message."
+  },
+  "cmdPauseTab": {
+    "message": "Pause auto-refresh in this tab",
+    "description": "Command palette entry."
+  },
+  "cmdResumeTab": {
+    "message": "Resume auto-refresh in this tab",
+    "description": "Command palette entry."
+  },
+  "toastPaused": {
+    "message": "Auto-refresh paused for this tab",
+    "description": "Message."
+  },
+  "toastResumed": {
+    "message": "Auto-refresh resumed",
+    "description": "Message."
+  },
+  "rowsChanged_one": {
+    "message": "$COUNT$ row changed",
+    "description": "Message after a refresh. Plural form \"one\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "rowsChanged_other": {
+    "message": "$COUNT$ rows changed",
+    "description": "Message after a refresh. Plural form \"other\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "was": {
+    "message": "Was:",
+    "description": "Tooltip label before a cell's previous value."
+  },
+  "empty": {
+    "message": "(empty)",
+    "description": "Shown in place of an empty previous value."
+  },
+  "notifyNew": {
+    "message": "New: $NAMES$",
+    "description": "Notification line. NAMES is a comma-separated list of new rows.",
+    "placeholders": {
+      "names": {
+        "content": "$1"
+      }
+    }
+  },
+  "notifyMore_one": {
+    "message": "+$COUNT$ more",
+    "description": "Appended after a list of names. Plural form \"one\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "notifyMore_other": {
+    "message": "+$COUNT$ more",
+    "description": "Appended after a list of names. Plural form \"other\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "notifyTitle_one": {
+    "message": "$COUNT$ update in $PAGE$",
+    "description": "Notification title. PAGE is a Flow page name such as \"Versions\". Plural form \"one\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "page": {
+        "content": "$2"
+      }
+    }
+  },
+  "notifyTitle_other": {
+    "message": "$COUNT$ updates in $PAGE$",
+    "description": "Notification title. Plural form \"other\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "page": {
+        "content": "$2"
+      }
+    }
+  },
+  "notifyDefaultTitle": {
+    "message": "Flow updated",
+    "description": "Fallback notification title. \"Flow\" is a product name."
+  },
+  "cmdClearChanges": {
+    "message": "Clear change highlights",
+    "description": "Command palette entry."
+  },
+  "paletteLabel": {
+    "message": "Riptide command palette",
+    "description": "Accessible name of the palette dialog."
+  },
+  "palettePlaceholder": {
+    "message": "Jump to… (e.g. “shot 1240”, a name, or a command)",
+    "description": "Placeholder in the palette search box. Keep “shot 1240” exactly as written: it is what the user types."
+  },
+  "groupGoTo": {
+    "message": "Go to",
+    "description": "Result group heading."
+  },
+  "groupCommands": {
+    "message": "Commands",
+    "description": "Result group heading."
+  },
+  "groupOnPage": {
+    "message": "On this page",
+    "description": "Result group heading."
+  },
+  "groupRecent": {
+    "message": "Recent",
+    "description": "Result group heading."
+  },
+  "groupProjects": {
+    "message": "Projects",
+    "description": "Result group heading."
+  },
+  "groupSearch": {
+    "message": "Search",
+    "description": "Result group heading."
+  },
+  "openDetailPage": {
+    "message": "Open detail page",
+    "description": "Subtitle on a result that opens a record's page."
+  },
+  "pageNumber": {
+    "message": "Page $ID$",
+    "description": "A Flow page by number, e.g. \"Page 4521\".",
+    "placeholders": {
+      "id": {
+        "content": "$1"
+      }
+    }
+  },
+  "projectNumber": {
+    "message": "Project $ID$",
+    "description": "A Flow project by number, e.g. \"Project 122\".",
+    "placeholders": {
+      "id": {
+        "content": "$1"
+      }
+    }
+  },
+  "searchFlowFor": {
+    "message": "Search Flow for “$QUERY$”",
+    "description": "Last palette result: searches the whole Flow site. \"Flow\" is a product name.",
+    "placeholders": {
+      "query": {
+        "content": "$1"
+      }
+    }
+  },
+  "noSearchBox": {
+    "message": "Couldn't find Flow's site search box",
+    "description": "Message."
+  },
+  "footMove": {
+    "message": "move",
+    "description": "Palette footer hint after ↑ ↓ keys. Lowercase, one word."
+  },
+  "footOpen": {
+    "message": "open",
+    "description": "Palette footer hint after the Enter key. Lowercase, one word."
+  },
+  "footNewTab": {
+    "message": "new tab",
+    "description": "Palette footer hint after ⌘ Enter. Lowercase."
+  },
+  "footClose": {
+    "message": "close",
+    "description": "Palette footer hint after the Esc key. Lowercase, one word."
+  },
+  "noMatches": {
+    "message": "No matches",
+    "description": "Shown when the palette has no results."
+  },
+  "cmdOpenSettings": {
+    "message": "Open Riptide settings",
+    "description": "Command palette entry."
+  },
+  "cmdClearRecent": {
+    "message": "Clear recent pages list",
+    "description": "Command palette entry."
+  },
+  "toastRecentCleared": {
+    "message": "Recent pages cleared",
+    "description": "Message."
+  },
+  "cmdShowShortcuts": {
+    "message": "Show keyboard shortcuts",
+    "description": "Command palette entry."
+  },
+  "formatTsv": {
+    "message": "for spreadsheets",
+    "description": "Copy format, shown in parentheses after \"Copy 3 rows\". Tab-separated text that pastes into Excel or Google Sheets."
+  },
+  "formatCsv": {
+    "message": "CSV",
+    "description": "Copy format, shown in parentheses."
+  },
+  "formatMarkdown": {
+    "message": "Markdown table",
+    "description": "Copy format, shown in parentheses."
+  },
+  "formatIds": {
+    "message": "IDs",
+    "description": "Copy format, shown in parentheses: record ID numbers."
+  },
+  "formatLinks": {
+    "message": "links",
+    "description": "Copy format, shown in parentheses: page URLs."
+  },
+  "formatNamedLinks": {
+    "message": "names with links, Markdown",
+    "description": "Copy format, shown in parentheses."
+  },
+  "cmdCopySelected_one": {
+    "message": "Copy $COUNT$ selected row ($FORMAT$)",
+    "description": "Command palette entry. FORMAT is one of the copy formats. Plural form \"one\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "format": {
+        "content": "$2"
+      }
+    }
+  },
+  "cmdCopySelected_other": {
+    "message": "Copy $COUNT$ selected rows ($FORMAT$)",
+    "description": "Command palette entry. Plural form \"other\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "format": {
+        "content": "$2"
+      }
+    }
+  },
+  "cmdCopyAll": {
+    "message": "Copy all rows ($FORMAT$)",
+    "description": "Command palette entry. FORMAT is one of the copy formats.",
+    "placeholders": {
+      "format": {
+        "content": "$1"
+      }
+    }
+  },
+  "copiedRows_one": {
+    "message": "Copied $COUNT$ row ($FORMAT$)",
+    "description": "Message. Plural form \"one\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "format": {
+        "content": "$2"
+      }
+    }
+  },
+  "copiedRows_other": {
+    "message": "Copied $COUNT$ rows ($FORMAT$)",
+    "description": "Message. Plural form \"other\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "format": {
+        "content": "$2"
+      }
+    }
+  },
+  "copiedAllNote": {
+    "message": "Nothing was selected, so all rows were copied.",
+    "description": "Second line of the copy message."
+  },
+  "noRowsToCopy": {
+    "message": "No rows on this page to copy",
+    "description": "Message."
+  },
+  "copyFailed": {
+    "message": "Couldn't copy to the clipboard",
+    "description": "Message."
+  },
+  "cellEmpty": {
+    "message": "That cell is empty",
+    "description": "Message."
+  },
+  "copiedValue": {
+    "message": "Copied “$VALUE$”",
+    "description": "Message. VALUE is the copied text.",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "copiedLink": {
+    "message": "Copied link to $NAME$",
+    "description": "Message. NAME is a record name such as a shot or version.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "snippetCopiedInstead": {
+    "message": "No text field was active, so the snippet was copied instead",
+    "description": "Message."
+  },
+  "cmdInsertSnippet": {
+    "message": "Insert snippet: $SNIPPET$ ($PREVIEW$)",
+    "description": "Command palette entry. SNIPPET is a short code like \";;ok\"; PREVIEW is the start of its text.",
+    "placeholders": {
+      "snippet": {
+        "content": "$1"
+      },
+      "preview": {
+        "content": "$2"
+      }
+    }
+  }
+}

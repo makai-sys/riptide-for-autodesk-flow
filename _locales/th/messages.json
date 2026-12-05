@@ -1,0 +1,941 @@
+{
+  "extName": {
+    "message": "Riptide for Autodesk Flow Production Tracking",
+    "description": "Extension name: the product name \"Riptide\" and the Autodesk product it works with. Keep it exactly as written, in English, in every language. At most 45 characters."
+  },
+  "extShortName": {
+    "message": "Riptide",
+    "description": "Short extension name, at most 12 characters. Keep it as \"Riptide\"."
+  },
+  "extDescription": {
+    "message": "ส่วนเสริมไม่เป็นทางการสำหรับ Autodesk Flow Production Tracking: รีเฟรชอัตโนมัติขณะไม่ใช้งาน ไฮไลต์การเปลี่ยนแปลง แผงคำสั่ง และอื่นๆ",
+    "description": "Extension description in the browser and the Chrome Web Store. At most 132 characters. \"Autodesk Flow Production Tracking\" is a product name: keep it in English."
+  },
+  "freeExtensionBy": {
+    "message": "ส่วนขยายฟรีจาก $COMPANY$",
+    "description": "Credit under the extension name. COMPANY is the company name \"Makai Systems\" shown as a link with its logo; keep it untranslated.",
+    "placeholders": {
+      "company": {
+        "content": "$1"
+      }
+    }
+  },
+  "saved": {
+    "message": "บันทึกแล้ว",
+    "description": "Brief confirmation shown after a setting is saved."
+  },
+  "saveFailed": {
+    "message": "บันทึกไม่สำเร็จ: $ERROR$",
+    "description": "Shown when saving settings fails. ERROR is the browser error message.",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "seconds": {
+    "message": "วินาที",
+    "description": "Time unit, in a dropdown and after a number field."
+  },
+  "minutes": {
+    "message": "นาที",
+    "description": "Time unit, in a dropdown."
+  },
+  "examples": {
+    "message": "ตัวอย่าง:",
+    "description": "Label before a list of example rule buttons."
+  },
+  "language": {
+    "message": "ภาษา",
+    "description": "Label for the language picker on the settings page."
+  },
+  "languageAuto": {
+    "message": "อัตโนมัติ (ภาษาของเบราว์เซอร์)",
+    "description": "First option in the language picker: use the browser's language. The other options are each language's own name."
+  },
+  "featureAutoRefresh": {
+    "message": "รีเฟรชอัตโนมัติเมื่อไม่ได้ใช้งาน",
+    "description": "Feature name: automatically refreshes the page data once the user stops interacting."
+  },
+  "featureChanges": {
+    "message": "ไฮไลต์การเปลี่ยนแปลง",
+    "description": "Feature name: highlights grid cells that changed after a refresh."
+  },
+  "featureChangesDesc": {
+    "message": "แต้มสีเซลล์ที่เปลี่ยนไปหลังรีเฟรช",
+    "description": "One-line feature description in the popup."
+  },
+  "featureNotify": {
+    "message": "การแจ้งเตือนบนเดสก์ท็อป",
+    "description": "Feature name."
+  },
+  "featureNotifyDesc": {
+    "message": "แจ้งเตือนเมื่อการรีเฟรชพบการเปลี่ยนแปลง",
+    "description": "One-line feature description in the popup."
+  },
+  "featurePalette": {
+    "message": "แผงคำสั่ง",
+    "description": "Feature name: a search box opened with a keyboard shortcut, like in code editors."
+  },
+  "featurePaletteDesc": {
+    "message": "ไปยังทุกที่ได้ด้วยแป้นพิมพ์ลัด",
+    "description": "One-line feature description in the popup."
+  },
+  "featureCopy": {
+    "message": "ตัวช่วยคัดลอก",
+    "description": "Feature name: tools for copying grid rows to the clipboard."
+  },
+  "featureCopyDesc": {
+    "message": "คัดลอกแถวสำหรับสเปรดชีต CSV หรือ Markdown",
+    "description": "One-line feature description in the popup."
+  },
+  "featureShortcuts": {
+    "message": "แป้นพิมพ์ลัด",
+    "description": "Feature name."
+  },
+  "featureShortcutsDesc": {
+    "message": "J/K, X, O, R, / และ ? ในหน้าตาราง",
+    "description": "One-line feature description in the popup. Keep the key letters as they are."
+  },
+  "featureRowRules": {
+    "message": "กฎการไฮไลต์แถว",
+    "description": "Feature name: colour grid rows that match user-defined rules."
+  },
+  "featureRowRulesDesc": {
+    "message": "แต้มสีแถวที่ตรงกับกฎของคุณ",
+    "description": "One-line feature description in the popup."
+  },
+  "featureThumbZoom": {
+    "message": "ดูตัวอย่างภาพขนาดย่อ",
+    "description": "Feature name: shows a larger image when hovering a thumbnail."
+  },
+  "featureThumbZoomDesc": {
+    "message": "วางเมาส์เหนือภาพขนาดย่อเพื่อดูภาพใหญ่ขึ้น",
+    "description": "One-line feature description in the popup."
+  },
+  "featureSnippets": {
+    "message": "ข้อความสำเร็จรูปสำหรับโน้ต",
+    "description": "Feature name: short codes that expand into saved text."
+  },
+  "featureSnippetsDesc": {
+    "message": "ขยายรหัสสั้นๆ เป็นข้อความ",
+    "description": "One-line feature description in the popup."
+  },
+  "autoRefreshToggleTitle": {
+    "message": "เปิดหรือปิดการรีเฟรชอัตโนมัติในทุกแท็บของ Flow",
+    "description": "Tooltip on the auto-refresh on/off switch. \"Flow\" is a product name."
+  },
+  "refreshEvery": {
+    "message": "รีเฟรชทุก",
+    "description": "Label before a number and a time unit, e.g. \"Refresh every [2] [minutes]\"."
+  },
+  "intervalUnit": {
+    "message": "หน่วยของช่วงเวลา",
+    "description": "Accessible label for the seconds/minutes dropdown."
+  },
+  "idleFor": {
+    "message": "เมื่อฉันไม่ได้ใช้งานนาน",
+    "description": "Label before a number of seconds, e.g. \"Once I've been idle for [20] seconds\"."
+  },
+  "refreshHidden": {
+    "message": "รีเฟรชแท็บในเบื้องหลังด้วย",
+    "description": "Checkbox label."
+  },
+  "features": {
+    "message": "ฟีเจอร์",
+    "description": "Heading above the list of feature switches."
+  },
+  "allSettings": {
+    "message": "การตั้งค่าทั้งหมด",
+    "description": "Button that opens the full settings page."
+  },
+  "paletteHint": {
+    "message": "กด $KEY$ ใน Flow",
+    "description": "Hint in the popup footer. KEY is a keyboard shortcut such as ⌘K. \"Flow\" is a product name.",
+    "placeholders": {
+      "key": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsTitle": {
+    "message": "การตั้งค่า Riptide",
+    "description": "Title of the settings page (browser tab)."
+  },
+  "autoRefreshDesc": {
+    "message": "คลิกปุ่มรีเฟรชของ Flow เอง (ไม่โหลดหน้าเว็บซ้ำ) เมื่อครบช่วงเวลาและคุณไม่ได้ใช้งาน โดยจะรอขณะที่คุณขยับเมาส์ เลื่อนหน้า พิมพ์ มีช่องที่โฟกัสอยู่ มีข้อความที่เลือกไว้ หรือมีเมนูเปิดอยู่",
+    "description": "Description of the auto-refresh feature on the settings page."
+  },
+  "refreshHiddenNotify": {
+    "message": "รีเฟรชแท็บในเบื้องหลังด้วย (เปิดอยู่เสมอขณะที่การแจ้งเตือนบนเดสก์ท็อปเปิดอยู่)",
+    "description": "Checkbox label on the settings page. Background tabs always refresh while desktop notifications are on."
+  },
+  "showPill": {
+    "message": "แสดงการนับถอยหลังข้างปุ่มรีเฟรชของ Flow",
+    "description": "Checkbox label."
+  },
+  "changesDesc": {
+    "message": "หลังการรีเฟรชแต่ละครั้ง เซลล์ที่เปลี่ยนจะถูกแต้มสี (วางเมาส์เหนือเซลล์เพื่อดูค่าเดิม) และแถวใหม่จะมีขอบสีเขียว",
+    "description": "Feature description on the settings page."
+  },
+  "titleBadge": {
+    "message": "แสดงจำนวนการเปลี่ยนแปลงที่ยังไม่ได้ดูในชื่อแท็บ เช่น “(3) เวอร์ชัน”",
+    "description": "Checkbox label. \"Versions\" is the name of a Flow page; translate it as a page title would be."
+  },
+  "clearOnHover": {
+    "message": "วางเมาส์เหนือแถวที่ไฮไลต์เพื่อทำเครื่องหมายว่าดูแล้ว",
+    "description": "Checkbox label."
+  },
+  "notifyDesc": {
+    "message": "รับการแจ้งเตือนจากระบบเมื่อการรีเฟรชพบการเปลี่ยนแปลง คลิกการแจ้งเตือนเพื่อไปยังแท็บนั้น ขณะที่การแจ้งเตือนเปิดอยู่ แท็บในเบื้องหลังก็จะรีเฟรชต่อไปด้วย",
+    "description": "Feature description on the settings page."
+  },
+  "onStatus": {
+    "message": "เมื่อสถานะเปลี่ยน",
+    "description": "Checkbox label: notify when a status field changes."
+  },
+  "onNewRows": {
+    "message": "เมื่อมีแถวใหม่",
+    "description": "Checkbox label."
+  },
+  "onAnyChange": {
+    "message": "เมื่อฟิลด์อื่นๆ เปลี่ยน",
+    "description": "Checkbox label."
+  },
+  "onlyWhenAway": {
+    "message": "เฉพาะเมื่อฉันไม่ได้ดูแท็บนั้นอยู่",
+    "description": "Checkbox label."
+  },
+  "testNotify": {
+    "message": "ส่งการแจ้งเตือนทดสอบ",
+    "description": "Button on the settings page and command palette entry: shows a sample desktop notification."
+  },
+  "testNotifyTitle": {
+    "message": "การแจ้งเตือนของ Riptide ใช้งานได้",
+    "description": "Title of the sample desktop notification. \"Riptide\" is the product name."
+  },
+  "testNotifyBody": {
+    "message": "คุณจะได้รับการแจ้งเตือนแบบนี้เมื่อการรีเฟรชพบการเปลี่ยนแปลง",
+    "description": "Text of the sample desktop notification."
+  },
+  "testNotifySent": {
+    "message": "ส่งแล้ว หากไม่มีการแจ้งเตือนปรากฏขึ้น ให้อนุญาตการแจ้งเตือนของเบราว์เซอร์ในการตั้งค่าระบบ",
+    "description": "Shown after sending the sample notification, in case the operating system blocks it."
+  },
+  "paletteDesc": {
+    "message": "ไปยังทุกที่: พิมพ์ “shot 1240” หรือ “v 7290” ชื่อแถวในหน้านี้ หน้าที่เปิดล่าสุด โปรเจกต์ หรือคำสั่ง ตัวเลือกสุดท้ายจะค้นหาทั้งเว็บไซต์",
+    "description": "Feature description. Keep “shot 1240” and “v 7290” exactly as written: they are what the user types."
+  },
+  "shortcut": {
+    "message": "แป้นพิมพ์ลัด",
+    "description": "Label for the keyboard shortcut dropdown."
+  },
+  "copyDescHtml": {
+    "message": "คัดลอกแถวที่เลือก (หรือทุกแถว) จากแผงคำสั่งสำหรับสเปรดชีต เป็น CSV เป็นตาราง Markdown หรือเป็น ID หรือลิงก์ แป้นพิมพ์ลัด: <kbd>⇧</kbd><kbd>C</kbd> คัดลอกสำหรับสเปรดชีต",
+    "description": "Feature description. Contains HTML: keep the <kbd> tags and their contents unchanged."
+  },
+  "altClickCell": {
+    "message": "กด $KEY$ ค้างไว้แล้วคลิกเซลล์เพื่อคัดลอกค่า",
+    "description": "Checkbox label. KEY is \"Option\" on Mac or \"Alt\" elsewhere.",
+    "placeholders": {
+      "key": {
+        "content": "$1"
+      }
+    }
+  },
+  "includeHeader": {
+    "message": "รวมชื่อคอลัมน์เมื่อคัดลอกแถว",
+    "description": "Checkbox label."
+  },
+  "shortcutsDesc": {
+    "message": "แป้นพิมพ์ลัดแบบแป้นเดียวในหน้าตาราง ซึ่งจะปิดอยู่ขณะที่คุณพิมพ์ในช่อง",
+    "description": "Feature description."
+  },
+  "rowRulesDesc": {
+    "message": "แต้มสีแถว (หรือเฉพาะเซลล์) ที่ตรงกับกฎ คอลัมน์คือชื่อที่แสดงในส่วนหัวของตาราง เช่น “Status” หรือ “Artist” ค่า Status จะจับคู่ตามชื่อหรือรหัส (“Pending Review” หรือ “rev”) กฎแรกที่ตรงกันจะมีผล สีเหล่านี้จะแสดงในเบราว์เซอร์ของคุณเท่านั้น",
+    "description": "Feature description. Keep “Status”, “Artist”, “Pending Review” and “rev” in English: they are Flow column names and values."
+  },
+  "addRule": {
+    "message": "เพิ่มกฎ",
+    "description": "Button."
+  },
+  "presetMine": {
+    "message": "มอบหมายให้ฉัน",
+    "description": "Example rule button."
+  },
+  "presetReview": {
+    "message": "รอรีวิว",
+    "description": "Example rule button."
+  },
+  "presetNoDesc": {
+    "message": "ไม่มีคำอธิบาย",
+    "description": "Example rule button."
+  },
+  "myNameLabel": {
+    "message": "ชื่อของฉันใน Flow (สำหรับ “คือฉัน”)",
+    "description": "Label for a text field. The quoted text must match the translation of \"ruleOp_is_me\"."
+  },
+  "myNamePlaceholder": {
+    "message": "ตรวจหาโดยอัตโนมัติ",
+    "description": "Placeholder in the name field."
+  },
+  "myNameDetected": {
+    "message": "ตรวจพบ: $NAME$",
+    "description": "Placeholder in the name field. NAME is a person's name.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "noRules": {
+    "message": "ยังไม่มีกฎ",
+    "description": "Shown when the user has no highlighting rules."
+  },
+  "ruleToggle": {
+    "message": "เปิด/ปิดกฎ",
+    "description": "Tooltip on the checkbox that enables a rule."
+  },
+  "ruleColumnPlaceholder": {
+    "message": "คอลัมน์ เช่น Status",
+    "description": "Placeholder. Keep \"Status\" in English: it is a Flow column name."
+  },
+  "ruleValuePlaceholder": {
+    "message": "ค่า",
+    "description": "Placeholder."
+  },
+  "ruleColour": {
+    "message": "สี",
+    "description": "Tooltip on the colour picker."
+  },
+  "scopeRow": {
+    "message": "ทั้งแถว",
+    "description": "Dropdown option: the rule colours the whole row. Lowercase, continues the rule sentence."
+  },
+  "scopeCell": {
+    "message": "เฉพาะเซลล์นั้น",
+    "description": "Dropdown option: the rule colours only the matching cell. Lowercase, continues the rule sentence."
+  },
+  "moveUp": {
+    "message": "ย้ายขึ้น",
+    "description": "Tooltip."
+  },
+  "moveDown": {
+    "message": "ย้ายลง",
+    "description": "Tooltip."
+  },
+  "deleteRule": {
+    "message": "ลบกฎ",
+    "description": "Tooltip."
+  },
+  "ruleOp_is": {
+    "message": "คือ",
+    "description": "Rule comparison, e.g. Status [is] rev. Lowercase."
+  },
+  "ruleOp_is_not": {
+    "message": "ไม่ใช่",
+    "description": "Rule comparison. Lowercase."
+  },
+  "ruleOp_contains": {
+    "message": "มีคำว่า",
+    "description": "Rule comparison. Lowercase."
+  },
+  "ruleOp_not_contains": {
+    "message": "ไม่มีคำว่า",
+    "description": "Rule comparison. Lowercase."
+  },
+  "ruleOp_empty": {
+    "message": "ว่างเปล่า",
+    "description": "Rule comparison. Lowercase."
+  },
+  "ruleOp_not_empty": {
+    "message": "ไม่ว่าง",
+    "description": "Rule comparison. Lowercase."
+  },
+  "ruleOp_is_me": {
+    "message": "คือฉัน",
+    "description": "Rule comparison: the cell names the current user, e.g. Artist [is me]. Lowercase."
+  },
+  "thumbZoomTitle": {
+    "message": "ดูตัวอย่างภาพขนาดย่อเมื่อวางเมาส์",
+    "description": "Section heading on the settings page."
+  },
+  "thumbZoomDesc": {
+    "message": "วางเมาส์เหนือภาพขนาดย่อเพื่อดูภาพใหญ่ขึ้น โดยจะแสดงภาพความละเอียดเต็มหาก Flow มีภาพนั้น",
+    "description": "Feature description."
+  },
+  "previewWidth": {
+    "message": "ความกว้างของภาพตัวอย่าง",
+    "description": "Label for a number in pixels."
+  },
+  "hoverDelay": {
+    "message": "ระยะหน่วงเมื่อวางเมาส์",
+    "description": "Label for a number in milliseconds."
+  },
+  "snippetsDescHtml": {
+    "message": "พิมพ์ทริกเกอร์และรหัสในช่องข้อความใดก็ได้ของ Flow เช่น <code id=\"triggerExample\">;;ok</code> แล้วข้อความจะขยายเป็นข้อความสำเร็จรูป คุณยังแทรกข้อความสำเร็จรูปจากแผงคำสั่งได้ด้วย ตัวยึดตำแหน่ง: <code>{date}</code>, <code>{time}</code>, <code>{me}</code>",
+    "description": "Feature description. Contains HTML: keep every tag, the id attribute, and the text inside <code> unchanged."
+  },
+  "trigger": {
+    "message": "ทริกเกอร์",
+    "description": "Label for the characters that start a snippet, such as \";;\"."
+  },
+  "snippetKeyPlaceholder": {
+    "message": "รหัส",
+    "description": "Placeholder for a snippet's short code. Lowercase, one word."
+  },
+  "snippetTextPlaceholder": {
+    "message": "ข้อความสำเร็จรูป",
+    "description": "Placeholder."
+  },
+  "deleteSnippet": {
+    "message": "ลบข้อความสำเร็จรูป",
+    "description": "Tooltip."
+  },
+  "addSnippet": {
+    "message": "เพิ่มข้อความสำเร็จรูป",
+    "description": "Button."
+  },
+  "snippetDefaultOk": {
+    "message": "อนุมัติแล้ว ขอบคุณ!",
+    "description": "Default text for the \";;ok\" snippet, used in review notes."
+  },
+  "snippetDefaultNotes": {
+    "message": "โดยรวมดีแล้ว มีคอมเมนต์นิดหน่อย:\n- \n- ",
+    "description": "Default text for the \";;notes\" snippet. Keep the line breaks and the \"- \" bullets."
+  },
+  "snippetDefaultWip": {
+    "message": "ฟีดแบ็ก WIP ({date}):\n- ",
+    "description": "Default text for the \";;wip\" snippet. WIP means work in progress. Keep {date} exactly as written, and the line break and \"- \" bullet."
+  },
+  "helpMoveCursor": {
+    "message": "เลื่อนเคอร์เซอร์แถวลง / ขึ้น",
+    "description": "Shortcut description for J / K."
+  },
+  "helpSelect": {
+    "message": "เลือกหรือยกเลิกการเลือกแถวที่เคอร์เซอร์อยู่",
+    "description": "Shortcut description for X."
+  },
+  "helpOpen": {
+    "message": "เปิดแถวที่เคอร์เซอร์อยู่ (กด ⇧ ด้วยเพื่อเปิดในแท็บใหม่)",
+    "description": "Shortcut description for O or Enter. ⇧ is the Shift key symbol: keep it."
+  },
+  "helpCopyLink": {
+    "message": "คัดลอกลิงก์ของแถวที่เคอร์เซอร์อยู่",
+    "description": "Shortcut description for Y."
+  },
+  "helpCopyRows": {
+    "message": "คัดลอกแถวที่เลือกสำหรับสเปรดชีต",
+    "description": "Shortcut description for Shift+C."
+  },
+  "helpRefresh": {
+    "message": "รีเฟรชข้อมูลในหน้า",
+    "description": "Shortcut description for R, and a command palette entry."
+  },
+  "helpSearch": {
+    "message": "ไปที่ช่องค้นหาของหน้า",
+    "description": "Shortcut description for /."
+  },
+  "helpShowAll": {
+    "message": "แสดงแป้นพิมพ์ลัดทั้งหมด",
+    "description": "Shortcut description for ? on the settings page."
+  },
+  "helpShowList": {
+    "message": "แสดงรายการนี้",
+    "description": "Shortcut description for ?, shown inside the shortcut list itself."
+  },
+  "helpClearCursor": {
+    "message": "ล้างเคอร์เซอร์แถว",
+    "description": "Shortcut description for Esc."
+  },
+  "helpCopyCell": {
+    "message": "คัดลอกเซลล์เดียว",
+    "description": "Shortcut description for Alt-click."
+  },
+  "keyClick": {
+    "message": "$KEY$ + คลิก",
+    "description": "A key held while clicking, e.g. \"⌥ click\" or \"Alt click\".",
+    "placeholders": {
+      "key": {
+        "content": "$1"
+      }
+    }
+  },
+  "helpTitle": {
+    "message": "แป้นพิมพ์ลัดของ Riptide",
+    "description": "Heading of the keyboard shortcut overlay."
+  },
+  "helpFooter": {
+    "message": "แป้นพิมพ์ลัดจะปิดอยู่ขณะที่คุณพิมพ์ในช่อง กดแป้นใดก็ได้เพื่อปิด",
+    "description": "Footer of the keyboard shortcut overlay."
+  },
+  "pillPaused": {
+    "message": "↻ หยุดชั่วคราว",
+    "description": "Very short status label. Keep the ↻ symbol."
+  },
+  "pillRefreshed": {
+    "message": "↻ รีเฟรชแล้ว",
+    "description": "Very short status label. Keep the ↻ symbol."
+  },
+  "pillWaiting": {
+    "message": "↻ รอ · $REASON$",
+    "description": "Very short status label. REASON is one of the short block reasons. Keep the ↻ symbol.",
+    "placeholders": {
+      "reason": {
+        "content": "$1"
+      }
+    }
+  },
+  "pillTitlePause": {
+    "message": "การรีเฟรชอัตโนมัติของ Riptide: $STATE$\nคลิกเพื่อหยุดชั่วคราวในแท็บนี้",
+    "description": "Tooltip. STATE is a sentence about the current state. Keep the line break.",
+    "placeholders": {
+      "state": {
+        "content": "$1"
+      }
+    }
+  },
+  "pillTitleResume": {
+    "message": "การรีเฟรชอัตโนมัติของ Riptide: $STATE$\nคลิกเพื่อกลับมาทำงานต่อในแท็บนี้",
+    "description": "Tooltip. STATE is a sentence about the current state. Keep the line break.",
+    "placeholders": {
+      "state": {
+        "content": "$1"
+      }
+    }
+  },
+  "statePaused": {
+    "message": "หยุดชั่วคราวในแท็บนี้",
+    "description": "Auto-refresh state."
+  },
+  "stateJustRefreshed": {
+    "message": "เพิ่งรีเฟรช",
+    "description": "Auto-refresh state."
+  },
+  "stateNext": {
+    "message": "รีเฟรชครั้งถัดไปในอีก $TIME$ (เมื่อคุณไม่ได้ใช้งาน)",
+    "description": "Auto-refresh state. TIME is like \"1:30\" or \"45s\".",
+    "placeholders": {
+      "time": {
+        "content": "$1"
+      }
+    }
+  },
+  "stateDue": {
+    "message": "ถึงเวลารีเฟรชแล้ว กำลังรอเพราะ: $REASON$",
+    "description": "Auto-refresh state. REASON is one of the long block reasons.",
+    "placeholders": {
+      "reason": {
+        "content": "$1"
+      }
+    }
+  },
+  "blockNoButtonShort": {
+    "message": "ไม่มีปุ่ม",
+    "description": "Very short reason (1–2 words) auto-refresh is waiting."
+  },
+  "blockNoButton": {
+    "message": "ไม่มีปุ่มรีเฟรชของ Flow ในหน้านี้",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "blockBusyShort": {
+    "message": "ไม่ว่าง",
+    "description": "Very short reason (1–2 words)."
+  },
+  "blockBusy": {
+    "message": "Flow ไม่ว่าง (ปุ่มรีเฟรชถูกปิดใช้)",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "blockHiddenShort": {
+    "message": "แท็บซ่อนอยู่",
+    "description": "Very short reason (1–2 words)."
+  },
+  "blockHidden": {
+    "message": "แท็บอยู่ในเบื้องหลัง",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "blockActiveShort": {
+    "message": "ใช้งานอยู่",
+    "description": "Very short reason (1–2 words): the user is active."
+  },
+  "blockActive": {
+    "message": "คุณกำลังใช้งานอยู่ จะรีเฟรชหลังจากไม่มีการใช้งาน $SECONDS$ วินาที",
+    "description": "Reason auto-refresh is waiting. SECONDS is a number; \"s\" is the abbreviation for seconds.",
+    "placeholders": {
+      "seconds": {
+        "content": "$1"
+      }
+    }
+  },
+  "blockDraggingShort": {
+    "message": "กำลังลาก",
+    "description": "Very short reason (1–2 words)."
+  },
+  "blockDragging": {
+    "message": "มีการกดปุ่มเมาส์ค้างไว้",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "blockEditingShort": {
+    "message": "กำลังแก้ไข",
+    "description": "Very short reason (1–2 words)."
+  },
+  "blockEditing": {
+    "message": "ช่องข้อความกำลังโฟกัสอยู่ คลิกที่อื่นเพื่อให้รีเฟรชได้",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "blockSelectionShort": {
+    "message": "มีการเลือก",
+    "description": "Very short reason (1–2 words): text is selected."
+  },
+  "blockSelection": {
+    "message": "มีข้อความที่เลือกไว้",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "blockMenuShort": {
+    "message": "เมนูเปิดอยู่",
+    "description": "Very short reason (1–2 words)."
+  },
+  "blockMenu": {
+    "message": "เมนูหรือกล่องโต้ตอบเปิดอยู่",
+    "description": "Reason auto-refresh is waiting."
+  },
+  "noRefreshButton": {
+    "message": "ไม่มีปุ่มรีเฟรชของ Flow ในหน้านี้",
+    "description": "Message."
+  },
+  "cmdPauseTab": {
+    "message": "หยุดการรีเฟรชอัตโนมัติชั่วคราวในแท็บนี้",
+    "description": "Command palette entry."
+  },
+  "cmdResumeTab": {
+    "message": "เริ่มการรีเฟรชอัตโนมัติต่อในแท็บนี้",
+    "description": "Command palette entry."
+  },
+  "toastPaused": {
+    "message": "หยุดการรีเฟรชอัตโนมัติชั่วคราวในแท็บนี้แล้ว",
+    "description": "Message."
+  },
+  "toastResumed": {
+    "message": "เริ่มการรีเฟรชอัตโนมัติต่อแล้ว",
+    "description": "Message."
+  },
+  "rowsChanged_one": {
+    "message": "มี $COUNT$ แถวที่เปลี่ยนแปลง",
+    "description": "Message after a refresh. Plural form \"one\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "rowsChanged_other": {
+    "message": "มี $COUNT$ แถวที่เปลี่ยนแปลง",
+    "description": "Message after a refresh. Plural form \"other\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "was": {
+    "message": "ค่าเดิม:",
+    "description": "Tooltip label before a cell's previous value."
+  },
+  "empty": {
+    "message": "(ว่าง)",
+    "description": "Shown in place of an empty previous value."
+  },
+  "notifyNew": {
+    "message": "ใหม่: $NAMES$",
+    "description": "Notification line. NAMES is a comma-separated list of new rows.",
+    "placeholders": {
+      "names": {
+        "content": "$1"
+      }
+    }
+  },
+  "notifyMore_one": {
+    "message": "และอีก $COUNT$ รายการ",
+    "description": "Appended after a list of names. Plural form \"one\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "notifyMore_other": {
+    "message": "และอีก $COUNT$ รายการ",
+    "description": "Appended after a list of names. Plural form \"other\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "notifyTitle_one": {
+    "message": "อัปเดต $COUNT$ รายการใน $PAGE$",
+    "description": "Notification title. PAGE is a Flow page name such as \"Versions\". Plural form \"one\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "page": {
+        "content": "$2"
+      }
+    }
+  },
+  "notifyTitle_other": {
+    "message": "อัปเดต $COUNT$ รายการใน $PAGE$",
+    "description": "Notification title. Plural form \"other\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "page": {
+        "content": "$2"
+      }
+    }
+  },
+  "notifyDefaultTitle": {
+    "message": "Flow มีการอัปเดต",
+    "description": "Fallback notification title. \"Flow\" is a product name."
+  },
+  "cmdClearChanges": {
+    "message": "ล้างไฮไลต์การเปลี่ยนแปลง",
+    "description": "Command palette entry."
+  },
+  "paletteLabel": {
+    "message": "แผงคำสั่ง Riptide",
+    "description": "Accessible name of the palette dialog."
+  },
+  "palettePlaceholder": {
+    "message": "ไปที่… (เช่น “shot 1240” ชื่อ หรือคำสั่ง)",
+    "description": "Placeholder in the palette search box. Keep “shot 1240” exactly as written: it is what the user types."
+  },
+  "groupGoTo": {
+    "message": "ไปที่",
+    "description": "Result group heading."
+  },
+  "groupCommands": {
+    "message": "คำสั่ง",
+    "description": "Result group heading."
+  },
+  "groupOnPage": {
+    "message": "ในหน้านี้",
+    "description": "Result group heading."
+  },
+  "groupRecent": {
+    "message": "ล่าสุด",
+    "description": "Result group heading."
+  },
+  "groupProjects": {
+    "message": "โปรเจกต์",
+    "description": "Result group heading."
+  },
+  "groupSearch": {
+    "message": "ค้นหา",
+    "description": "Result group heading."
+  },
+  "openDetailPage": {
+    "message": "เปิดหน้ารายละเอียด",
+    "description": "Subtitle on a result that opens a record's page."
+  },
+  "pageNumber": {
+    "message": "หน้า $ID$",
+    "description": "A Flow page by number, e.g. \"Page 4521\".",
+    "placeholders": {
+      "id": {
+        "content": "$1"
+      }
+    }
+  },
+  "projectNumber": {
+    "message": "โปรเจกต์ $ID$",
+    "description": "A Flow project by number, e.g. \"Project 122\".",
+    "placeholders": {
+      "id": {
+        "content": "$1"
+      }
+    }
+  },
+  "searchFlowFor": {
+    "message": "ค้นหา “$QUERY$” ใน Flow",
+    "description": "Last palette result: searches the whole Flow site. \"Flow\" is a product name.",
+    "placeholders": {
+      "query": {
+        "content": "$1"
+      }
+    }
+  },
+  "noSearchBox": {
+    "message": "ไม่พบช่องค้นหาของเว็บไซต์ Flow",
+    "description": "Message."
+  },
+  "footMove": {
+    "message": "เลื่อน",
+    "description": "Palette footer hint after ↑ ↓ keys. Lowercase, one word."
+  },
+  "footOpen": {
+    "message": "เปิด",
+    "description": "Palette footer hint after the Enter key. Lowercase, one word."
+  },
+  "footNewTab": {
+    "message": "แท็บใหม่",
+    "description": "Palette footer hint after ⌘ Enter. Lowercase."
+  },
+  "footClose": {
+    "message": "ปิด",
+    "description": "Palette footer hint after the Esc key. Lowercase, one word."
+  },
+  "noMatches": {
+    "message": "ไม่พบรายการที่ตรงกัน",
+    "description": "Shown when the palette has no results."
+  },
+  "cmdOpenSettings": {
+    "message": "เปิดการตั้งค่า Riptide",
+    "description": "Command palette entry."
+  },
+  "cmdClearRecent": {
+    "message": "ล้างรายการหน้าล่าสุด",
+    "description": "Command palette entry."
+  },
+  "toastRecentCleared": {
+    "message": "ล้างหน้าล่าสุดแล้ว",
+    "description": "Message."
+  },
+  "cmdShowShortcuts": {
+    "message": "แสดงแป้นพิมพ์ลัด",
+    "description": "Command palette entry."
+  },
+  "formatTsv": {
+    "message": "สำหรับสเปรดชีต",
+    "description": "Copy format, shown in parentheses after \"Copy 3 rows\". Tab-separated text that pastes into Excel or Google Sheets."
+  },
+  "formatCsv": {
+    "message": "CSV",
+    "description": "Copy format, shown in parentheses."
+  },
+  "formatMarkdown": {
+    "message": "ตาราง Markdown",
+    "description": "Copy format, shown in parentheses."
+  },
+  "formatIds": {
+    "message": "ID",
+    "description": "Copy format, shown in parentheses: record ID numbers."
+  },
+  "formatLinks": {
+    "message": "ลิงก์",
+    "description": "Copy format, shown in parentheses: page URLs."
+  },
+  "formatNamedLinks": {
+    "message": "ชื่อพร้อมลิงก์แบบ Markdown",
+    "description": "Copy format, shown in parentheses."
+  },
+  "cmdCopySelected_one": {
+    "message": "คัดลอกแถวที่เลือก $COUNT$ แถว ($FORMAT$)",
+    "description": "Command palette entry. FORMAT is one of the copy formats. Plural form \"one\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "format": {
+        "content": "$2"
+      }
+    }
+  },
+  "cmdCopySelected_other": {
+    "message": "คัดลอกแถวที่เลือก $COUNT$ แถว ($FORMAT$)",
+    "description": "Command palette entry. Plural form \"other\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "format": {
+        "content": "$2"
+      }
+    }
+  },
+  "cmdCopyAll": {
+    "message": "คัดลอกทุกแถว ($FORMAT$)",
+    "description": "Command palette entry. FORMAT is one of the copy formats.",
+    "placeholders": {
+      "format": {
+        "content": "$1"
+      }
+    }
+  },
+  "copiedRows_one": {
+    "message": "คัดลอก $COUNT$ แถวแล้ว ($FORMAT$)",
+    "description": "Message. Plural form \"one\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "format": {
+        "content": "$2"
+      }
+    }
+  },
+  "copiedRows_other": {
+    "message": "คัดลอก $COUNT$ แถวแล้ว ($FORMAT$)",
+    "description": "Message. Plural form \"other\".",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "format": {
+        "content": "$2"
+      }
+    }
+  },
+  "copiedAllNote": {
+    "message": "ไม่ได้เลือกแถวใดไว้ จึงคัดลอกทุกแถว",
+    "description": "Second line of the copy message."
+  },
+  "noRowsToCopy": {
+    "message": "ไม่มีแถวให้คัดลอกในหน้านี้",
+    "description": "Message."
+  },
+  "copyFailed": {
+    "message": "คัดลอกไปยังคลิปบอร์ดไม่ได้",
+    "description": "Message."
+  },
+  "cellEmpty": {
+    "message": "เซลล์นั้นว่างเปล่า",
+    "description": "Message."
+  },
+  "copiedValue": {
+    "message": "คัดลอก “$VALUE$” แล้ว",
+    "description": "Message. VALUE is the copied text.",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "copiedLink": {
+    "message": "คัดลอกลิงก์ไปยัง $NAME$ แล้ว",
+    "description": "Message. NAME is a record name such as a shot or version.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "snippetCopiedInstead": {
+    "message": "ไม่มีช่องข้อความที่ใช้งานอยู่ จึงคัดลอกข้อความสำเร็จรูปแทน",
+    "description": "Message."
+  },
+  "cmdInsertSnippet": {
+    "message": "แทรกข้อความสำเร็จรูป: $SNIPPET$ ($PREVIEW$)",
+    "description": "Command palette entry. SNIPPET is a short code like \";;ok\"; PREVIEW is the start of its text.",
+    "placeholders": {
+      "snippet": {
+        "content": "$1"
+      },
+      "preview": {
+        "content": "$2"
+      }
+    }
+  }
+}
