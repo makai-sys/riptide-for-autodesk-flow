@@ -164,13 +164,32 @@ function flowkitOnLocaleChange(cb) {
   });
 }
 
+// Puts a message into el without parsing it as HTML. Only <code>…</code> and
+// <kbd>…</kbd> (optionally with id="…") become elements; everything else,
+// including any other tag, stays plain text.
+function flowkitSetRich(el, message) {
+  el.textContent = '';
+  const re = /<(code|kbd)(?: id="([\w-]+)")?>([^<]*)<\/\1>/g;
+  let last = 0;
+  let m;
+  while ((m = re.exec(message))) {
+    el.append(message.slice(last, m.index));
+    const tag = document.createElement(m[1]);
+    if (m[2]) tag.id = m[2];
+    tag.textContent = m[3];
+    el.append(tag);
+    last = re.lastIndex;
+  }
+  el.append(message.slice(last));
+}
+
 // Fills in an extension page from data-i18n attributes:
 //   data-i18n="key"              text content
-//   data-i18n-html="key"         HTML content (our own messages only)
+//   data-i18n-html="key"         text with <code> and <kbd> tags (see flowkitSetRich)
 //   data-i18n-title="key"        title attribute (also -placeholder, -aria-label)
 function flowkitLocalize(root = document) {
   for (const el of root.querySelectorAll('[data-i18n]')) el.textContent = flowkitT(el.dataset.i18n);
-  for (const el of root.querySelectorAll('[data-i18n-html]')) el.innerHTML = flowkitT(el.dataset.i18nHtml);
+  for (const el of root.querySelectorAll('[data-i18n-html]')) flowkitSetRich(el, flowkitT(el.dataset.i18nHtml));
   for (const attr of ['title', 'placeholder', 'aria-label']) {
     for (const el of root.querySelectorAll(`[data-i18n-${attr}]`)) {
       el.setAttribute(attr, flowkitT(el.getAttribute(`data-i18n-${attr}`)));

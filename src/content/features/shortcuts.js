@@ -38,7 +38,15 @@
     ['?', 'helpShowList'],
     ['Esc', 'helpClearCursor'],
   ];
-  const escapeHtml = (s) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const HELP_CSS = `
+    .bd { position: fixed; inset: 0; background: rgba(0,0,0,.35); display: flex; align-items: center; justify-content: center; }
+    .card { background: #1b1f24; border: 1px solid #3a414a; border-radius: 12px; padding: 18px 22px; box-shadow: 0 24px 64px rgba(0,0,0,.5); }
+    h2 { margin: 0 0 10px; font-size: 14px; }
+    table { border-collapse: collapse; }
+    td { padding: 4px 10px 4px 0; vertical-align: top; }
+    td:first-child { white-space: nowrap; }
+    p { margin: 10px 0 0; color: #7d8590; font-size: 12px; }
+  `;
 
   function cursorRow() {
     if (!cursorKey) return null;
@@ -99,22 +107,28 @@
       ...HELP.map(([k, msg]) => [k, T(msg)]),
       [T('keyClick', FK.isMac ? '⌥' : 'Alt'), T('helpCopyCell')],
       [paletteKey, T('featurePalette')],
-    ]
-      .map(([k, d]) => `<tr><td><kbd>${escapeHtml(k)}</kbd></td><td>${escapeHtml(d)}</td></tr>`)
-      .join('');
-    helpEl.innerHTML = `<style>
-        .bd { position: fixed; inset: 0; background: rgba(0,0,0,.35); display: flex; align-items: center; justify-content: center; }
-        .card { background: #1b1f24; border: 1px solid #3a414a; border-radius: 12px; padding: 18px 22px; box-shadow: 0 24px 64px rgba(0,0,0,.5); }
-        h2 { margin: 0 0 10px; font-size: 14px; }
-        table { border-collapse: collapse; }
-        td { padding: 4px 10px 4px 0; vertical-align: top; }
-        td:first-child { white-space: nowrap; }
-        p { margin: 10px 0 0; color: #7d8590; font-size: 12px; }
-      </style>
-      <div class="bd"><div class="card"><h2>${escapeHtml(T('helpTitle'))}</h2><table>${rows}</table>
-      <p>${escapeHtml(T('helpFooter'))}</p></div></div>`;
+    ];
+    const make = (tag, cls, text) => {
+      const el = document.createElement(tag);
+      if (cls) el.className = cls;
+      if (text != null) el.textContent = text;
+      return el;
+    };
+    const table = make('table');
+    for (const [k, d] of rows) {
+      const tr = make('tr');
+      const keyCell = make('td');
+      keyCell.append(make('kbd', null, k));
+      tr.append(keyCell, make('td', null, d));
+      table.append(tr);
+    }
+    const card = make('div', 'card');
+    card.append(make('h2', null, T('helpTitle')), table, make('p', null, T('helpFooter')));
+    const bd = make('div', 'bd');
+    bd.append(card);
+    helpEl.append(make('style', null, HELP_CSS), bd);
     root.appendChild(helpEl);
-    helpEl.querySelector('.bd').addEventListener('mousedown', () => showHelp());
+    bd.addEventListener('mousedown', () => showHelp());
   }
 
   window.addEventListener('keydown', (e) => {

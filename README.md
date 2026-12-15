@@ -103,7 +103,7 @@ For testing a specific version, or for Firefox. Download a build from [Releases]
   3. Click **Load unpacked** and choose the unzipped folder.
 
   Don't keep both this and the Web Store version installed: they'd both run on Flow pages.
-- **Firefox:** the `.xpi` isn't signed by Mozilla yet. Load it from `about:debugging` → **This Firefox** → **Load Temporary Add-on**. It stays until Firefox restarts.
+- **Firefox** (140 or later, or 142 or later on Android): the `.xpi` isn't signed by Mozilla yet. Load it from `about:debugging` → **This Firefox** → **Load Temporary Add-on**. It stays until Firefox restarts.
 
 Reload any Flow tabs that are already open.
 
