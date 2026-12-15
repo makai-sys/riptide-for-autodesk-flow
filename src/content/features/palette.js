@@ -199,18 +199,38 @@
     const root = FK.ui();
     const wrap = document.createElement('div');
     wrap.className = 'fk';
-    wrap.innerHTML = `<style>${CSS}</style>
-      <div class="backdrop"><div class="panel" role="dialog">
-        <input class="input" spellcheck="false" autocomplete="off">
-        <div class="list" role="listbox"></div>
-        <div class="foot"><span><kbd>↑</kbd> <kbd>↓</kbd> <span data-t="footMove"></span></span><span><kbd>↵</kbd> <span data-t="footOpen"></span></span><span><kbd>${FK.isMac ? '⌘' : 'Ctrl'}</kbd> <kbd>↵</kbd> <span data-t="footNewTab"></span></span><span><kbd>esc</kbd> <span data-t="footClose"></span></span></div>
-      </div></div>`;
-    wrap.querySelector('.panel').setAttribute('aria-label', T('paletteLabel'));
-    wrap.querySelector('.input').placeholder = T('palettePlaceholder');
-    for (const el of wrap.querySelectorAll('[data-t]')) el.textContent = T(el.dataset.t);
+    const make = (tag, cls, text) => {
+      const el = document.createElement(tag);
+      if (cls) el.className = cls;
+      if (text != null) el.textContent = text;
+      return el;
+    };
+    const backdrop = make('div', 'backdrop');
+    const panelEl = make('div', 'panel');
+    panelEl.setAttribute('role', 'dialog');
+    panelEl.setAttribute('aria-label', T('paletteLabel'));
+    const input = make('input', 'input');
+    input.spellcheck = false;
+    input.autocomplete = 'off';
+    input.placeholder = T('palettePlaceholder');
+    const list = make('div', 'list');
+    list.setAttribute('role', 'listbox');
+    const foot = make('div', 'foot');
+    for (const [keys, msg] of [
+      [['↑', '↓'], 'footMove'],
+      [['↵'], 'footOpen'],
+      [[FK.isMac ? '⌘' : 'Ctrl', '↵'], 'footNewTab'],
+      [['esc'], 'footClose'],
+    ]) {
+      const span = make('span');
+      for (const k of keys) span.append(make('kbd', null, k), ' ');
+      span.append(make('span', null, T(msg)));
+      foot.append(span);
+    }
+    panelEl.append(input, list, foot);
+    backdrop.append(panelEl);
+    wrap.append(make('style', null, CSS), backdrop);
     root.appendChild(wrap);
-    const input = wrap.querySelector('.input');
-    const list = wrap.querySelector('.list');
     state = { wrap, input, list, items: [], active: 0 };
 
     wrap.querySelector('.backdrop').addEventListener('mousedown', (e) => {
@@ -270,8 +290,13 @@
         if (item.sub || item.hint) {
           const sub = document.createElement('span');
           sub.className = 'sub';
-          sub.textContent = item.hint ? '' : item.sub;
-          if (item.hint) sub.innerHTML = `<kbd>${item.hint}</kbd>`;
+          if (item.hint) {
+            const kbd = document.createElement('kbd');
+            kbd.textContent = item.hint;
+            sub.append(kbd);
+          } else {
+            sub.textContent = item.sub;
+          }
           el.appendChild(sub);
         }
         el.addEventListener('mousemove', () => setActive(Number(el.dataset.index)));

@@ -28,7 +28,8 @@ SHIP=(manifest.json _locales icons src LICENSE NOTICE)
 
 # Firefox-only manifest settings. The rest of the manifest is shared with Chrome.
 GECKO_ID="riptide@makaisystems.com"
-GECKO_MIN_VERSION="128.0"
+GECKO_MIN_VERSION="140.0"
+GECKO_ANDROID_MIN_VERSION="142.0"
 
 # Translations: every language has every message, and the name and description
 # fit the Chrome Web Store limits (uploads fail otherwise).
@@ -68,9 +69,10 @@ edit_manifest dist/firefox/manifest.json '
         id: $id,
         strict_min_version: $min,
         data_collection_permissions: { required: ["none"] }
-      }
+      },
+      gecko_android: { strict_min_version: $android_min }
     }
-' --arg v "$VERSION" --arg id "$GECKO_ID" --arg min "$GECKO_MIN_VERSION"
+' --arg v "$VERSION" --arg id "$GECKO_ID" --arg min "$GECKO_MIN_VERSION" --arg android_min "$GECKO_ANDROID_MIN_VERSION"
 
 for target in chrome edge firefox; do
   (cd "dist/$target" && zip -r -q -X "../extension-$target-$VERSION.zip" .)
