@@ -180,23 +180,48 @@ Set `"version"` in `manifest.json`, then run the **Build and Release** workflow 
 2. lints the Firefox build
 3. creates a GitHub release named `v<version>` with the packages attached
 
-Nothing is published to an extension store.
+It doesn't publish to the extension stores; **Publish to Stores** does that (below).
 
-Two optional repository secrets add signed packages:
+One optional repository secret adds a signed package:
 
 | Secret | Adds |
 | --- | --- |
 | `CRX_PRIVATE_KEY` | A signed Chrome `.crx`. The key fixes the extension ID, so create it once (`openssl genrsa -out riptide.pem 2048`), store its contents as this secret, keep a copy somewhere safe, and never commit it. |
-| `FIREFOX_API_KEY`, `FIREFOX_API_SECRET` | A Firefox `.xpi` signed by Mozilla for self-distribution ("unlisted", so it doesn't appear on addons.mozilla.org). Without these keys the `.xpi` is unsigned, and release Firefox only loads it temporarily. Get keys at [addons.mozilla.org/developers/addon/api/key](https://addons.mozilla.org/developers/addon/api/key/). |
+
+The Firefox `.xpi` in a release is always unsigned. Mozilla signs the version when it's submitted to the listing on addons.mozilla.org. (Signing it separately as "unlisted" would use up the version number, which AMO doesn't allow twice.)
 
 To pack a `.crx` locally: `node scripts/pack-crx.mjs dist/extension-chrome-<version>.zip <key.pem> out.crx`.
+
+## Publishing to the stores
+
+After a release exists, run the **Publish to Stores** workflow from the Actions tab with its version (e.g. `1.11`). It downloads that release's Chrome `.zip` and Firefox `.xpi`, checks that both manifests say that version, and then:
+
+- **Chrome Web Store:** uploads the package and submits it for review (Chrome Web Store API v2). It stops if an earlier submission is still pending.
+- **addons.mozilla.org:** uploads the package to the listed channel, waits for Mozilla's validator, and creates the version, which goes into Mozilla's review (AMO API v5).
+
+Each store goes live after its review. Pick `check` as the mode to test the credentials without submitting anything (it signs in and prints the current store versions). You can also turn either store off for a run.
+
+The calls are in `scripts/publish-stores.mjs`, which uses only Node's built-ins: no npm packages and no third-party actions handle the credentials.
+
+### Setup
+
+The workflow runs in a GitHub environment called `stores` (Settings → Environments). It's limited to protected branches (`main`), and each run waits for a maintainer to approve it, so no other branch, pull request, or workflow can read these values.
+
+| Name | Kind | Value |
+| --- | --- | --- |
+| `CHROME_EXTENSION_ID` | variable | `ddlopmhpgmflfnhpkhdjdnbkmgmoagjf` |
+| `CHROME_PUBLISHER_ID` | variable | From the Chrome Web Store Developer Dashboard, **Account** (publisher) settings. |
+| `CHROME_CLIENT_ID`, `CHROME_CLIENT_SECRET` | secrets | A Google Cloud OAuth client (type **Web application**) in a project with the **Chrome Web Store API** enabled. Add `https://developers.google.com/oauthplayground` as an authorized redirect URI. |
+| `CHROME_REFRESH_TOKEN` | secret | In the [OAuth 2.0 Playground](https://developers.google.com/oauthplayground/): gear icon → **Use your own OAuth credentials** (enter the client ID and secret, access type **Offline**), authorize the scope `https://www.googleapis.com/auth/chromewebstore` with the Google account that owns the store listing, then **Exchange authorization code for tokens**. If the OAuth consent screen is left in **Testing**, Google expires the token after 7 days, so publish the consent screen (it can stay unverified). |
+| `AMO_ADDON_ID` | variable | `riptide@makaisystems.com` |
+| `AMO_API_KEY`, `AMO_API_SECRET` | secrets | The JWT issuer and secret from [addons.mozilla.org/developers/addon/api/key](https://addons.mozilla.org/developers/addon/api/key/), on an account that's an author of the add-on. |
 
 ## Security and supply chain
 
 - **No dependencies.** The extension has no libraries, packages, or frameworks, and loads no code from the network. Everything it runs is in `src/`.
 - **What it reaches.** It only runs on Flow sites. Apart from its own files, it only talks to the Flow site you're already on: it clicks Flow's own refresh button and loads full-size thumbnails and filmstrips from that site. When you click the player's download button, your browser downloads the file from the address Flow gives for it. It has no servers and no analytics. See [PRIVACY.md](PRIVACY.md).
 - **The packages are the source.** `scripts/build.sh` copies the repo's files into the packages as they are, with no minifier or build tool. It only edits `manifest.json` (version and per-browser settings), using `jq`. You can compare a release zip with the repo file by file.
-- **CI.** The workflows pin every GitHub Action to a commit SHA, keep no token in the checkout, and give write access only to the final step that creates the release. The one npm package they use, Mozilla's `web-ext`, is pinned to an exact version, installed without install scripts, and only lints or signs the Firefox build.
+- **CI.** The workflows pin every GitHub Action to a commit SHA, keep no token in the checkout, and give write access only to the final step that creates the release. The one npm package they use, Mozilla's `web-ext`, is pinned to an exact version, installed without install scripts, and only lints the Firefox build. Store credentials are only used by `scripts/publish-stores.mjs` (Node built-ins only) in the approval-gated `stores` environment.
 
 Found a security problem? Please open an issue without the details and ask for a private contact, or use GitHub's private vulnerability reporting if it's enabled.
 
