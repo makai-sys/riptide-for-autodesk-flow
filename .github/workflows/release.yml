@@ -1,7 +1,8 @@
 name: Build and Release
 
 # Builds the extension and attaches the packages to a GitHub release.
-# It does not publish to any extension store.
+# It does not publish to any extension store; "Publish to Stores" does that from the
+# release this creates.
 #
 # Supply chain: the packages are the repo's own files, copied as they are (see
 # scripts/build.sh). Actions are pinned to commit SHAs (the tag is in the comment).
@@ -29,10 +30,8 @@ jobs:
     outputs:
       version: ${{ steps.version.outputs.version }}
     env:
-      # Optional secrets. Without them the release still builds; see README "Releasing".
+      # Optional secret. Without it the release still builds; see README "Releasing".
       CRX_PRIVATE_KEY: ${{ secrets.CRX_PRIVATE_KEY }}
-      FIREFOX_API_KEY: ${{ secrets.FIREFOX_API_KEY }}
-      FIREFOX_API_SECRET: ${{ secrets.FIREFOX_API_SECRET }}
     steps:
       - name: Checkout Code
         uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6.0.3
@@ -62,7 +61,7 @@ jobs:
         run: scripts/build.sh "$NEW_VERSION"
 
       # Mozilla's web-ext, pinned and installed without running install scripts.
-      # It lints (and, with API keys, signs) but never changes the packaged files.
+      # It only lints; it never changes the packaged files.
       - name: Install Firefox Linter
         run: npm install -g --ignore-scripts --no-audit --no-fund "web-ext@$WEB_EXT_VERSION"
 
@@ -88,21 +87,11 @@ jobs:
         if: env.CRX_PRIVATE_KEY == ''
         run: echo "::warning::CRX_PRIVATE_KEY is not set, so no .crx was built. The Chrome .zip is still attached."
 
-      # Firefox only installs signed add-ons. With AMO API keys, Mozilla signs the build
-      # for self-distribution ("unlisted"): nothing appears on addons.mozilla.org.
-      - name: Sign Firefox Add-on (unlisted)
-        if: env.FIREFOX_API_KEY != '' && env.FIREFOX_API_SECRET != ''
-        run: |
-          web-ext sign --source-dir dist/firefox --channel unlisted \
-            --api-key "$FIREFOX_API_KEY" --api-secret "$FIREFOX_API_SECRET" \
-            --artifacts-dir web-ext-artifacts --timeout 900000
-          cp web-ext-artifacts/*.xpi "release/riptide-firefox-$NEW_VERSION.xpi"
-
-      - name: Package Unsigned Firefox Add-on
-        if: env.FIREFOX_API_KEY == '' || env.FIREFOX_API_SECRET == ''
-        run: |
-          cp "dist/extension-firefox-$NEW_VERSION.zip" "release/riptide-firefox-$NEW_VERSION-unsigned.xpi"
-          echo "::warning::Firefox API keys are not set, so the .xpi is unsigned. Release Firefox won't install it permanently."
+      # Unsigned: Mozilla signs it when "Publish to Stores" submits it to the listing on
+      # addons.mozilla.org. Signing it here as "unlisted" would use up the version
+      # number, which AMO doesn't allow twice across channels.
+      - name: Package Firefox Add-on
+        run: cp "dist/extension-firefox-$NEW_VERSION.zip" "release/riptide-firefox-$NEW_VERSION-unsigned.xpi"
 
       - name: Write Release Notes
         run: |
@@ -114,11 +103,7 @@ jobs:
               echo "The \`.crx\` is for organizations that install extensions through browser policy. Chrome won't install a \`.crx\` from outside the Web Store by drag and drop."
             fi
             echo
-            if [ -f "release/riptide-firefox-$NEW_VERSION.xpi" ]; then
-              echo "**Firefox:** open the \`.xpi\` file in Firefox."
-            else
-              echo "**Firefox:** the \`.xpi\` isn't signed by Mozilla yet. Load it from \`about:debugging\` → **This Firefox** → **Load Temporary Add-on** (until Firefox restarts), or install it in Firefox Developer Edition or Nightly with \`xpinstall.signatures.required\` set to false."
-            fi
+            echo "**Firefox:** install Riptide from [addons.mozilla.org](https://addons.mozilla.org/firefox/addon/riptide-autodesk-flow-shotgrid/) once Mozilla has reviewed this version. The \`.xpi\` here is unsigned: load it from \`about:debugging\` → **This Firefox** → **Load Temporary Add-on** (until Firefox restarts), or in Firefox Developer Edition or Nightly with \`xpinstall.signatures.required\` set to false."
             echo
             echo "Then reload any open Flow tabs."
           } > release-notes.md

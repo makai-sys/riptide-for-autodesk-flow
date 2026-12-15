@@ -1,0 +1,107 @@
+name: Publish to Stores
+
+# Submits the packages from an existing GitHub release to the Chrome Web Store and
+# addons.mozilla.org. Run "Build and Release" first; this sends exactly the files
+# attached to that release, after checking their version.
+#
+# Supply chain: no third-party actions and no npm packages. The store calls are
+# scripts/publish-stores.mjs, which uses only Node's built-ins. The store credentials
+# live in the "stores" environment, which only runs from main and waits for a
+# maintainer's approval, so no other branch or workflow can read them. The only
+# action is GitHub's own checkout, pinned to a commit SHA.
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: 'Release version to publish, e.g. 1.11 (its GitHub release must exist)'
+        required: true
+      mode:
+        description: 'check = test the credentials only; submit = upload and send for review'
+        type: choice
+        options: [check, submit]
+        default: check
+      chrome:
+        description: 'Chrome Web Store'
+        type: boolean
+        default: true
+      firefox:
+        description: 'addons.mozilla.org'
+        type: boolean
+        default: true
+      release_notes:
+        description: 'Release notes for addons.mozilla.org (optional)'
+        required: false
+        default: ''
+
+permissions:
+  contents: read
+
+concurrency:
+  group: publish-stores
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment: stores
+    env:
+      VERSION: ${{ inputs.version }}
+      MODE: ${{ inputs.mode }}
+    steps:
+      - name: Check Inputs
+        run: |
+          if ! [[ "$VERSION" =~ ^[0-9]+(\.[0-9]+){0,3}$ ]]; then
+            echo "::error::Version must be 1-4 dot-separated numbers, got '$VERSION'"
+            exit 1
+          fi
+          if [ "$GITHUB_REF" != "refs/heads/main" ]; then
+            echo "::error::Run this from main."
+            exit 1
+          fi
+
+      - name: Checkout Code
+        uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6.0.3
+        with:
+          persist-credentials: false
+
+      # gh is preinstalled on GitHub's runners; the token here can only read.
+      - name: Download Release Files
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p release
+          gh release download "v$VERSION" --repo "$GITHUB_REPOSITORY" --dir release \
+            --pattern "riptide-chrome-$VERSION.zip" --pattern "riptide-firefox-$VERSION*.xpi"
+          ls -l release
+
+      - name: Check Package Versions
+        run: |
+          for f in release/*; do
+            v=$(unzip -p "$f" manifest.json | jq -r .version)
+            if [ "$v" != "$VERSION" ]; then
+              echo "::error::$f has version $v in its manifest, expected $VERSION"
+              exit 1
+            fi
+          done
+          echo "Both packages are version $VERSION."
+
+      - name: Chrome Web Store
+        if: inputs.chrome
+        env:
+          CHROME_CLIENT_ID: ${{ secrets.CHROME_CLIENT_ID }}
+          CHROME_CLIENT_SECRET: ${{ secrets.CHROME_CLIENT_SECRET }}
+          CHROME_REFRESH_TOKEN: ${{ secrets.CHROME_REFRESH_TOKEN }}
+          CHROME_PUBLISHER_ID: ${{ vars.CHROME_PUBLISHER_ID }}
+          CHROME_EXTENSION_ID: ${{ vars.CHROME_EXTENSION_ID }}
+        run: node scripts/publish-stores.mjs chrome "release/riptide-chrome-$VERSION.zip" "$VERSION" "$MODE"
+
+      - name: addons.mozilla.org
+        if: inputs.firefox && !cancelled()
+        env:
+          AMO_API_KEY: ${{ secrets.AMO_API_KEY }}
+          AMO_API_SECRET: ${{ secrets.AMO_API_SECRET }}
+          AMO_ADDON_ID: ${{ vars.AMO_ADDON_ID }}
+          RELEASE_NOTES: ${{ inputs.release_notes }}
+        run: |
+          xpi=(release/riptide-firefox-"$VERSION"*.xpi)
+          node scripts/publish-stores.mjs firefox "${xpi[0]}" "$VERSION" "$MODE"
